@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://logigritlab.github.io/sitemap.xml
