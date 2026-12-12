@@ -3,6 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- LGL:LANG_REDIRECT:START -->
+    <script>
+    (function() {
+        // 1. 検索エンジンのクローラーはリダイレクトしない（SEO対策）
+        if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|mediapartners/i.test(navigator.userAgent)) return;
+
+        // 2. 手動で日本語を選んだ場合は記憶してリダイレクトしない
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'ja') {
+            try { sessionStorage.setItem('lgl_pref_lang', 'ja'); } catch(e) {}
+            return;
+        }
+        try {
+            if (sessionStorage.getItem('lgl_pref_lang') === 'ja') return;
+        } catch(e) {}
+
+        // 3. ブラウザの言語設定が日本語(ja)以外なら英語版へ移動
+        const lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+        if (lang && !lang.startsWith('ja')) {
+            window.location.replace('en/' + window.location.hash);
+        }
+    })();
+    </script>
+    <!-- LGL:LANG_REDIRECT:END -->
+    
+    <!-- 海外ブラウザを英語版へ自動リダイレクト -->
+    <script>
+    (function() {
+        // 1. 検索エンジンのクローラーはリダイレクトしない（SEO対策）
+        if (/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|mediapartners/i.test(navigator.userAgent)) return;
+
+        // 2. 手動で日本語を選んだ場合は記憶してリダイレクトしない
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'ja') {
+            try { sessionStorage.setItem('lgl_pref_lang', 'ja'); } catch(e) {}
+            return;
+        }
+        try {
+            if (sessionStorage.getItem('lgl_pref_lang') === 'ja') return;
+        } catch(e) {}
+
+        // 3. ブラウザの言語設定が日本語(ja)以外なら英語版へ移動
+        const lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+        if (lang && !lang.startsWith('ja')) {
+            window.location.replace('en/' + window.location.hash);
+        }
+    })();
+    </script>
+    
+    
     <title>LogiGrit Lab | 数理と論理で世界をひもとく研究所</title>
     <meta name="description" content="LogiGrit Lab公式サイト。算数・数学教材と無料Web学習ツール（LogiGrit Math）、数式で描くボタニカルアート（LogiGrit Math Art）、仕事に活きる論理思考（LogiGrit Math Work）を展開しています。">
     <meta name="keywords" content="LogiGrit Lab, LogiGrit Math, LogiGrit Math Art, LogiGrit Math Work, 算数ドリル, 無料Web学習ツール, 数学パズル, 数学アート, ボタニカルアート, 論理的思考力">
