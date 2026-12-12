@@ -19,7 +19,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="LogiGrit Lab | Math Tools, Workbooks, Puzzles &amp; Mathematical Art">
     <meta property="og:description" content="See the 'Why.' Explore free interactive math web tools, visual arithmetic workbooks, logic puzzles, and mathematical botanical illustrations.">
-    <meta property="og:image" content="../images/logo.png">
+    <meta property="og:image" content="https://logigritlab.github.io/images/logo.png">
     <meta name="twitter:card" content="summary">
 
     <!-- Google Fonts: Inter & JetBrains Mono -->
@@ -54,16 +54,17 @@
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "LogiGrit Lab",
-      "description": "An independent studio creating visual arithmetic workbooks, math and logic puzzles, free interactive web learning tools (LogiGrit Math), and mathematical botanical art (LogiGrit Math Art).",
+      "description": "An independent studio creating visual arithmetic workbooks, math and logic puzzles, free interactive web learning tools (LogiGrit Math & Math for Kids), mathematical botanical art (LogiGrit Math Art), and workplace logic essays (LogiGrit Math Work).",
       "logo": "https://logigritlab.github.io/images/logo.png",
       "subOrganization": [
+        { "@type": "EducationalOrganization", "name": "LogiGrit Math for Kids" },
         { "@type": "EducationalOrganization", "name": "LogiGrit Math" },
-        { "@type": "Organization", "name": "LogiGrit Math Art" }
+        { "@type": "Organization", "name": "LogiGrit Math Art" },
+        { "@type": "Organization", "name": "LogiGrit Math Work" }
       ],
       "sameAs": [
         "https://www.amazon.com/stores/author/B0H7929DK7",
         "https://www.amazon.co.jp/stores/author/B0H7929DK7",
-        "https://www.instagram.com/logigritart_en/",
         "https://note.com/logigrit_math"
       ]
     }
@@ -953,6 +954,246 @@
             .puzzle-lab-box { padding: 20px 16px; }
         }
     </style>
+
+<!-- LOGIGRIT:PORTAL_CSS:START -->
+<style>
+.lg-section-wrap {
+  margin: 44px auto;
+  max-width: 1040px;
+}
+.lg-sec-head { margin-bottom: 20px; }
+.lg-sec-kicker {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #2563eb; margin-bottom: 4px;
+}
+.lg-sec-title { font-size: 1.5rem; font-weight: 800; margin: 0 0 6px; color: #0f172a; }
+.lg-sec-sub { font-size: 0.92rem; color: #64748b; margin: 0; }
+.lg-3col {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+@media (max-width: 820px) {
+  .lg-3col { grid-template-columns: 1fr; }
+}
+.lg-card {
+  background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px;
+  padding: 20px; display: flex; flex-direction: column; gap: 10px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.lg-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08); }
+.lg-card.is-kids { border-top: 4px solid #f59e0b; }
+.lg-card.is-math { border-top: 4px solid #2563eb; }
+.lg-card.is-art  { border-top: 4px solid #10b981; }
+.lg-badge {
+  display: inline-block; align-self: flex-start; font-size: 0.72rem; font-weight: 700;
+  padding: 3px 10px; border-radius: 999px; background: #f1f5f9; color: #334155;
+}
+.lg-card.is-kids .lg-badge { background: #fef3c7; color: #92400e; }
+.lg-card.is-math .lg-badge { background: #dbeafe; color: #1e40af; }
+.lg-card.is-art  .lg-badge { background: #d1fae5; color: #065f46; }
+.lg-card h3 { margin: 0; font-size: 1.12rem; font-weight: 800; color: #0f172a; }
+.lg-card p { margin: 0; font-size: 0.88rem; line-height: 1.6; color: #475569; flex: 1; }
+.lg-sns-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+.lg-sns-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 11px; border-radius: 999px; border: 1.5px solid #cbd5e1;
+  background: #f8fafc; color: #1e293b; font-size: 0.78rem; font-weight: 700;
+  text-decoration: none; transition: all 0.14s ease;
+}
+.lg-sns-chip:hover { background: #1e293b; border-color: #1e293b; color: #ffffff; }
+.lg-lang-toggle-fixed,
+.lg-lang-toggle-fixed a,
+.lg-lang-toggle-fixed span,
+.lg-lang-toggle-fixed button { cursor: pointer; }
+.btn-group:has(> a:only-child),
+.tool-actions:has(> a:only-child),
+.card-actions:has(> a:only-child) { grid-template-columns: 1fr !important; }
+</style>
+<!-- LOGIGRIT:PORTAL_CSS:END -->
+<!-- LGL:ENHANCE_CSS:START -->
+<style>
+:root {
+  --kids-color: #d97706;
+  --kids-border: #eab308;
+  --kids-bg: #fef9c3;
+  --kids-text: #854d0e;
+  --work-accent: #c2410c;
+  --work-soft: #ffedd5;
+  --work-text: #9a3412;
+}
+
+:focus-visible { outline: 2.5px solid var(--primary); outline-offset: 3px; border-radius: 6px; }
+
+#lgl-scroll-progress {
+  position: fixed; top: 0; left: 0; width: 0%; height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  z-index: 9999; pointer-events: none; transition: width 0.08s linear;
+}
+
+.lg-4grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+}
+@media (max-width: 780px) { .lg-4grid { grid-template-columns: 1fr !important; } }
+
+.division-card.div-kids { border-top-color: var(--kids-border); }
+.division-card.div-kids .div-subtitle { color: var(--kids-color); }
+.division-card.div-math { border-top-color: var(--math-color); }
+.division-card.div-math .div-subtitle { color: var(--math-color); }
+.division-card.div-art  { border-top-color: var(--art-color); }
+.division-card.div-art  .div-subtitle { color: var(--art-color); }
+.division-card.div-work { border-top-color: var(--work-accent); }
+.division-card.div-work .div-subtitle { color: var(--work-accent); }
+
+.lg-section-wrap { max-width: 1120px !important; margin: 0 auto !important; border-bottom: none !important; }
+.lg-card.is-kids { border-top: 4px solid var(--kids-border) !important; }
+.lg-card.is-kids .lg-badge { background: var(--kids-bg) !important; color: var(--kids-text) !important; }
+.lg-card.is-math { border-top: 4px solid var(--math-color) !important; }
+.lg-card.is-math .lg-badge { background: #dbeafe !important; color: #1e40af !important; }
+.lg-card.is-art  { border-top: 4px solid var(--art-color) !important; }
+.lg-card.is-art  .lg-badge { background: var(--art-bg) !important; color: var(--art-color) !important; }
+.lg-card.is-work { border-top: 4px solid var(--work-accent) !important; }
+.lg-card.is-work .lg-badge { background: var(--work-soft) !important; color: var(--work-text) !important; }
+
+.lg-sns-icon { width: 14px; height: 14px; flex-shrink: 0; display: inline-block; transition: transform 0.16s ease, color 0.16s ease; }
+.lg-sns-chip { gap: 6px !important; padding: 6px 12px !important; }
+.lg-sns-chip:hover .lg-sns-icon { transform: scale(1.1); color: #ffffff !important; }
+.lg-sns-chip.is-x .lg-sns-icon         { color: #0f172a; }
+.lg-sns-chip.is-instagram .lg-sns-icon { color: #e1306c; }
+.lg-sns-chip.is-threads .lg-sns-icon   { color: #111827; }
+.lg-sns-chip.is-bluesky .lg-sns-icon   { color: #0085ff; }
+.lg-sns-chip.is-mastodon .lg-sns-icon  { color: #6364ff; }
+.lg-sns-chip.is-note .lg-sns-icon      { color: #059669; }
+
+.lg-sns-chip.is-x:hover         { background: #0f172a !important; border-color: #0f172a !important; color: #ffffff !important; }
+.lg-sns-chip.is-instagram:hover { background: #e1306c !important; border-color: #e1306c !important; color: #ffffff !important; }
+.lg-sns-chip.is-threads:hover   { background: #111827 !important; border-color: #111827 !important; color: #ffffff !important; }
+.lg-sns-chip.is-bluesky:hover   { background: #0085ff !important; border-color: #0085ff !important; color: #ffffff !important; }
+.lg-sns-chip.is-mastodon:hover  { background: #6364ff !important; border-color: #6364ff !important; color: #ffffff !important; }
+.lg-sns-chip.is-note:hover      { background: #059669 !important; border-color: #059669 !important; color: #ffffff !important; }
+
+.tools-grid.is-3cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 960px) { .tools-grid.is-3cols { grid-template-columns: 1fr; } }
+
+.book-cover-btn {
+  position: relative; display: block; width: 106px; flex-shrink: 0; padding: 0;
+  border: 1px solid rgba(15, 23, 42, 0.14); border-radius: 8px; overflow: hidden;
+  background: #f8fafc; cursor: zoom-in; align-self: flex-start;
+  box-shadow: 0 6px 14px -4px rgba(15, 23, 42, 0.22), 0 2px 5px -2px rgba(15, 23, 42, 0.12);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease, border-color 0.2s ease;
+}
+.book-cover-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 14px 26px -6px rgba(15, 23, 42, 0.3), 0 4px 10px -4px rgba(15, 23, 42, 0.16);
+  border-color: var(--primary);
+}
+.book-cover-img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: #ffffff; }
+.book-zoom-badge {
+  position: absolute; right: 5px; bottom: 5px; width: 24px; height: 24px; border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72); color: #ffffff; font-size: 0.72rem;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transform: scale(0.85); transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.book-cover-btn:hover .book-zoom-badge, .book-cover-btn:focus-visible .book-zoom-badge { opacity: 1; transform: scale(1); }
+
+.main-nav { gap: 16px; }
+.main-nav a.is-active { color: var(--primary); position: relative; }
+.main-nav a.is-active::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -6px;
+  height: 2px; border-radius: 2px; background: var(--primary);
+}
+.header-right-group { display: flex; align-items: center; gap: 10px; }
+.lgl-mobile-menu-btn {
+  display: none; align-items: center; justify-content: center; width: 38px; height: 38px;
+  border-radius: 10px; border: 1.5px solid var(--border-strong); background: var(--bg-surface);
+  color: var(--text-main); font-size: 1.2rem; cursor: pointer;
+}
+.lgl-mobile-drawer {
+  display: none; border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.98); padding: 12px 24px 18px;
+}
+.lgl-mobile-drawer.is-open { display: block; }
+.lgl-mobile-drawer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.lgl-mobile-drawer a {
+  display: block; padding: 9px 12px; border-radius: 8px; text-decoration: none;
+  font-weight: 700; font-size: 0.92rem; color: var(--text-main); background: var(--bg-page);
+}
+.lgl-mobile-drawer a:hover { background: var(--primary-light); color: var(--primary); }
+@media (max-width: 960px) { .lgl-mobile-menu-btn { display: inline-flex; } }
+
+#lgl-lightbox {
+  position: fixed; inset: 0; z-index: 10000; background: rgba(15, 23, 42, 0.84);
+  backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center;
+  padding: 24px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+#lgl-lightbox.is-open { opacity: 1; visibility: visible; }
+.lgl-lb-dialog { position: relative; max-width: min(92vw, 520px); display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lgl-lb-img { max-width: 100%; max-height: 78vh; border-radius: 10px; box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45); background: #ffffff; }
+.lgl-lb-caption { color: #f8fafc; font-size: 0.94rem; font-weight: 700; text-align: center; line-height: 1.5; }
+.lgl-lb-close {
+  position: absolute; top: -14px; right: -14px; width: 38px; height: 38px; border-radius: 999px;
+  border: none; background: #ffffff; color: #0f172a; font-size: 1.25rem; font-weight: 800;
+  cursor: pointer; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.lgl-lb-close:hover { background: #e2e8f0; }
+
+#lgl-back-to-top {
+  position: fixed; right: 20px; bottom: 22px; width: 44px; height: 44px; border-radius: 999px;
+  border: none; background: var(--brand-blue); color: #ffffff; font-size: 1.15rem; font-weight: 800;
+  cursor: pointer; box-shadow: 0 8px 20px rgba(30, 58, 138, 0.32);
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease, background 0.2s ease;
+  z-index: 9990;
+}
+#lgl-back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+#lgl-back-to-top:hover { background: var(--primary); }
+
+.lgl-reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+.lgl-reveal.lgl-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .lgl-reveal { opacity: 1; transform: none; transition: none; }
+  .book-cover-btn { transition: none; }
+}
+</style>
+<!-- LGL:ENHANCE_CSS:END -->
+<!-- LGL:SNS_ICONS_CSS:START -->
+<style>
+.lg-sns-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+  transition: transform 0.16s ease, color 0.16s ease;
+}
+.lg-sns-chip {
+  gap: 6px !important;
+  padding: 6px 12px !important;
+}
+.lg-sns-chip:hover .lg-sns-icon {
+  transform: scale(1.1);
+}
+.lg-sns-chip.is-x .lg-sns-icon         { color: #0f172a; }
+.lg-sns-chip.is-instagram .lg-sns-icon { color: #e1306c; }
+.lg-sns-chip.is-threads .lg-sns-icon   { color: #111827; }
+.lg-sns-chip.is-bluesky .lg-sns-icon   { color: #0085ff; }
+.lg-sns-chip.is-mastodon .lg-sns-icon  { color: #6364ff; }
+
+.lg-sns-chip.is-x:hover         { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+.lg-sns-chip.is-instagram:hover { background: #e1306c; border-color: #e1306c; color: #ffffff; }
+.lg-sns-chip.is-threads:hover   { background: #111827; border-color: #111827; color: #ffffff; }
+.lg-sns-chip.is-bluesky:hover   { background: #0085ff; border-color: #0085ff; color: #ffffff; }
+.lg-sns-chip.is-mastodon:hover  { background: #6364ff; border-color: #6364ff; color: #ffffff; }
+.lg-sns-chip:hover .lg-sns-icon { color: #ffffff; }
+
+.sns-link {
+  gap: 6px;
+}
+.sns-link.is-instagram .lg-sns-icon { color: #e1306c; }
+</style>
+<!-- LGL:SNS_ICONS_CSS:END -->
 </head>
 <body>
 
@@ -973,6 +1214,7 @@
                     <li><a href="#tools">Free Web Tools</a></li>
                     <li><a href="#puzzle-lab">Puzzles</a></li>
                     <li><a href="#books">Books (8)</a></li>
+                    <li><a href="#sns">Social</a></li>
                     <li><a href="#about">About</a></li>
                 </ul>
             </nav>
@@ -1104,19 +1346,29 @@
         <section id="divisions" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">LogiGrit Lab Ecosystem</span>
-                <h2>Our Research &amp; Creative Divisions</h2>
-                <p>Built around "Logic + Grit" (the persistence to think deeply), LogiGrit Lab publishes English educational and artistic works alongside Japanese workplace logic essays.</p>
+                <h2>Our 4 Research &amp; Creative Divisions</h2>
+                <p>Built around "Logic + Grit" (the persistence to think deeply), LogiGrit Lab operates across four unified divisions spanning elementary math, puzzles, generative art, and workplace logic.</p>
             </div>
 
-            <div class="divisions-grid">
+            <div class="divisions-grid lg-4grid">
+                <a href="#books" onclick="filterBooks('drill', document.getElementById('tab-drill'))" class="division-card div-kids">
+                    <div>
+                        <span class="div-lang-badge">English &amp; Japanese</span>
+                        <h3>LogiGrit Math for Kids</h3>
+                        <div class="div-subtitle">Ages 6–12 • Visual Addition &amp; Arithmetic</div>
+                        <p>Visual 10-frame addition workbooks (1-digit to 4-digit) and free browser arithmetic drills helping kids see the "why" behind numbers.</p>
+                    </div>
+                    <span class="div-jump">Explore Kids Workbooks →</span>
+                </a>
+
                 <a href="#tools" class="division-card div-math">
                     <div>
                         <span class="div-lang-badge">English &amp; Japanese</span>
                         <h3>LogiGrit Math</h3>
-                        <div class="div-subtitle">Arithmetic, Algebra, Graphs &amp; Logic Puzzles</div>
-                        <p>Visual addition drills (1-digit to 4-digit), free interactive browser practice tools, and progressive math &amp; logic puzzle workbooks.</p>
+                        <div class="div-subtitle">Algebra, Graphs &amp; Logic Puzzles</div>
+                        <p>Free interactive browser drills for algebra and function graphs, alongside progressive math &amp; logic puzzle books for students and adults.</p>
                     </div>
-                    <span class="div-jump">Explore Tools &amp; Books →</span>
+                    <span class="div-jump">Explore Tools &amp; Puzzles →</span>
                 </a>
 
                 <a href="#books" onclick="filterBooks('art', document.getElementById('tab-art'))" class="division-card div-art">
@@ -1129,27 +1381,29 @@
                     <span class="div-jump">View Mathematical Flora →</span>
                 </a>
 
-                <a href="../#articles" class="division-card div-jp">
+                <a href="../#articles" class="division-card div-work">
                     <div>
-                        <span class="div-lang-badge">Japanese Portal</span>
+                        <span class="div-lang-badge">Japanese Portal (note)</span>
                         <h3>LogiGrit Math Work</h3>
                         <div class="div-subtitle">Workplace Logic &amp; Problem-Solving</div>
-                        <p>In Japanese, LogiGrit Lab also publishes practical essays on mathematical thinking, resolving workplace conflicts, and structured problem-solving.</p>
+                        <p>In Japanese, LogiGrit Lab publishes practical essays on mathematical thinking, resolving workplace conflicts, and structured problem-solving.</p>
                     </div>
-                    <span class="div-jump">Visit Japanese Portal →</span>
+                    <span class="div-jump">Read Essays on Japanese Portal →</span>
                 </a>
             </div>
         </section>
 
         <!-- ==================== SECTION 1: FREE WEB TOOLS ==================== -->
-        <section id="tools" class="section-block">
+        
+
+<section id="tools" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">LogiGrit Math — Free Web Tools</span>
                 <h2>Free Interactive Math Practice Tools</h2>
                 <p>No registration or app installation required. Practice directly from your smartphone, tablet, or desktop browser—from foundational arithmetic to high school math.</p>
             </div>
 
-            <div class="tools-grid">
+            <div class="tools-grid is-3cols">
 
                 <!-- Tool 1 -->
                 <article class="tool-card">
@@ -1177,9 +1431,7 @@
                             <a href="https://logigritlab.github.io/arithmetic-drill_EN/" class="btn-tool primary-lang" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'arithmetic_EN'});">
                                 Launch in English ↗
                             </a>
-                            <a href="https://logigritlab.github.io/arithmetic-drill_JP/" class="btn-tool" target="_blank" rel="noopener">
-                                Japanese UI ↗
-                            </a>
+                            
                         </div>
                         <div class="tool-crosslink">
                             📚 Looking for structured step-by-step workbooks? See our <a href="#books" onclick="filterBooks('drill', document.getElementById('tab-drill'));">Addition Drill Series (5 Books)</a>
@@ -1213,9 +1465,7 @@
                             <a href="https://logigritlab.github.io/algebra-calc-drill_EN/" class="btn-tool primary-lang" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'algebra_EN'});">
                                 Launch in English ↗
                             </a>
-                            <a href="https://logigritlab.github.io/algebra-calc-drill_JP/" class="btn-tool" target="_blank" rel="noopener">
-                                Japanese UI ↗
-                            </a>
+                            
                         </div>
                         <div class="tool-crosslink">
                             🧩 Enjoy analytical thinking? Try our <a href="#books" onclick="filterBooks('puzzle', document.getElementById('tab-puzzle'));">Math Logic Puzzle Books</a>
@@ -1249,106 +1499,90 @@
                             <a href="https://logigritlab.github.io/graph-function-drill_EN/" class="btn-tool primary-lang" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'graph_EN'});">
                                 Launch in English ↗
                             </a>
-                            <a href="https://logigritlab.github.io/graph-function-drill_JP/" class="btn-tool" target="_blank" rel="noopener">
-                                Japanese UI ↗
-                            </a>
+                            
                         </div>
                     </div>
                 </article>
 
-                <!-- Tool 4 -->
-                <article class="tool-card">
-                    <div>
-                        <div class="tool-header">
-                            <div class="tool-icon icon-teal">
-                                <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3m15.364-6.364l-12.728 12.728" /></svg>
-                            </div>
-                            <div>
-                                <span class="tool-target">High School Math (Trigonometry)</span>
-                                <h3 class="tool-title">Trigonometric Functions Practice</h3>
-                            </div>
-                        </div>
-                        <p class="tool-desc">
-                            Covers 13 essential trigonometry topics from right-triangle ratios and unit circles to addition theorems, double/half-angle formulas, and wave synthesis with visual diagrams. (Currently available in Japanese interface).
-                        </p>
-                        <ul class="tool-specs">
-                            <li>🎯 13 Topics + Comprehensive Random</li>
-                            <li>🔄 One-tap Degrees (°) / Radians (π) switch</li>
-                            <li>📋 Formula Cheat Sheet &amp; Visual Guides</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <div class="tool-actions">
-                            <a href="https://logigritlab.github.io/trigonometric_functions_JP/" class="btn-tool full-span" target="_blank" rel="noopener">
-                                Open Trigonometry Practice (Japanese UI) ↗
-                            </a>
-                        </div>
-                    </div>
-                </article>
+                
 
             </div>
         </section>
 
         <!-- ==================== SECTION 2: PUZZLE LAB ==================== -->
-        <section id="puzzle-lab" class="section-block">
+                <section id="puzzle-lab" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">LogiGrit Math — Puzzles</span>
-                <h2>Try a Sample Puzzle: Pause and Think First</h2>
-                <p>Sample problems from our published puzzle books. Take a moment to look for patterns and test your ideas before opening the hint or explanation.</p>
+                <h2>Try 3 Sample Puzzles: Beginner to Advanced</h2>
+                <p>Selected from our workbook <em>Find the Hidden Rule: 60 Aha! Number Puzzles</em>. Spot the hidden rule before opening the explanation.</p>
             </div>
 
             <div class="puzzle-lab-box">
                 <div class="puzzle-tabs" role="tablist">
-                    <button type="button" class="p-tab active" onclick="showPuzzle(0, this)">Puzzle #1: Number Sequence</button>
-                    <button type="button" class="p-tab" onclick="showPuzzle(1, this)">Puzzle #2: Alphametic Logic</button>
-                    <button type="button" class="p-tab" onclick="showPuzzle(2, this)">Puzzle #3: Remainder Cycle</button>
+                    <button type="button" class="p-tab active" onclick="showPuzzle(0, this)">Beginner ★☆☆☆☆: Pyramid</button>
+                    <button type="button" class="p-tab" onclick="showPuzzle(1, this)">Intermediate ★★★☆☆: 4 Corners</button>
+                    <button type="button" class="p-tab" onclick="showPuzzle(2, this)">Advanced ★★★★★: Mystery Operation</button>
                 </div>
 
-                <!-- Sample 1 -->
+                <!-- Beginner: Puzzle 1-1 -->
                 <div class="puzzle-panel active" id="p-panel-0">
-                    <p class="puzzle-q-text">[Puzzle #1] The following sequence of numbers follows a specific rule. What number goes into "?"?</p>
-                    <div class="puzzle-math-box">2 → 5 → 10 → 17 → 26 → ?</div>
-                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'seq_2_5_10'});">
+                    <p class="puzzle-q-text">[Beginner] Find the hidden rule in this number pyramid. What number goes at the top "?"?</p>
+                    <div class="puzzle-math-box" style="line-height:1.6;">
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ ? ]<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;[11] [13]<br>
+                        &nbsp;&nbsp;[ 5] [ 6] [ 7]<br>
+                        [ 1] [ 4] [ 2] [ 5]
+                    </div>
+                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'en_p1_1'});">
                         <summary>💡 Reveal Answer &amp; Explanation</summary>
                         <div class="puzzle-answer-body">
-                            <p><strong>[Answer: 37]</strong><br>Look at the differences between consecutive numbers: 5 − 2 = 3, 10 − 5 = 5, 17 − 10 = 7, 26 − 17 = 9. The difference increases by 2 at each step (+3, +5, +7, +9). Therefore, the next difference is 9 + 2 = 11, giving 26 + 11 = <strong>37</strong>.</p>
+                            <p><strong>[Answer: 24]</strong><br>Add two adjacent numbers below to get the number directly above them (1+4=5, 4+2=6, 2+5=7...). Therefore, the top is 11 + 13 = <strong>24</strong>.</p>
                         </div>
                     </details>
                     <div class="puzzle-book-bridge">
-                        <span>Explore 60 number pattern puzzles in our workbook:</span>
+                        <span>Explore all 60 pattern puzzles across 15 formats:</span>
                         <a href="https://www.amazon.com/dp/B0HTVXK5NS" target="_blank" rel="noopener">Find the Hidden Rule: 60 Aha! Number Puzzles on Amazon ↗</a>
                     </div>
                 </div>
 
-                <!-- Sample 2 -->
+                <!-- Intermediate: Puzzle 6-4 -->
                 <div class="puzzle-panel" id="p-panel-1">
-                    <p class="puzzle-q-text">[Puzzle #2] A, B, and C are distinct single-digit numbers. When the multiplication below holds true, what digits do A, B, and C represent? (AB is a 2-digit number and AAA is a 3-digit number.)</p>
-                    <div class="puzzle-math-box">AB × C = AAA</div>
-                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'alphametic_abc'});">
-                        <summary>💡 Reveal Thinking Hint</summary>
+                    <p class="puzzle-q-text">[Intermediate] Four corner numbers determine the center number. What goes into "?"?</p>
+                    <div class="puzzle-math-box" style="line-height:1.7;">
+                        (1) TL:2, TR:3, BL:4, BR:5 → Center <strong>22</strong><br>
+                        (2) TL:3, TR:5, BL:6, BR:4 → Center <strong>42</strong><br>
+                        (3) TL:4, TR:6, BL:5, BR:7 → Center <strong>?</strong>
+                    </div>
+                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'en_p6_4'});">
+                        <summary>💡 Reveal Answer &amp; Explanation</summary>
                         <div class="puzzle-answer-body">
-                            <p><strong>[Key Insight]</strong><br>Any 3-digit number with identical digits "AAA" can be factored as 111 × A, which further breaks down into <strong>3 × 37 × A</strong>. Since AB is a two-digit number and C is a single-digit number, focusing on the prime factor 37 leads directly to the solution!</p>
+                            <p><strong>[Answer: 58]</strong><br>Multiply diagonally opposite corners and add the two products (2×5 + 3×4 = 22, 3×4 + 5×6 = 42). So 4×7 + 6×5 = 28 + 30 = <strong>58</strong>.</p>
                         </div>
                     </details>
                     <div class="puzzle-book-bridge">
-                        <span>From our collection of progressive math and logic challenges:</span>
-                        <a href="https://www.amazon.com/dp/B0HC3V6169" target="_blank" rel="noopener">Challenging Math &amp; Logic Puzzles on Amazon ↗</a>
+                        <span>Explore all 60 pattern puzzles across 15 formats:</span>
+                        <a href="https://www.amazon.com/dp/B0HTVXK5NS" target="_blank" rel="noopener">Find the Hidden Rule: 60 Aha! Number Puzzles on Amazon ↗</a>
                     </div>
                 </div>
 
-                <!-- Sample 3 -->
+                <!-- Advanced: Puzzle 15-2 -->
                 <div class="puzzle-panel" id="p-panel-2">
-                    <p class="puzzle-q-text">[Puzzle #3] Multiply the number 2 by itself 100 times. When you divide this resulting number by 5, what is the remainder?</p>
-                    <div class="puzzle-math-box">2 × 2 × … × 2 (100 times) ÷ 5 → Remainder = ?</div>
-                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'mod_2_100'});">
-                        <summary>💡 Reveal Thinking Hint</summary>
+                    <p class="puzzle-q-text">[Advanced] Each pair of numbers undergoes a hidden "mystery operation" to produce the result on the right. What goes into "?"?</p>
+                    <div class="puzzle-math-box" style="line-height:1.7;">
+                        ( 1 , 4 ) → <strong>5</strong><br>
+                        ( 2 , 3 ) → <strong>17</strong><br>
+                        ( 2 , 5 ) → <strong>57</strong><br>
+                        ( 3 , 4 ) → <strong>?</strong>
+                    </div>
+                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'en_p15_2'});">
+                        <summary>💡 Reveal Answer &amp; Explanation</summary>
                         <div class="puzzle-answer-body">
-                            <p><strong>[Key Insight]</strong><br>You don't need to calculate 2¹⁰⁰ directly. Write out the first several powers of 2 (2¹ = 2, 2² = 4, 2³ = 8, 2⁴ = 16, 2⁵ = 32...) and observe how the last digit (or the remainder when divided by 5) repeats in a cycle of 4 steps.</p>
+                            <p><strong>[Answer: 145]</strong><br>Raise each number to the power of the other and add the two results (a<sup>b</sup> + b<sup>a</sup>): 1<sup>4</sup> + 4<sup>1</sup> = 5, 2<sup>3</sup> + 3<sup>2</sup> = 17, 2<sup>5</sup> + 5<sup>2</sup> = 57. Therefore, 3<sup>4</sup> + 4<sup>3</sup> = 81 + 64 = <strong>145</strong>.</p>
                         </div>
                     </details>
                     <div class="puzzle-book-bridge">
-                        <span>Challenge yourself from beginner to advanced levels:</span>
-                        <a href="https://www.amazon.com/dp/B0HC3V6169" target="_blank" rel="noopener">Challenging Math &amp; Logic Puzzles on Amazon ↗</a>
+                        <span>Explore all 60 pattern puzzles across 15 formats:</span>
+                        <a href="https://www.amazon.com/dp/B0HTVXK5NS" target="_blank" rel="noopener">Find the Hidden Rule: 60 Aha! Number Puzzles on Amazon ↗</a>
                     </div>
                 </div>
             </div>
@@ -1359,245 +1593,131 @@
             <div class="section-head">
                 <span class="section-eyebrow">Published Books — Math &amp; Math Art</span>
                 <h2>English Edition Books on Amazon Kindle (All 8 Titles)</h2>
-                <p>All English titles are available on Amazon Kindle and enrolled in Kindle Unlimited. Looking for Japanese editions? Visit our <a href="../#books" style="color:var(--primary); font-weight:700;">Japanese Catalog (全8冊)</a>.</p>
+                <p>All English titles are available on Amazon Kindle and enrolled in Kindle+. Looking for Japanese editions? Visit our <a href="../#books" style="color:var(--primary); font-weight:700;">Japanese Catalog (全8冊)</a>.</p>
             </div>
 
             <!-- Filter Tabs -->
             <div class="books-filter-bar" role="tablist">
-                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">All English Titles (8)</button>
+                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">All Series (4)</button>
                 <button type="button" class="b-filter-btn" id="tab-art" onclick="filterBooks('art', this)">Math Art (1)</button>
-                <button type="button" class="b-filter-btn" id="tab-drill" onclick="filterBooks('drill', this)">Addition Workbooks (5)</button>
+                <button type="button" class="b-filter-btn" id="tab-drill" onclick="filterBooks('drill', this)">Addition Workbooks (Complete + Steps 1–4)</button>
                 <button type="button" class="b-filter-btn" id="tab-puzzle" onclick="filterBooks('puzzle', this)">Math &amp; Logic Puzzles (2)</button>
             </div>
 
             <!-- Books Grid -->
             <div class="books-grid">
 
-                <!-- 1. MATHEMATICAL FLORA -->
                 <article class="book-card featured-art" data-category="art">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-art">
-                                <span class="cover-pill" style="background:var(--art-color);">LogiGrit Math Art</span>
-                                <div class="cover-main-heading" style="color:#831843;">MATHEMATICAL<br>FLORA</div>
-                                <div class="cover-Diagram" style="color:#be185d;">80 Botanical<br>Plates</div>
-                                <span class="cover-series-foot">With Python Code</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="../images/books/01_Image%20of%20MATHEMATICAL%20FLORA_%20Botanical%20Illustrations%20Drawn%20with%20Mathematical%20Functions%20%28English%20Edit.jpg" data-zoom-alt="MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions" aria-label="MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions (Click to zoom)">
+                                <img src="../images/books/01_Image%20of%20MATHEMATICAL%20FLORA_%20Botanical%20Illustrations%20Drawn%20with%20Mathematical%20Functions%20%28English%20Edit.jpg" alt="MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
                                     <span class="tag-art-badge">New • Math Art</span>
-                                    <span class="tag-ku">Kindle Unlimited</span>
+                                    <span class="tag-ku">Kindle+</span>
                                 </div>
                                 <h3 class="book-title">MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions</h3>
                                 <p class="book-subnote">5 Chapters • 80 Plates • Python Sample Included</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            A graphic art book featuring 80 flowers and plants—from cherry blossoms and roses to sunflowers and monstera—drawn purely with trigonometry, spirals, and Bézier curves. Includes generating formulas, symbol guides, and a standard-library Python script.
-                        </p>
+                        <p class="book-body-desc">A graphic art book featuring 80 flowers and plants—from cherry blossoms and roses to sunflowers and monstera—drawn purely with trigonometry, spirals, and Bézier curves. Includes generating formulas, symbol guides, and a standard-library Python script.</p>
                     </div>
-                    <a href="https://www.amazon.com/dp/B0HSRNDKKP" class="btn-book-link btn-art" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HSRNDKKP_MATHEMATICAL_FLORA_EN'});">
-                        View on Amazon Kindle ↗
-                    </a>
+                    <div class="book-store-actions">
+                        <a href="https://www.amazon.com/dp/B0HSRNDKKP" class="btn-book-link btn-art" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HSRNDKKP_MATHEMATICAL_FLORA_EN'});">
+                            View on Amazon ↗
+                        </a>
+                    </div>
                 </article>
 
-                <!-- 2. 1-Digit to 4-Digit! Step-by-Step Addition Drill -->
                 <article class="book-card featured-book" data-category="drill">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-all">
-                                <span class="cover-pill" style="background:#dc2626;">Complete Edition</span>
-                                <div class="cover-main-heading" style="color:#1e3a8a;">1-Digit to<br>4-Digit!<br><span style="color:#b45309;">Addition Drill</span></div>
-                                <div class="cover-Diagram">Steps 1–4<br>All-in-One</div>
-                                <span class="cover-series-foot">Lifelong Math Skills</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="../images/books/05_Image%20of%201-Digit%20to%204-Digit%21%20Step-by-Step%20Addition%20Drill%20%28Lifelong%20Basic%20Math%20Skills%20Series%29%20%28Englis.jpg" data-zoom-alt="1-Digit to 4-Digit! Step-by-Step Addition Drill" aria-label="1-Digit to 4-Digit! Step-by-Step Addition Drill (Click to zoom)">
+                                <img src="../images/books/05_Image%20of%201-Digit%20to%204-Digit%21%20Step-by-Step%20Addition%20Drill%20%28Lifelong%20Basic%20Math%20Skills%20Series%29%20%28Englis.jpg" alt="1-Digit to 4-Digit! Step-by-Step Addition Drill" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
+                                    <span class="tag-ku">Kindle+</span>
                                     <span class="tag-age">Ages 6–9 (Grades 1–3)</span>
                                 </div>
                                 <h3 class="book-title">1-Digit to 4-Digit! Step-by-Step Addition Drill</h3>
                                 <p class="book-subnote">Complete 4-in-1 Compilation • Lifelong Basic Math Skills Series</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            Combines all four steps of our visual addition series into a single comprehensive workbook—from 10-frame single-digit addition and regrouping to multi-digit column addition up to 4 digits.
-                        </p>
+                        <p class="book-body-desc">Combines all four steps of our visual addition series into a single comprehensive workbook—from 10-frame single-digit addition and regrouping to multi-digit column addition up to 4 digits.</p>
                     </div>
-                    <a href="https://www.amazon.com/dp/B0HQCBHB2Q" class="btn-book-link" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HQCBHB2Q_Addition_All_EN'});">
-                        View on Amazon Kindle ↗
-                    </a>
+                    <div class="book-store-actions">
+                        <a href="https://www.amazon.com/dp/B0HQCBHB2Q" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HQCBHB2Q_Addition_All_EN'});">
+                            View on Amazon ↗
+                        </a>
+                        <div style="margin-top:8px; font-size:0.76rem; color:var(--text-muted); line-height:1.6;">
+                            Individual Volumes:
+                            <a href="https://www.amazon.com/dp/B0HFG9V8HF" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">Step 1</a> /
+                            <a href="https://www.amazon.com/dp/B0HH2LY4VJ" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">Step 2</a> /
+                            <a href="https://www.amazon.com/dp/B0HKJVMH5T" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">Step 3</a> /
+                            <a href="https://www.amazon.com/dp/B0HMQXT1TC" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">Step 4</a>
+                        </div>
+                    </div>
                 </article>
 
-                <!-- 3. Challenging Math & Logic Puzzles -->
                 <article class="book-card" data-category="puzzle">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-en50">
-                                <span class="cover-pill" style="background:#f59e0b; color:#0f172a;">50 Puzzles</span>
-                                <div class="cover-main-heading" style="color:#1d4ed8;">Challenging<br>Math &amp; Logic<br>Puzzles</div>
-                                <div class="cover-Diagram">＋ － × ÷</div>
-                                <span class="cover-series-foot">Build Grit in AI Age</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="../images/books/15_Image%20of%20Challenging%20Math%20%26%20Logic%20Puzzles_%20Build%20Grit%2C%20Critical%20Thinking%2C%20and%20Problem-Solving%20Skills.jpg" data-zoom-alt="Challenging Math & Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI" aria-label="Challenging Math & Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI (Click to zoom)">
+                                <img src="../images/books/15_Image%20of%20Challenging%20Math%20%26%20Logic%20Puzzles_%20Build%20Grit%2C%20Critical%20Thinking%2C%20and%20Problem-Solving%20Skills.jpg" alt="Challenging Math & Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
-                                    <span class="tag-age">Students &amp; Adults</span>
+                                    <span class="tag-ku">Kindle+</span>
+                                    <span class="tag-age">Students & Adults</span>
                                 </div>
-                                <h3 class="book-title">Challenging Math &amp; Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI</h3>
-                                <p class="book-subnote">Progressive Logic &amp; Number Problems</p>
+                                <h3 class="book-title">Challenging Math & Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI</h3>
+                                <p class="book-subnote">Progressive Logic & Number Problems</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            50 carefully crafted math and logic puzzles from beginner to advanced levels. Designed with a clean one-puzzle-per-page layout followed immediately by clear step-by-step explanations.
-                        </p>
+                        <p class="book-body-desc">50 carefully crafted math and logic puzzles from beginner to advanced levels. Designed with a clean one-puzzle-per-page layout followed immediately by clear step-by-step explanations.</p>
                     </div>
-                    <a href="https://www.amazon.com/dp/B0HC3V6169" class="btn-book-link" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HC3V6169_Challenging_Puzzles_EN'});">
-                        Buy on Amazon Kindle ↗
-                    </a>
+                    <div class="book-store-actions">
+                        <a href="https://www.amazon.com/dp/B0HC3V6169" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HC3V6169_Challenging_Puzzles_EN'});">
+                            View on Amazon ↗
+                        </a>
+                    </div>
                 </article>
 
-                <!-- 4. Find the Hidden Rule 60 Aha! Number Puzzles -->
                 <article class="book-card" data-category="puzzle">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-p60">
-                                <span class="cover-pill" style="background:#eab308; color:#0f172a;">60 Puzzles</span>
-                                <div class="cover-main-heading" style="color:#1e3a8a;">Find the<br>Hidden Rule<br><span style="color:#2563eb; font-size:0.85rem;">60 Aha!</span></div>
-                                <div class="cover-Diagram"> [ ? ]<br>22 | 30<br>10|12|18</div>
-                                <span class="cover-series-foot" style="color:#1d4ed8;">Number Puzzles</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="../images/books/04_Image%20of%20Find%20the%20Hidden%20Rule%2060%20Aha%21%20Number%20Puzzles_%20Thinking%20Skills%20Puzzles%20for%20Kids%20and%20Adults%20%28E.jpg" data-zoom-alt="Find the Hidden Rule 60 Aha! Number Puzzles: Thinking Skills Puzzles for Kids and Adults" aria-label="Find the Hidden Rule 60 Aha! Number Puzzles: Thinking Skills Puzzles for Kids and Adults (Click to zoom)">
+                                <img src="../images/books/04_Image%20of%20Find%20the%20Hidden%20Rule%2060%20Aha%21%20Number%20Puzzles_%20Thinking%20Skills%20Puzzles%20for%20Kids%20and%20Adults%20%28E.jpg" alt="Find the Hidden Rule 60 Aha! Number Puzzles: Thinking Skills Puzzles for Kids and Adults" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
-                                    <span class="tag-age">Kids &amp; Adults</span>
+                                    <span class="tag-ku">Kindle+</span>
+                                    <span class="tag-age">Kids & Adults</span>
                                 </div>
                                 <h3 class="book-title">Find the Hidden Rule 60 Aha! Number Puzzles: Thinking Skills Puzzles for Kids and Adults</h3>
-                                <p class="book-subnote">60 Pattern Recognition &amp; Thinking Skills Challenges</p>
+                                <p class="book-subnote">60 Pattern Recognition & Thinking Skills Challenges</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            Discover the hidden rules behind number arrangements and sequences across 60 engaging puzzles. Builds foundational intuition for patterns, sequences, and logical deduction for both kids and adults.
-                        </p>
+                        <p class="book-body-desc">Discover the hidden rules behind number arrangements and sequences across 60 engaging puzzles. Builds foundational intuition for patterns, sequences, and logical deduction for both kids and adults.</p>
                     </div>
-                    <a href="https://www.amazon.com/dp/B0HTVXK5NS" class="btn-book-link" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HTVXK5NS_Find_Hidden_Rule_60_EN'});">
-                        Buy on Amazon Kindle ↗
-                    </a>
-                </article>
-
-                <!-- 5. Addition Step 1 -->
-                <article class="book-card" data-category="drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s1">
-                                <span class="cover-pill" style="background:#ea580c;">Visual Learning</span>
-                                <div class="cover-main-heading" style="color:#1e3a8a;">ADDITION<br><span style="font-size:0.65rem; color:#0284c7;">Step 1</span></div>
-                                <div class="cover-Diagram">4 + 3 = 7</div>
-                                <span class="cover-series-foot">Addition up to 10</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
-                                    <span class="tag-age">Ages 6–7 (Grade 1)</span>
-                                </div>
-                                <h3 class="book-title">Addition Step 1: Addition up to 10: Visual Learning: First Addition</h3>
-                                <p class="book-subnote">Lifelong Basic Math Skills Series</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            Builds the first foundation of single-digit addition up to 10 (no regrouping) using intuitive 10-frame dot diagrams so early learners visually grasp number quantities.
-                        </p>
+                    <div class="book-store-actions">
+                        <a href="https://www.amazon.com/dp/B0HTVXK5NS" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HTVXK5NS_Find_Hidden_Rule_60_EN'});">
+                            View on Amazon ↗
+                        </a>
                     </div>
-                    <a href="https://www.amazon.com/dp/B0HFG9V8HF" class="btn-book-link" target="_blank" rel="noopener">
-                        Buy on Amazon Kindle ↗
-                    </a>
-                </article>
-
-                <!-- 6. Addition Step 2 -->
-                <article class="book-card" data-category="drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s2">
-                                <span class="cover-pill" style="background:#16a34a;">Make 10 to Add!</span>
-                                <div class="cover-main-heading" style="color:#4f46e5;">ADDITION<br><span style="font-size:0.65rem; color:#16a34a;">Step 2</span></div>
-                                <div class="cover-Diagram">8 + 5 = ?</div>
-                                <span class="cover-series-foot">Single-Digit Over 10</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
-                                    <span class="tag-age">Ages 6–7 (Grade 1)</span>
-                                </div>
-                                <h3 class="book-title">Addition Step 2: Single-Digit Addition Over 10: Make 10 to Add! Visual Regrouping Made Easy!</h3>
-                                <p class="book-subnote">Lifelong Basic Math Skills Series</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            Visualizes the process of "making 10" using 10-frames for single-digit addition over 10. Helps children understand why regrouping works and transition smoothly to number calculations.
-                        </p>
-                    </div>
-                    <a href="https://www.amazon.com/dp/B0HH2LY4VJ" class="btn-book-link" target="_blank" rel="noopener">
-                        Buy on Amazon Kindle ↗
-                    </a>
-                </article>
-
-                <!-- 7. Addition Step 3 -->
-                <article class="book-card" data-category="drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s3">
-                                <span class="cover-pill" style="background:#6b21a8;">Column Addition</span>
-                                <div class="cover-main-heading" style="color:#6b21a8;">ADDITION<br><span style="font-size:0.65rem;">Step 3</span></div>
-                                <div class="cover-Diagram">  37<br>+ 25</div>
-                                <span class="cover-series-foot">2-Digit up to 99</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
-                                    <span class="tag-age">Ages 6–8 (Grades 1–2)</span>
-                                </div>
-                                <h3 class="book-title">Addition Step 3: 2-Digit Addition (Answers up to 99): Master Regrouping with Column Addition!</h3>
-                                <p class="book-subnote">Lifelong Basic Math Skills Series</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            Introduces tens and ones place value alongside vertical column addition procedures, guiding students step by step through 2-digit addition with regrouping up to 99.
-                        </p>
-                    </div>
-                    <a href="https://www.amazon.com/dp/B0HKJVMH5T" class="btn-book-link" target="_blank" rel="noopener">
-                        Buy on Amazon Kindle ↗
-                    </a>
-                </article>
-
-                <!-- 8. Addition Step 4 -->
-                <article class="book-card" data-category="drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s4">
-                                <span class="cover-pill" style="background:#1e40af;">Bigger Numbers</span>
-                                <div class="cover-main-heading" style="color:#0284c7;">ADDITION<br><span style="font-size:0.65rem; color:#1e40af;">Step 4</span></div>
-                                <div class="cover-Diagram">  376<br>+ 258</div>
-                                <span class="cover-series-foot">3- &amp; 4-Digit Answers</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle Unlimited</span>
-                                    <span class="tag-age">Ages 7–9 (Grades 2–3)</span>
-                                </div>
-                                <h3 class="book-title">Addition Step 4: 3- and 4-Digit Answers: Master Bigger Numbers!</h3>
-                                <p class="book-subnote">Lifelong Basic Math Skills Series</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            Builds confidence with larger numbers by practicing column addition from the ones place up to the thousands place across progressive multi-digit patterns.
-                        </p>
-                    </div>
-                    <a href="https://www.amazon.com/dp/B0HMQXT1TC" class="btn-book-link" target="_blank" rel="noopener">
-                        Buy on Amazon Kindle ↗
-                    </a>
                 </article>
 
             </div>
+
+
+
 
             <!-- Author Store Banner -->
             <div class="store-banner">
@@ -1647,18 +1767,72 @@
             </div>
         </section>
 
-    </main>
+    
+<!-- LOGIGRIT:SNS:START -->
+<section id="sns" class="section-block lg-section-wrap" aria-label="Follow LogiGrit Lab">
+  <div class="section-head">
+    <span class="section-eyebrow">Social Media &amp; Essays</span>
+    <h2>Follow LogiGrit Lab</h2>
+    <p>Follow updates across all four divisions—new workbooks, free browser math drills, mathematical botanical art, and essays.</p>
+  </div>
+  <div class="lg-4grid">
+    <article class="lg-card is-kids">
+      <span class="lg-badge">Ages 6–12 · Visual Math</span>
+      <h3>LogiGrit Math for Kids</h3>
+      <p>Visual arithmetic workbooks (10-frames &amp; column math) and free browser drills helping kids see the "why" behind numbers.</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-x" href="https://x.com/logigritkids_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+          <a class="lg-sns-chip is-instagram" href="https://www.instagram.com/logigritkids_en/" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+          <a class="lg-sns-chip is-threads" href="https://www.threads.net/@logigritkids_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a>
+          <a class="lg-sns-chip is-bluesky" href="https://bsky.app/profile/logigritkids-en.bsky.social" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span>Bluesky</span></a>
+          <a class="lg-sns-chip is-mastodon" href="https://mastodon.social/@logigritkids_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span>Mastodon</span></a>
+      </div>
+    </article>
+    <article class="lg-card is-math">
+      <span class="lg-badge">Puzzles &amp; Math Drills</span>
+      <h3>LogiGrit Math</h3>
+      <p>Math &amp; logic puzzles, step-by-step workbooks, and free interactive browser drills to cultivate logical thinking and grit.</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-x" href="https://x.com/logigritmath_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+          <a class="lg-sns-chip is-instagram" href="https://www.instagram.com/logigritmath_en/" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+          <a class="lg-sns-chip is-threads" href="https://www.threads.net/@logigritmath_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a>
+          <a class="lg-sns-chip is-bluesky" href="https://bsky.app/profile/logigritmath-en.bsky.social" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span>Bluesky</span></a>
+          <a class="lg-sns-chip is-mastodon" href="https://mastodon.social/@logigritmath_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span>Mastodon</span></a>
+      </div>
+    </article>
+    <article class="lg-card is-art">
+      <span class="lg-badge">Generative Math Art</span>
+      <h3>LogiGrit Math Art</h3>
+      <p>Botanical &amp; geometric illustrations drawn purely with mathematical functions. Creator of MATHEMATICAL FLORA.</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-x" href="https://x.com/logigritart_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+          <a class="lg-sns-chip is-instagram" href="https://www.instagram.com/logigritart_en/" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+          <a class="lg-sns-chip is-threads" href="https://www.threads.net/@logigritart_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a>
+          <a class="lg-sns-chip is-bluesky" href="https://bsky.app/profile/logigritart-en.bsky.social" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span>Bluesky</span></a>
+          <a class="lg-sns-chip is-mastodon" href="https://mastodon.social/@logigritart_en" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span>Mastodon</span></a>
+      </div>
+    </article>
+    <article class="lg-card is-work">
+      <span class="lg-badge">Workplace Logic · JP</span>
+      <h3>LogiGrit Math Work</h3>
+      <p>Practical essays on applying mathematical thinking to real-world problem-solving and decision-making (published in Japanese on note).</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-note" href="https://note.com/logigrit_math" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>note (@logigrit_math · JP)</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+<!-- LOGIGRIT:SNS:END -->
+</main>
 
     <!-- ==================== FOOTER ==================== -->
     <footer class="site-footer">
         <div class="container">
             <h2 class="footer-links-title">Official Links</h2>
             <div class="footer-link-row">
-                <a href="https://www.amazon.com/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener">Amazon.com Author Page ↗</a>
-                <a href="https://www.amazon.co.jp/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener">Amazon.co.jp Author Page ↗</a>
-                <a href="https://www.instagram.com/logigritart_en/" class="sns-link" target="_blank" rel="noopener">Instagram (@logigritart_en) ↗</a>
-                <a href="https://note.com/logigrit_math" class="sns-link" target="_blank" rel="noopener">note (JP) ↗</a>
-                <a href="../" class="sns-link">Japanese Site</a>
+                <a href="https://www.amazon.com/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener noreferrer">Amazon.com Author Page ↗</a>
+                <a href="https://www.amazon.co.jp/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener noreferrer">Amazon.co.jp Author Page ↗</a>
+                <a href="https://note.com/logigrit_math" class="sns-link" target="_blank" rel="noopener noreferrer">note (JP) ↗</a>
             </div>
 
             <div class="footer-bottom">
@@ -1689,5 +1863,117 @@
             });
         }
     </script>
+
+<!-- LOGIGRIT:PORTAL_JS:START -->
+<script>
+(function() {
+  document.querySelectorAll('.lang-switch a.active').forEach((a) => {
+    a.addEventListener('click', (e) => e.preventDefault());
+  });
+})();
+</script>
+<!-- LOGIGRIT:PORTAL_JS:END -->
+<!-- LGL:ENHANCE_JS:START -->
+<script>
+(function () {
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+
+  document.querySelectorAll('a[target="_blank"]').forEach((a) => {
+    const rel = new Set((a.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+    rel.add('noopener'); rel.add('noreferrer');
+    a.setAttribute('rel', Array.from(rel).join(' '));
+  });
+
+  const bar = document.createElement('div');
+  bar.id = 'lgl-scroll-progress';
+  document.body.appendChild(bar);
+
+  const topBtn = document.createElement('button');
+  topBtn.id = 'lgl-back-to-top';
+  topBtn.type = 'button';
+  topBtn.setAttribute('aria-label', isEn ? 'Back to top' : 'ページ上部へ戻る');
+  topBtn.textContent = '↑';
+  topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  document.body.appendChild(topBtn);
+
+  const navLinks = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
+  const sections = navLinks.map((a) => ({ link: a, el: document.querySelector(a.getAttribute('href')) })).filter((s) => s.el);
+
+  const onScroll = () => {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (maxScroll > 0 ? Math.min(100, (window.scrollY / maxScroll) * 100) : 0) + '%';
+    topBtn.classList.toggle('is-visible', window.scrollY > 380);
+    let current = null;
+    const offset = window.scrollY + 130;
+    for (const s of sections) { if (s.el.offsetTop <= offset) current = s.link; }
+    navLinks.forEach((a) => a.classList.toggle('is-active', a === current));
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const header = document.querySelector('.site-header');
+  const headerInner = document.querySelector('.header-inner');
+  const mainNavList = document.querySelector('.main-nav');
+  if (header && headerInner && mainNavList) {
+    const langSwitch = headerInner.querySelector('.lang-switch');
+    const rightWrap = document.createElement('div');
+    rightWrap.className = 'header-right-group';
+    if (langSwitch) { langSwitch.parentNode.insertBefore(rightWrap, langSwitch); rightWrap.appendChild(langSwitch); }
+    else { headerInner.appendChild(rightWrap); }
+
+    const menuBtn = document.createElement('button');
+    menuBtn.type = 'button'; menuBtn.className = 'lgl-mobile-menu-btn';
+    menuBtn.setAttribute('aria-label', isEn ? 'Toggle menu' : 'メニューを開閉');
+    menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = '☰';
+    rightWrap.appendChild(menuBtn);
+
+    const drawer = document.createElement('div');
+    drawer.className = 'lgl-mobile-drawer';
+    drawer.innerHTML = '<ul>' + mainNavList.innerHTML + '</ul>';
+    header.appendChild(drawer);
+
+    const toggleDrawer = (forceClose = false) => {
+      const open = forceClose ? false : !drawer.classList.contains('is-open');
+      drawer.classList.toggle('is-open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '✕' : '☰';
+    };
+    menuBtn.addEventListener('click', () => toggleDrawer());
+    drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggleDrawer(true)));
+  }
+
+  const lb = document.createElement('div');
+  lb.id = 'lgl-lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
+  lb.innerHTML = `<div class="lgl-lb-dialog"><button type="button" class="lgl-lb-close" aria-label="${isEn ? 'Close' : '閉じる'}">&times;</button><img class="lgl-lb-img" src="" alt=""><p class="lgl-lb-caption"></p></div>`;
+  document.body.appendChild(lb);
+
+  const lbImg = lb.querySelector('.lgl-lb-img');
+  const lbCap = lb.querySelector('.lgl-lb-caption');
+  const closeLb = () => lb.classList.remove('is-open');
+  lb.querySelector('.lgl-lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+
+  document.querySelectorAll('.book-cover-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      lbImg.src = btn.getAttribute('data-zoom-src') || '';
+      lbImg.alt = btn.getAttribute('data-zoom-alt') || '';
+      lbCap.textContent = btn.getAttribute('data-zoom-alt') || '';
+      lb.classList.add('is-open');
+    });
+  });
+
+  if ('IntersectionObserver' in window) {
+    const targets = document.querySelectorAll('.division-card, .tool-card, .book-card, .note-card, .about-card, .lg-card');
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add('lgl-visible'); obs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    targets.forEach((el) => { el.classList.add('lgl-reveal'); io.observe(el); });
+  }
+})();
+</script>
+<!-- LGL:ENHANCE_JS:END -->
 </body>
 </html>
