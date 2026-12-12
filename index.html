@@ -19,7 +19,7 @@
     <meta property="og:locale" content="ja_JP">
     <meta property="og:title" content="LogiGrit Lab | 数理と論理で世界をひもとく研究所">
     <meta property="og:description" content="算数・数学の無料Web演習とドリル、数式で描く植物アート、仕事の問題解決に活きる論理思考まで。">
-    <meta property="og:image" content="images/logo.png">
+    <meta property="og:image" content="https://logigritlab.github.io/images/logo.png">
     <meta name="twitter:card" content="summary">
 
     <!-- Google Fonts: Inter, Noto Sans JP & JetBrains Mono -->
@@ -50,64 +50,24 @@
 
     <!-- JSON-LD 構造化データ -->
     <script type="application/ld+json">
-    [
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "LogiGrit Lab",
-        "description": "数理と論理の視点から、算数・数学教材、無料Web学習ツール、数理ボタニカルアート、仕事の問題解決論を制作・公開する研究所。",
-        "logo": "https://logigritlab.github.io/images/logo.png",
-        "subOrganization": [
-          { "@type": "EducationalOrganization", "name": "LogiGrit Math" },
-          { "@type": "Organization", "name": "LogiGrit Math Art" },
-          { "@type": "Organization", "name": "LogiGrit Math Work" }
-        ],
-        "sameAs": [
-          "https://note.com/logigrit_math",
-          "https://www.amazon.co.jp/stores/author/B0H7929DK7",
-          "https://www.amazon.com/stores/author/B0H7929DK7",
-          "https://www.instagram.com/logigritart_en/"
-        ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "たし算ドリルは「ステップ別（1〜4）」と「統合版」のどちらを選べばよいですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "今の学年や課題に合わせてピンポイントで取り組みたい場合はステップ別（1〜4）がおすすめです。基礎から大きな数の計算まで体系的に進めたい場合や、前のステップに戻って復習しながら学びたい場合は全4冊分（270ページ超）をまとめた統合版が便利です。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Kindle Unlimited（Kindle+）の読み放題に対応していますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "たし算ドリル、思考力・数字パズル、植物のアートブックを含むKindle版全タイトルが、AmazonのKindle+（旧Kindle Unlimited）の読み放題対象です。最新の対象状況は各Amazon商品ページにてご確認ください。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "無料のWeb学習ツールは会員登録やアプリのインストールが必要ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "不要です。スマートフォン、タブレット、PCのブラウザからページを開くだけで、どなたでもすぐに無料で練習を始められます。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "筆算の繰り上がりの書き方が学校と違っていても大丈夫ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "たし算ステップ3・4の筆算解説では繰り上がりの「1」を筆算の線の上に書く方法を採用していますが、学校で習う方法に合わせて書いても問題なく学習できます。"
-            }
-          }
-        ]
-      }
-    ]
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "LogiGrit Lab",
+      "description": "数理と論理の視点から、小学生向け算数ドリル、中高数学・思考力パズル、無料Web学習ツール、数理ボタニカルアート、仕事の問題解決論を制作・公開する研究所。",
+      "logo": "https://logigritlab.github.io/images/logo.png",
+      "subOrganization": [
+        { "@type": "EducationalOrganization", "name": "LogiGrit Math for Kids" },
+        { "@type": "EducationalOrganization", "name": "LogiGrit Math" },
+        { "@type": "Organization", "name": "LogiGrit Math Art" },
+        { "@type": "Organization", "name": "LogiGrit Math Work" }
+      ],
+      "sameAs": [
+        "https://www.amazon.co.jp/stores/author/B0H7929DK7",
+        "https://www.amazon.com/stores/author/B0H7929DK7",
+        "https://note.com/logigrit_math"
+      ]
+    }
     </script>
 
     <style>
@@ -1162,6 +1122,246 @@
             .puzzle-lab-box { padding: 20px 16px; }
         }
     </style>
+
+<!-- LOGIGRIT:PORTAL_CSS:START -->
+<style>
+.lg-section-wrap {
+  margin: 44px auto;
+  max-width: 1040px;
+}
+.lg-sec-head { margin-bottom: 20px; }
+.lg-sec-kicker {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #2563eb; margin-bottom: 4px;
+}
+.lg-sec-title { font-size: 1.5rem; font-weight: 800; margin: 0 0 6px; color: #0f172a; }
+.lg-sec-sub { font-size: 0.92rem; color: #64748b; margin: 0; }
+.lg-3col {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+@media (max-width: 820px) {
+  .lg-3col { grid-template-columns: 1fr; }
+}
+.lg-card {
+  background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px;
+  padding: 20px; display: flex; flex-direction: column; gap: 10px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.lg-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08); }
+.lg-card.is-kids { border-top: 4px solid #f59e0b; }
+.lg-card.is-math { border-top: 4px solid #2563eb; }
+.lg-card.is-art  { border-top: 4px solid #10b981; }
+.lg-badge {
+  display: inline-block; align-self: flex-start; font-size: 0.72rem; font-weight: 700;
+  padding: 3px 10px; border-radius: 999px; background: #f1f5f9; color: #334155;
+}
+.lg-card.is-kids .lg-badge { background: #fef3c7; color: #92400e; }
+.lg-card.is-math .lg-badge { background: #dbeafe; color: #1e40af; }
+.lg-card.is-art  .lg-badge { background: #d1fae5; color: #065f46; }
+.lg-card h3 { margin: 0; font-size: 1.12rem; font-weight: 800; color: #0f172a; }
+.lg-card p { margin: 0; font-size: 0.88rem; line-height: 1.6; color: #475569; flex: 1; }
+.lg-sns-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+.lg-sns-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 11px; border-radius: 999px; border: 1.5px solid #cbd5e1;
+  background: #f8fafc; color: #1e293b; font-size: 0.78rem; font-weight: 700;
+  text-decoration: none; transition: all 0.14s ease;
+}
+.lg-sns-chip:hover { background: #1e293b; border-color: #1e293b; color: #ffffff; }
+.lg-lang-toggle-fixed,
+.lg-lang-toggle-fixed a,
+.lg-lang-toggle-fixed span,
+.lg-lang-toggle-fixed button { cursor: pointer; }
+.btn-group:has(> a:only-child),
+.tool-actions:has(> a:only-child),
+.card-actions:has(> a:only-child) { grid-template-columns: 1fr !important; }
+</style>
+<!-- LOGIGRIT:PORTAL_CSS:END -->
+<!-- LGL:ENHANCE_CSS:START -->
+<style>
+:root {
+  --kids-color: #d97706;
+  --kids-border: #eab308;
+  --kids-bg: #fef9c3;
+  --kids-text: #854d0e;
+  --work-accent: #c2410c;
+  --work-soft: #ffedd5;
+  --work-text: #9a3412;
+}
+
+:focus-visible { outline: 2.5px solid var(--primary); outline-offset: 3px; border-radius: 6px; }
+
+#lgl-scroll-progress {
+  position: fixed; top: 0; left: 0; width: 0%; height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  z-index: 9999; pointer-events: none; transition: width 0.08s linear;
+}
+
+.lg-4grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+}
+@media (max-width: 780px) { .lg-4grid { grid-template-columns: 1fr !important; } }
+
+.division-card.div-kids { border-top-color: var(--kids-border); }
+.division-card.div-kids .div-subtitle { color: var(--kids-color); }
+.division-card.div-math { border-top-color: var(--math-color); }
+.division-card.div-math .div-subtitle { color: var(--math-color); }
+.division-card.div-art  { border-top-color: var(--art-color); }
+.division-card.div-art  .div-subtitle { color: var(--art-color); }
+.division-card.div-work { border-top-color: var(--work-accent); }
+.division-card.div-work .div-subtitle { color: var(--work-accent); }
+
+.lg-section-wrap { max-width: 1120px !important; margin: 0 auto !important; border-bottom: none !important; }
+.lg-card.is-kids { border-top: 4px solid var(--kids-border) !important; }
+.lg-card.is-kids .lg-badge { background: var(--kids-bg) !important; color: var(--kids-text) !important; }
+.lg-card.is-math { border-top: 4px solid var(--math-color) !important; }
+.lg-card.is-math .lg-badge { background: #dbeafe !important; color: #1e40af !important; }
+.lg-card.is-art  { border-top: 4px solid var(--art-color) !important; }
+.lg-card.is-art  .lg-badge { background: var(--art-bg) !important; color: var(--art-color) !important; }
+.lg-card.is-work { border-top: 4px solid var(--work-accent) !important; }
+.lg-card.is-work .lg-badge { background: var(--work-soft) !important; color: var(--work-text) !important; }
+
+.lg-sns-icon { width: 14px; height: 14px; flex-shrink: 0; display: inline-block; transition: transform 0.16s ease, color 0.16s ease; }
+.lg-sns-chip { gap: 6px !important; padding: 6px 12px !important; }
+.lg-sns-chip:hover .lg-sns-icon { transform: scale(1.1); color: #ffffff !important; }
+.lg-sns-chip.is-x .lg-sns-icon         { color: #0f172a; }
+.lg-sns-chip.is-instagram .lg-sns-icon { color: #e1306c; }
+.lg-sns-chip.is-threads .lg-sns-icon   { color: #111827; }
+.lg-sns-chip.is-bluesky .lg-sns-icon   { color: #0085ff; }
+.lg-sns-chip.is-mastodon .lg-sns-icon  { color: #6364ff; }
+.lg-sns-chip.is-note .lg-sns-icon      { color: #059669; }
+
+.lg-sns-chip.is-x:hover         { background: #0f172a !important; border-color: #0f172a !important; color: #ffffff !important; }
+.lg-sns-chip.is-instagram:hover { background: #e1306c !important; border-color: #e1306c !important; color: #ffffff !important; }
+.lg-sns-chip.is-threads:hover   { background: #111827 !important; border-color: #111827 !important; color: #ffffff !important; }
+.lg-sns-chip.is-bluesky:hover   { background: #0085ff !important; border-color: #0085ff !important; color: #ffffff !important; }
+.lg-sns-chip.is-mastodon:hover  { background: #6364ff !important; border-color: #6364ff !important; color: #ffffff !important; }
+.lg-sns-chip.is-note:hover      { background: #059669 !important; border-color: #059669 !important; color: #ffffff !important; }
+
+.tools-grid.is-3cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 960px) { .tools-grid.is-3cols { grid-template-columns: 1fr; } }
+
+.book-cover-btn {
+  position: relative; display: block; width: 106px; flex-shrink: 0; padding: 0;
+  border: 1px solid rgba(15, 23, 42, 0.14); border-radius: 8px; overflow: hidden;
+  background: #f8fafc; cursor: zoom-in; align-self: flex-start;
+  box-shadow: 0 6px 14px -4px rgba(15, 23, 42, 0.22), 0 2px 5px -2px rgba(15, 23, 42, 0.12);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease, border-color 0.2s ease;
+}
+.book-cover-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 14px 26px -6px rgba(15, 23, 42, 0.3), 0 4px 10px -4px rgba(15, 23, 42, 0.16);
+  border-color: var(--primary);
+}
+.book-cover-img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; background: #ffffff; }
+.book-zoom-badge {
+  position: absolute; right: 5px; bottom: 5px; width: 24px; height: 24px; border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72); color: #ffffff; font-size: 0.72rem;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transform: scale(0.85); transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.book-cover-btn:hover .book-zoom-badge, .book-cover-btn:focus-visible .book-zoom-badge { opacity: 1; transform: scale(1); }
+
+.main-nav { gap: 16px; }
+.main-nav a.is-active { color: var(--primary); position: relative; }
+.main-nav a.is-active::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -6px;
+  height: 2px; border-radius: 2px; background: var(--primary);
+}
+.header-right-group { display: flex; align-items: center; gap: 10px; }
+.lgl-mobile-menu-btn {
+  display: none; align-items: center; justify-content: center; width: 38px; height: 38px;
+  border-radius: 10px; border: 1.5px solid var(--border-strong); background: var(--bg-surface);
+  color: var(--text-main); font-size: 1.2rem; cursor: pointer;
+}
+.lgl-mobile-drawer {
+  display: none; border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.98); padding: 12px 24px 18px;
+}
+.lgl-mobile-drawer.is-open { display: block; }
+.lgl-mobile-drawer ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.lgl-mobile-drawer a {
+  display: block; padding: 9px 12px; border-radius: 8px; text-decoration: none;
+  font-weight: 700; font-size: 0.92rem; color: var(--text-main); background: var(--bg-page);
+}
+.lgl-mobile-drawer a:hover { background: var(--primary-light); color: var(--primary); }
+@media (max-width: 960px) { .lgl-mobile-menu-btn { display: inline-flex; } }
+
+#lgl-lightbox {
+  position: fixed; inset: 0; z-index: 10000; background: rgba(15, 23, 42, 0.84);
+  backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center;
+  padding: 24px; opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+#lgl-lightbox.is-open { opacity: 1; visibility: visible; }
+.lgl-lb-dialog { position: relative; max-width: min(92vw, 520px); display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lgl-lb-img { max-width: 100%; max-height: 78vh; border-radius: 10px; box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45); background: #ffffff; }
+.lgl-lb-caption { color: #f8fafc; font-size: 0.94rem; font-weight: 700; text-align: center; line-height: 1.5; }
+.lgl-lb-close {
+  position: absolute; top: -14px; right: -14px; width: 38px; height: 38px; border-radius: 999px;
+  border: none; background: #ffffff; color: #0f172a; font-size: 1.25rem; font-weight: 800;
+  cursor: pointer; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.lgl-lb-close:hover { background: #e2e8f0; }
+
+#lgl-back-to-top {
+  position: fixed; right: 20px; bottom: 22px; width: 44px; height: 44px; border-radius: 999px;
+  border: none; background: var(--brand-blue); color: #ffffff; font-size: 1.15rem; font-weight: 800;
+  cursor: pointer; box-shadow: 0 8px 20px rgba(30, 58, 138, 0.32);
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease, background 0.2s ease;
+  z-index: 9990;
+}
+#lgl-back-to-top.is-visible { opacity: 1; visibility: visible; transform: translateY(0); }
+#lgl-back-to-top:hover { background: var(--primary); }
+
+.lgl-reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+.lgl-reveal.lgl-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .lgl-reveal { opacity: 1; transform: none; transition: none; }
+  .book-cover-btn { transition: none; }
+}
+</style>
+<!-- LGL:ENHANCE_CSS:END -->
+<!-- LGL:SNS_ICONS_CSS:START -->
+<style>
+.lg-sns-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+  transition: transform 0.16s ease, color 0.16s ease;
+}
+.lg-sns-chip {
+  gap: 6px !important;
+  padding: 6px 12px !important;
+}
+.lg-sns-chip:hover .lg-sns-icon {
+  transform: scale(1.1);
+}
+.lg-sns-chip.is-x .lg-sns-icon         { color: #0f172a; }
+.lg-sns-chip.is-instagram .lg-sns-icon { color: #e1306c; }
+.lg-sns-chip.is-threads .lg-sns-icon   { color: #111827; }
+.lg-sns-chip.is-bluesky .lg-sns-icon   { color: #0085ff; }
+.lg-sns-chip.is-mastodon .lg-sns-icon  { color: #6364ff; }
+
+.lg-sns-chip.is-x:hover         { background: #0f172a; border-color: #0f172a; color: #ffffff; }
+.lg-sns-chip.is-instagram:hover { background: #e1306c; border-color: #e1306c; color: #ffffff; }
+.lg-sns-chip.is-threads:hover   { background: #111827; border-color: #111827; color: #ffffff; }
+.lg-sns-chip.is-bluesky:hover   { background: #0085ff; border-color: #0085ff; color: #ffffff; }
+.lg-sns-chip.is-mastodon:hover  { background: #6364ff; border-color: #6364ff; color: #ffffff; }
+.lg-sns-chip:hover .lg-sns-icon { color: #ffffff; }
+
+.sns-link {
+  gap: 6px;
+}
+.sns-link.is-instagram .lg-sns-icon { color: #e1306c; }
+</style>
+<!-- LGL:SNS_ICONS_CSS:END -->
 </head>
 <body>
 
@@ -1180,9 +1380,11 @@
                 <ul class="main-nav">
                     <li><a href="#divisions">活動分野</a></li>
                     <li><a href="#tools">無料Web教材</a></li>
+                    <li><a href="#puzzle-lab">パズル体験</a></li>
                     <li><a href="#books">出版書籍</a></li>
                     <li><a href="#articles">note記事</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#sns">公式SNS</a></li>
+                    <li><a href="#about">概要</a></li>
                 </ul>
             </nav>
 
@@ -1285,19 +1487,29 @@
         <section id="divisions" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">Research Divisions</span>
-                <h2>LogiGrit Lab の3つの活動分野</h2>
-                <p>「論理的に考え抜く力（Logic + Grit）」を核に、教育・数理アート・ビジネス思考の3分野でコンテンツを制作・発信しています。</p>
+                <h2>LogiGrit Lab の4つの活動分野</h2>
+                <p>「論理的に考え抜く力（Logic + Grit）」を核に、算数基礎・中高数学・数理アート・仕事の論理思考の4分野でコンテンツを制作・発信しています。</p>
             </div>
 
-            <div class="divisions-grid">
+            <div class="divisions-grid lg-4grid">
+                <a href="#books" onclick="filterBooks('jp-drill', document.getElementById('tab-jp-drill'))" class="division-card div-kids">
+                    <div>
+                        <span class="div-lang-badge">日本語 / English</span>
+                        <h3>LogiGrit Math for Kids</h3>
+                        <div class="div-subtitle">小学生向け算数・テンフレーム＆筆算ドリル</div>
+                        <p>10のまとまりや図解を使って数の「なぜ？」をステップごとに理解する算数ドリルと、四則演算の無料Web練習ツールを展開。</p>
+                    </div>
+                    <span class="div-jump">算数ドリル・ツールを見る →</span>
+                </a>
+
                 <a href="#tools" class="division-card div-math">
                     <div>
                         <span class="div-lang-badge">日本語 / English</span>
                         <h3>LogiGrit Math</h3>
-                        <div class="div-subtitle">算数・中高数学・思考力パズル</div>
-                        <p>小学生の算数基礎から中高生の計算・関数演習、大人の学び直しやパズルまで。無料Webツールと電子書籍を展開。</p>
+                        <div class="div-subtitle">中高数学・思考力＆数字パズル</div>
+                        <p>正負の数・関数グラフ・三角関数の無料ブラウザ教材と、論理的思考力や「やり抜く力（Grit）」を育むパズル書籍を展開。</p>
                     </div>
-                    <span class="div-jump">ツール・書籍を見る →</span>
+                    <span class="div-jump">無料Web教材・パズルを見る →</span>
                 </a>
 
                 <a href="#books" onclick="filterBooks('art', document.getElementById('tab-art'))" class="division-card div-art">
@@ -1312,18 +1524,20 @@
 
                 <a href="#articles" class="division-card div-work">
                     <div>
-                        <span class="div-lang-badge">日本語</span>
+                        <span class="div-lang-badge">日本語（note）</span>
                         <h3>LogiGrit Math Work</h3>
                         <div class="div-subtitle">仕事で活きる論理・ビジネス数学</div>
-                        <p>対立する意見の調整、理不尽に立ち向かう論理構築、実務の問題解決5ステップなど、社会人向けの思考技術を発信。</p>
+                        <p>対立する意見の調整、実務の問題解決5ステップ、AI時代の仕事論など、社会人向けの論理的思考技術をnoteで発信。</p>
                     </div>
-                    <span class="div-jump">社会人向け記事を読む →</span>
+                    <span class="div-jump">note記事を読む →</span>
                 </a>
             </div>
         </section>
 
         <!-- ==================== SECTION 1: FREE WEB LEARNING TOOLS ==================== -->
-        <section id="tools" class="section-block">
+        
+
+<section id="tools" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">LogiGrit Math — Free Web Tools</span>
                 <h2>無料の算数・数学 Web練習ツール</h2>
@@ -1358,9 +1572,7 @@
                             <a href="https://logigritlab.github.io/arithmetic-drill_JP/" class="btn-tool primary-lang" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'arithmetic_JP'});">
                                 日本語版を開く ↗
                             </a>
-                            <a href="https://logigritlab.github.io/arithmetic-drill_EN/" class="btn-tool" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'arithmetic_EN'});">
-                                English Version ↗
-                            </a>
+                            
                         </div>
                         <div class="tool-crosslink">
                             📚 1けたから4けたの筆算まで順番に学ぶなら → <a href="#books" onclick="filterBooks('jp-drill', document.getElementById('tab-jp-drill'));">たし算ステップアップシリーズを見る</a>
@@ -1394,9 +1606,7 @@
                             <a href="https://logigritlab.github.io/algebra-calc-drill_JP/" class="btn-tool primary-lang" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'algebra_JP'});">
                                 日本語版を開く ↗
                             </a>
-                            <a href="https://logigritlab.github.io/algebra-calc-drill_EN/" class="btn-tool" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'algebra_EN'});">
-                                English Version ↗
-                            </a>
+                            
                         </div>
                         <div class="tool-crosslink">
                             🧩 計算の次に応用的な思考力を鍛えるなら → <a href="#books" onclick="filterBooks('puzzle', document.getElementById('tab-puzzle'));">思考力・数字パズル書籍を見る</a>
@@ -1430,9 +1640,7 @@
                             <a href="https://logigritlab.github.io/graph-function-drill_JP/" class="btn-tool primary-lang" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'graph_JP'});">
                                 日本語版を開く ↗
                             </a>
-                            <a href="https://logigritlab.github.io/graph-function-drill_EN/" class="btn-tool" target="_blank" rel="noopener" onclick="trackEvent('select_tool', {tool_name: 'graph_EN'});">
-                                English Version ↗
-                            </a>
+                            
                         </div>
                         <div class="tool-crosslink">
                             📖 高校数学の効率的な学び方 → <a href="https://note.com/logigrit_math/n/n04c519bcbb7d" target="_blank" rel="noopener">note「高校数学6ステップ勉強法」を読む ↗</a>
@@ -1474,65 +1682,79 @@
         </section>
 
         <!-- ==================== SECTION 2: INTERACTIVE PUZZLE LAB ==================== -->
-        <section id="puzzle-lab" class="section-block">
+                <section id="puzzle-lab" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">LogiGrit Math — Puzzles</span>
-                <h2>まずは1問挑戦！数学・論理パズル体験</h2>
-                <p>出版中のパズル書籍に収録されている実際のサンプル問題です。すぐに答えを見ずに、自分の頭で規則や突破口を探してみてください。</p>
+                <h2>まずは1問挑戦！数字パズル ひらめきの3問体験</h2>
+                <p>新版『隠されたルールを探そう！数字パズル ひらめきの60問』に収録されている実際の問題から、初級・中級・上級の3レベルを厳選しました。</p>
             </div>
 
             <div class="puzzle-lab-box">
                 <div class="puzzle-tabs" role="tablist">
-                    <button type="button" class="p-tab active" onclick="showPuzzle(0, this)">初級：数列の規則性</button>
-                    <button type="button" class="p-tab" onclick="showPuzzle(1, this)">中級：覆面算（論理パズル）</button>
-                    <button type="button" class="p-tab" onclick="showPuzzle(2, this)">上級：2を100回かけた余り</button>
+                    <button type="button" class="p-tab active" onclick="showPuzzle(0, this)">初級 ★☆☆☆☆：ピラミッド</button>
+                    <button type="button" class="p-tab" onclick="showPuzzle(1, this)">中級 ★★★☆☆：四角と中央</button>
+                    <button type="button" class="p-tab" onclick="showPuzzle(2, this)">上級 ★★★★★：不思議な演算</button>
                 </div>
 
-                <!-- Sample 1 -->
+                <!-- 初級：パズル 1-1 -->
                 <div class="puzzle-panel active" id="p-panel-0">
-                    <p class="puzzle-q-text">【初級問題】次の数列には規則があります。「？」に入る数はいくつですか？</p>
-                    <div class="puzzle-math-box">2 → 5 → 10 → 17 → 26 → ？</div>
-                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'jp_seq_2_5_10'});">
+                    <p class="puzzle-q-text">【初級・パズル 1-1】ピラミッドの数字には隠されたルールがあります。一番上の「？」に入る数はいくつでしょう？</p>
+                    <div class="puzzle-math-box" style="line-height:1.6;">
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ ? ]<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;[11] [13]<br>
+                        &nbsp;&nbsp;[ 5] [ 6] [ 7]<br>
+                        [ 1] [ 4] [ 2] [ 5]
+                    </div>
+                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'jp_p1_1'});">
                         <summary>💡 解答・解説を見る</summary>
                         <div class="puzzle-answer-body">
-                            <p><strong>【答え：37】</strong><br>数字の増える幅（差）に注目します。5−2=3、10−5=5、17−10=7、26−17=9。差が「3、5、7、9」と2ずつ増えています。よって次の差は 9＋2＝11 となり、26＋11＝<strong>37</strong> になります。</p>
+                            <p><strong>【答え：24】</strong><br>下の2つの数字を足すと、すぐ上の数字になります（1+4=5、4+2=6、2+5=7…）。よって頂点は 11 + 13 = <strong>24</strong> です。</p>
                         </div>
                     </details>
                     <div class="puzzle-book-bridge">
-                        <span>隠されたルールを探すパズルを全60問収録：</span>
+                        <span>全15ジャンル・60問の規則性パズルを収録：</span>
                         <a href="https://www.amazon.co.jp/dp/B0HTK6135W" target="_blank" rel="noopener">『隠されたルールを探そう！ 数字パズル ひらめきの60問』をAmazonで見る ↗</a>
                     </div>
                 </div>
 
-                <!-- Sample 2 -->
+                <!-- 中級：パズル 6-4 -->
                 <div class="puzzle-panel" id="p-panel-1">
-                    <p class="puzzle-q-text">【中級問題】異なる1桁の数字 A、B、C があります。以下のかけ算が成り立つとき、A、B、C に入る数字は何でしょう？（※ABは2桁の数、AAAは3桁の数を表します）</p>
-                    <div class="puzzle-math-box">AB × C ＝ AAA</div>
-                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'jp_alphametic_abc'});">
-                        <summary>💡 考え方・ヒントを見る</summary>
+                    <p class="puzzle-q-text">【中級・パズル 6-4】四角の4つの角の数字から、中央の数字が決まっています。「？」に入る数はいくつでしょう？</p>
+                    <div class="puzzle-math-box" style="line-height:1.7;">
+                        ① 左上:2, 右上:3, 左下:4, 右下:5 → 中央 <strong>22</strong><br>
+                        ② 左上:3, 右上:5, 左下:6, 右下:4 → 中央 <strong>42</strong><br>
+                        ③ 左上:4, 右上:6, 左下:5, 右下:7 → 中央 <strong>？</strong>
+                    </div>
+                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'jp_p6_4'});">
+                        <summary>💡 解答・解説を見る</summary>
                         <div class="puzzle-answer-body">
-                            <p><strong>【着眼点】</strong><br>右辺の「AAA」は、111 × A（つまり <strong>3 × 37 × A</strong>）と分解できます。2桁の数「AB」と1桁の数「C」のかけ算になっていることから、素因数「37」に注目すると突破口が開けます！（完全な解答・解説は書籍『算数・数学 思考力パズル 50問』に収録しています）</p>
+                            <p><strong>【答え：58】</strong><br>斜め向かいの数字同士をかけた積を足し合わせると中央の数字になります（① 2×5 + 3×4 = 22、② 3×4 + 5×6 = 42）。よって ③は 4×7 + 6×5 = 28 + 30 = <strong>58</strong> です。</p>
                         </div>
                     </details>
                     <div class="puzzle-book-bridge">
-                        <span>この問題を含む初級〜上級までの全50問を収録：</span>
-                        <a href="https://www.amazon.co.jp/dp/B0HBL5C61B" target="_blank" rel="noopener">『算数・数学 思考力パズル 50問』をAmazonで見る ↗</a>
+                        <span>全15ジャンル・60問の規則性パズルを収録：</span>
+                        <a href="https://www.amazon.co.jp/dp/B0HTK6135W" target="_blank" rel="noopener">『隠されたルールを探そう！ 数字パズル ひらめきの60問』をAmazonで見る ↗</a>
                     </div>
                 </div>
 
-                <!-- Sample 3 -->
+                <!-- 上級：パズル 15-2 -->
                 <div class="puzzle-panel" id="p-panel-2">
-                    <p class="puzzle-q-text">【上級問題】「2」を「100回」かけ算します。この数を「5」で割ったとき、余りはいくつになるでしょう？</p>
-                    <div class="puzzle-math-box">2 × 2 × … × 2（100回） ÷ 5 の余り ＝ ？</div>
-                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'jp_mod_2_100'});">
-                        <summary>💡 考え方・ヒントを見る</summary>
+                    <p class="puzzle-q-text">【上級・パズル 15-2】2つの数字にある「不思議な演算」をすると、右の数字になります。「？」に入る数はいくつでしょう？</p>
+                    <div class="puzzle-math-box" style="line-height:1.7;">
+                        ( 1 , 4 ) → <strong>5</strong><br>
+                        ( 2 , 3 ) → <strong>17</strong><br>
+                        ( 2 , 5 ) → <strong>57</strong><br>
+                        ( 3 , 4 ) → <strong>？</strong>
+                    </div>
+                    <details class="puzzle-answer-details" ontoggle="if(this.open) trackEvent('solve_puzzle', {puzzle_id: 'jp_p15_2'});">
+                        <summary>💡 解答・解説を見る</summary>
                         <div class="puzzle-answer-body">
-                            <p><strong>【着眼点】</strong><br>実際に2を100回かける必要はありません。2¹=2、2²=4、2³=8、2⁴=16、2⁵=32… と小さな回数で一の位（または5で割った余り）がどう変化するかを書き出して、繰り返しの「周期」を見つけてみましょう。</p>
+                            <p><strong>【答え：145】</strong><br>2つの数字をたがいちがいに累乗して足し合わせると右の数字になります（a<sup>b</sup> + b<sup>a</sup>）。<br>1<sup>4</sup> + 4<sup>1</sup> = 5、2<sup>3</sup> + 3<sup>2</sup> = 17、2<sup>5</sup> + 5<sup>2</sup> = 57。よって 3<sup>4</sup> + 4<sup>3</sup> = 81 + 64 = <strong>145</strong> です。</p>
                         </div>
                     </details>
                     <div class="puzzle-book-bridge">
-                        <span>受験にも通じる整数・論理問題に挑戦するなら：</span>
-                        <a href="https://www.amazon.co.jp/dp/B0HBL5C61B" target="_blank" rel="noopener">『算数・数学 思考力パズル 50問』をAmazonで見る ↗</a>
+                        <span>全15ジャンル・60問の規則性パズルを収録：</span>
+                        <a href="https://www.amazon.co.jp/dp/B0HTK6135W" target="_blank" rel="noopener">『隠されたルールを探そう！ 数字パズル ひらめきの60問』をAmazonで見る ↗</a>
                     </div>
                 </div>
             </div>
@@ -1542,8 +1764,8 @@
         <section id="books" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">Published Books — Math &amp; Math Art</span>
-                <h2>出版書籍・アートブック一覧（日本語版・全8冊）</h2>
-                <p>Amazon Kindle（全タイトル Kindle+ 読み放題対象）で販売しています（一部タイトルは楽天Kobo・BOOK☆WALKERでも配信）。英語版ラインナップは <a href="en/#books" style="color:var(--primary); font-weight:700;">English Edition Page</a> をご覧ください。</p>
+                <h2>出版書籍・アートブック一覧（日本語版）</h2>
+                <p>Amazon Kindle（全タイトル Kindle+ 対象）で販売しています（一部タイトルは楽天Kobo・BOOK☆WALKERでも配信）。英語版ラインナップは <a href="en/#books" style="color:var(--primary); font-weight:700;">English Edition Page</a> をご覧ください。</p>
             </div>
 
             <div class="guide-callout">
@@ -1559,28 +1781,25 @@
 
             <!-- Filter Tabs -->
             <div class="books-filter-bar" role="tablist">
-                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">すべて表示 (8冊)</button>
+                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">すべて表示 (4シリーズ)</button>
                 <button type="button" class="b-filter-btn" id="tab-art" onclick="filterBooks('art', this)">数理アート (1冊)</button>
-                <button type="button" class="b-filter-btn" id="tab-jp-drill" onclick="filterBooks('jp-drill', this)">たし算ドリルシリーズ (5冊)</button>
+                <button type="button" class="b-filter-btn" id="tab-jp-drill" onclick="filterBooks('jp-drill', this)">たし算ドリル (統合版＋分冊)</button>
                 <button type="button" class="b-filter-btn" id="tab-puzzle" onclick="filterBooks('puzzle', this)">思考力・数字パズル (2冊)</button>
             </div>
 
             <!-- Books Grid -->
             <div class="books-grid">
 
-                <!-- 1. 数学で描く植物のアートブック -->
                 <article class="book-card featured-art" data-category="art">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-art">
-                                <span class="cover-pill" style="background:var(--art-color);">LogiGrit Math Art</span>
-                                <div class="cover-main-heading" style="color:#831843;">数学で描く<br>植物の<br>アートブック</div>
-                                <div class="cover-Diagram" style="color:#be185d;">全5章・80作品</div>
-                                <span class="cover-series-foot">Pythonコード付</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/03_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" data-zoom-alt="数学で描く植物のアートブック: MATHEMATICAL FLORA" aria-label="数学で描く植物のアートブック: MATHEMATICAL FLORA (クリックで拡大)">
+                                <img src="images/books/03_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" alt="数学で描く植物のアートブック: MATHEMATICAL FLORA" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
+                                    <span class="tag-ku">Kindle+ 対象</span>
                                     <span class="tag-art-badge">新刊・数理アート</span>
                                     <span class="tag-age">全5章・80プレート</span>
                                 </div>
@@ -1588,231 +1807,105 @@
                                 <p class="book-subnote">三角関数・螺旋・ベジェ曲線で描くボタニカル画集</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            桜・薔薇・向日葵・胡蝶蘭・モンステラなど全80枚の植物画を数式だけで描画。各作品の生成関数とやさしい記号ガイドに加え、巻末にはPython標準ライブラリだけで彼岸花（Plate 036）を再現できるサンプルコードを収録しています。
-                        </p>
+                        <p class="book-body-desc">桜・薔薇・向日葵・胡蝶蘭・モンステラなど全80枚の植物画を数式だけで描画。各作品の生成関数とやさしい記号ガイドに加え、巻末にはPython標準ライブラリだけで彼岸花（Plate 036）を再現できるサンプルコードを収録しています。</p>
                     </div>
                     <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HS8VZXLS" class="btn-book-link btn-art" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HS8VZXLS_Botanical_Math_Art_JP'});">
-                            Amazon.co.jp で詳細を見る ↗
+                        <a href="https://www.amazon.co.jp/dp/B0HS8VZXLS" class="btn-book-link btn-art" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HS8VZXLS_Botanical_Math_Art_JP'});">
+                            Amazonで見る↗
                         </a>
                     </div>
                 </article>
 
-                <!-- 2. 統合版 -->
                 <article class="book-card featured-book" data-category="jp-drill">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-all">
-                                <span class="cover-pill" style="background:#dc2626;">全4冊分を1冊に</span>
-                                <div class="cover-main-heading" style="color:#1e3a8a;">1けた〜4けた<br><span style="color:#eab308; text-shadow:1px 1px 0 #1e3a8a;">たし算</span><br>ドリル</div>
-                                <div class="cover-Diagram">1けた〜4けた</div>
-                                <span class="cover-series-foot">LogiGrit Math</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/12_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" data-zoom-alt="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる" aria-label="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる (クリックで拡大)">
+                                <img src="images/books/12_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" alt="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
+                                    <span class="tag-ku">Kindle+ 対象</span>
                                     <span class="tag-age">対象目安：6〜9歳（年長〜小3）</span>
                                 </div>
                                 <h3 class="book-title">1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる</h3>
                                 <p class="book-subnote">ステップ1〜4完全統合版・270ページ超</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            ステップ1〜4の全4冊分を1冊にまとめた決定版。10までのたし算から、テンフレームによる繰り上がり、筆算の基本、3ケタ・4ケタの大きな数の計算まで体系的に進められます。
-                        </p>
+                        <p class="book-body-desc">ステップ1〜4の全4冊分を1冊にまとめた決定版。10までのたし算から、テンフレームによる繰り上がり、筆算の基本、3ケタ・4ケタの大きな数の計算まで体系的に進められます。</p>
                     </div>
                     <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HPZMKXTN" class="btn-book-link" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HPZMKXTN_Addition_All_JP'});">
-                            Amazon.co.jp で詳細・試し読みを見る ↗
+                        <a href="https://www.amazon.co.jp/dp/B0HPZMKXTN" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HPZMKXTN_Addition_All_JP'});">
+                            Amazonで見る↗
                         </a>
-                    </div>
-                </article>
-
-                <!-- 3. ステップ1 -->
-                <article class="book-card" data-category="jp-drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s1">
-                                <span class="cover-pill" style="background:#ea580c;">見てわかる</span>
-                                <div class="cover-main-heading" style="color:#1e3a8a;">たし算<br><span style="font-size:0.65rem; color:#0284c7;">ステップ1</span></div>
-                                <div class="cover-Diagram">4 + 3 = 7</div>
-                                <span class="cover-series-foot">10までのたし算</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
-                                    <span class="tag-age">対象目安：6〜7歳（年長〜小1）</span>
-                                </div>
-                                <h3 class="book-title">たし算 ステップ１ 10までのたし算：見てわかる はじめてのたし算</h3>
-                                <p class="book-subnote">一生モノの算数基礎力シリーズ</p>
-                            </div>
+                        <div style="margin-top:8px; font-size:0.76rem; color:var(--text-muted); line-height:1.6;">
+                            単元別（分冊版）：
+                            <a href="https://www.amazon.co.jp/dp/B0HFC1FDK5" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ1</a> /
+                            <a href="https://www.amazon.co.jp/dp/B0HGYSMKD9" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ2</a> /
+                            <a href="https://www.amazon.co.jp/dp/B0HJBMK341" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ3</a> /
+                            <a href="https://www.amazon.co.jp/dp/B0HMQJRL6G" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ4</a>
                         </div>
-                        <p class="book-body-desc">
-                            最初の土台となる、繰り上がりのない1ケタのたし算ワーク。10マスの枠（テンフレーム）のドット図解で数の量を視覚的に捉えられ、未就学児の先取りや小1の基礎確認に最適です。
-                        </p>
-                    </div>
-                    <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HFC1FDK5" class="btn-book-link" target="_blank" rel="noopener">
-                            Amazon.co.jp で見る ↗
-                        </a>
                     </div>
                 </article>
 
-                <!-- 4. ステップ2 -->
-                <article class="book-card" data-category="jp-drill">
+<article class="book-card" data-category="puzzle">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-s2">
-                                <span class="cover-pill" style="background:#16a34a;">10をつくって計算</span>
-                                <div class="cover-main-heading" style="color:#15803d;">たし算<br><span style="font-size:0.65rem;">ステップ2</span></div>
-                                <div class="cover-Diagram">8 + 5 = ?</div>
-                                <span class="cover-series-foot">10をこえる1ケタ</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/16_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" data-zoom-alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" aria-label="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！ (クリックで拡大)">
+                                <img src="images/books/16_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
-                                    <span class="tag-age">対象目安：6〜7歳（小1）</span>
-                                </div>
-                                <h3 class="book-title">たし算ステップ2 10をこえる１ケタのたし算：10をつくって計算！くりあがりが見てわかる！</h3>
-                                <p class="book-subnote">一生モノの算数基礎力シリーズ</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            つまずきやすい「くりあがり」をテンフレームで視覚化。丸暗記に頼らず「10のまとまりを作るプロセス」を理解し、図解から数字だけの計算へとスムーズに移行できます。
-                        </p>
-                    </div>
-                    <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HGYSMKD9" class="btn-book-link" target="_blank" rel="noopener">
-                            Amazon.co.jp で見る ↗
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 5. ステップ3 -->
-                <article class="book-card" data-category="jp-drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s3">
-                                <span class="cover-pill" style="background:#7e22ce;">ひっ算をマスター</span>
-                                <div class="cover-main-heading" style="color:#6b21a8;">たし算<br><span style="font-size:0.65rem;">ステップ3</span></div>
-                                <div class="cover-Diagram">  37<br>+ 25</div>
-                                <span class="cover-series-foot">2けた（99まで）</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
-                                    <span class="tag-age">対象目安：6〜8歳（小1〜小2）</span>
-                                </div>
-                                <h3 class="book-title">たし算ステップ3 2けたのたし算（こたえが99まで）：ひっ算でくりあがりをマスター！</h3>
-                                <p class="book-subnote">一生モノの算数基礎力シリーズ</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            十の位・一の位という「位取り」の考え方と、筆算の基本手順（位をそろえて書く、一の位から足すなど）を丁寧に導入。2けたの繰り上がりのあるたし算を着実に習得します。
-                        </p>
-                    </div>
-                    <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HJBMK341" class="btn-book-link" target="_blank" rel="noopener">
-                            Amazon.co.jp で見る ↗
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 6. ステップ4 -->
-                <article class="book-card" data-category="jp-drill">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-s4">
-                                <span class="cover-pill" style="background:#1d4ed8;">大きなケタを攻略</span>
-                                <div class="cover-main-heading" style="color:#b45309;">たし算<br><span style="font-size:0.65rem; color:#1d4ed8;">ステップ4</span></div>
-                                <div class="cover-Diagram">  376<br>+ 258</div>
-                                <span class="cover-series-foot">3ケタ・4ケタ</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
-                                    <span class="tag-age">対象目安：7〜9歳（小2〜小3）</span>
-                                </div>
-                                <h3 class="book-title">たし算 ステップ4 こたえが3ケタ・4ケタのたし算：大きなケタを攻略しよう！</h3>
-                                <p class="book-subnote">一生モノの算数基礎力シリーズ</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">
-                            一の位から千の位まで、位取りを意識しながら大きな数の筆算に挑戦。桁数のパターン別に段階的に練習でき、大きな桁でも粘り強く正確に計算する力を養います。
-                        </p>
-                    </div>
-                    <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HMQJRL6G" class="btn-book-link" target="_blank" rel="noopener">
-                            Amazon.co.jp で見る ↗
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 7. 思考力パズル 50問 -->
-                <article class="book-card" data-category="puzzle">
-                    <div>
-                        <div class="book-card-top">
-                            <div class="cover-art theme-p50">
-                                <span class="cover-pill" style="background:#0f172a;">Gritが育つ！</span>
-                                <div class="cover-main-heading" style="color:#0f172a;">算数・数学<br>思考力パズル<br><span style="color:#2563eb; font-size:1rem;">50問</span></div>
-                                <span class="cover-series-foot" style="color:#ffffff;">じっくりと考え抜く！</span>
-                            </div>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
+                                    <span class="tag-ku">Kindle+ 対象</span>
                                     <span class="tag-age">小学生・中高生〜大人</span>
                                 </div>
                                 <h3 class="book-title">やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！</h3>
                                 <p class="book-subnote">全108ページ（1ページ1問＋次ページ解説）</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            初級から上級（受験でも問われる整数問題や論理パズル）まで段階的に挑戦できる全50問。スマホやタブレットでも見やすい構成で、スキマ時間の脳トレにも最適です。
-                        </p>
+                        <p class="book-body-desc">初級から上級（受験でも問われる整数問題や論理パズル）まで段階的に挑戦できる全50問。スマホやタブレットでも見やすい構成で、スキマ時間の脳トレにも最適です。</p>
                     </div>
                     <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HBL5C61B" class="btn-book-link" target="_blank" rel="noopener">
-                            Amazon Kindle で見る ↗
+                        <a href="https://www.amazon.co.jp/dp/B0HBL5C61B" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HBL5C61B_Grit_Puzzles_50_JP'});">
+                            Amazonで見る↗
                         </a>
                         <div class="sub-store-row">
-                            <a href="https://books.rakuten.co.jp/rk/94499610b6ff3cccb0c38a840468fe10" class="btn-sub-store" target="_blank" rel="noopener">楽天Kobo ↗</a>
-                            <a href="https://bookwalker.jp/de6d8dce96-7a04-4885-9653-c9ef3e6eca4e/" class="btn-sub-store" target="_blank" rel="noopener">BOOK☆WALKER ↗</a>
+                            <a href="https://books.rakuten.co.jp/rk/94499610b6ff3cccb0c38a840468fe10" class="btn-sub-store" target="_blank" rel="noopener noreferrer">楽天Kobo ↗</a>
+                            <a href="https://bookwalker.jp/de6d8dce96-7a04-4885-9653-c9ef3e6eca4e/" class="btn-sub-store" target="_blank" rel="noopener noreferrer">BOOK☆WALKER ↗</a>
                         </div>
                     </div>
                 </article>
 
-                <!-- 8. 数字パズル ひらめきの60問 -->
                 <article class="book-card" data-category="puzzle">
                     <div>
                         <div class="book-card-top">
-                            <div class="cover-art theme-p60">
-                                <span class="cover-pill" style="background:#eab308; color:#0f172a;">全60問</span>
-                                <div class="cover-main-heading" style="color:#1e3a8a;">数字パズル<br>ひらめきの<br><span style="color:#2563eb; font-size:0.95rem;">60問</span></div>
-                                <div class="cover-Diagram"> [ ? ]<br>22 | 30<br>10|12|18</div>
-                                <span class="cover-series-foot" style="color:#1d4ed8;">隠されたルールを探そう</span>
-                            </div>
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/10_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" data-zoom-alt="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル" aria-label="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル (クリックで拡大)">
+                                <img src="images/books/10_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" alt="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
                             <div class="book-info">
                                 <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 読み放題対象</span>
+                                    <span class="tag-ku">Kindle+ 対象</span>
                                     <span class="tag-age">小学生〜大人</span>
                                 </div>
                                 <h3 class="book-title">隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル</h3>
                                 <p class="book-subnote">全60問・規則性発見＆思考力ドリル</p>
                             </div>
                         </div>
-                        <p class="book-body-desc">
-                            数字の並びや組み合わせに隠されたルールを探し出すパズルを全60問収録。数列・整数問題につながる規則発見力とひらめき力を、小学生から大人まで楽しく鍛えられます。
-                        </p>
+                        <p class="book-body-desc">数字の並びや組み合わせに隠されたルールを探し出すパズルを全60問収録。数列・整数問題につながる規則発見力とひらめき力を、小学生から大人まで楽しく鍛えられます。</p>
                     </div>
                     <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HTK6135W" class="btn-book-link" target="_blank" rel="noopener" onclick="trackEvent('click_amazon', {book: 'B0HTK6135W_Number_Puzzles_60_JP'});">
-                            Amazon Kindle で見る ↗
+                        <a href="https://www.amazon.co.jp/dp/B0HTK6135W" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HTK6135W_Number_Puzzles_60_JP'});">
+                            Amazonで見る↗
                         </a>
                     </div>
                 </article>
 
             </div>
+
+
+
 
             <!-- Author Store Banner -->
             <div class="store-banner">
@@ -1910,45 +2003,6 @@
             </div>
         </section>
 
-        <!-- ==================== SECTION 5: FAQ ==================== -->
-        <section id="faq" class="section-block">
-            <div class="section-head">
-                <span class="section-eyebrow">Frequently Asked Questions</span>
-                <h2>よくあるご質問</h2>
-                <p>教材の選び方や無料Webツールの使い方について、よくいただく疑問をまとめました。</p>
-            </div>
-
-            <div class="faq-list">
-                <details class="faq-item">
-                    <summary>たし算ドリルは「ステップ別（1〜4）」と「統合版」のどちらを選べばよいですか？</summary>
-                    <div class="faq-answer">
-                        今の学年や課題に合わせてピンポイントで取り組みたい場合は<strong>ステップ別（1〜4）</strong>、10までのたし算から4けたの筆算まで順番に体系的に進めたい場合や、前のステップに戻って復習しながら学びたい場合は全4冊分（270ページ超）をまとめた<strong>統合版（1けたから4けたまで！たし算ステップアップドリル）</strong>がおすすめです。
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Kindle Unlimited（Kindle+）の読み放題に対応していますか？</summary>
-                    <div class="faq-answer">
-                        たし算ドリル、思考力・数字パズル、植物のアートブックを含むKindle版全タイトルが、AmazonのKindle+（旧Kindle Unlimited）の読み放題対象です。最新の価格や読み放題の対象状況は、各Amazon商品ページにてご確認ください。
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>筆算の繰り上がりの書き方が学校と違っていても大丈夫ですか？</summary>
-                    <div class="faq-answer">
-                        たし算ステップ3・4の筆算解説では、繰り上がりの「1」を筆算の線の上に書く方法を採用していますが、学校で習う方法に合わせて書いても問題なく学習していただけます。
-                    </div>
-                </details>
-
-                <details class="faq-item">
-                    <summary>無料のWeb学習ツールはスマホやタブレットだけでも使えますか？</summary>
-                    <div class="faq-answer">
-                        はい、会員登録やアプリのインストールは不要で、スマートフォン・タブレット・PCのブラウザからすぐにご利用いただけます。「四則演算 練習ノート」には画面上に指で書ける手書きメモ＆部分消しゴム機能も搭載しています。
-                    </div>
-                </details>
-            </div>
-        </section>
-
         <!-- ==================== SECTION 6: ABOUT ==================== -->
         <section id="about" class="section-block" style="border-bottom:none;">
             <div class="section-head">
@@ -1980,17 +2034,72 @@
             </div>
         </section>
 
-    </main>
+    
+<!-- LOGIGRIT:SNS:START -->
+<section id="sns" class="section-block lg-section-wrap" aria-label="公式SNS・発信媒体">
+  <div class="section-head">
+    <span class="section-eyebrow">Social Media &amp; note</span>
+    <h2>公式SNS・発信媒体</h2>
+    <p>4つの活動分野ごとに、新刊情報・無料ツールのアップデート・数理アート作品・論理思考コラムを発信しています。</p>
+  </div>
+  <div class="lg-4grid">
+    <article class="lg-card is-kids">
+      <span class="lg-badge">小学生向け・算数</span>
+      <h3>LogiGrit Math for Kids</h3>
+      <p>10のまとまりや図を使って数の「なぜ？」をステップごとに理解する算数ドリル＆無料ブラウザ教材を発信。</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-x" href="https://x.com/logigritkids_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+          <a class="lg-sns-chip is-instagram" href="https://www.instagram.com/logigritkids_jp/" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+          <a class="lg-sns-chip is-threads" href="https://www.threads.net/@logigritkids_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a>
+          <a class="lg-sns-chip is-bluesky" href="https://bsky.app/profile/logigritkids-jp.bsky.social" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span>Bluesky</span></a>
+          <a class="lg-sns-chip is-mastodon" href="https://mastodon.social/@logigritkids_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span>Mastodon</span></a>
+      </div>
+    </article>
+    <article class="lg-card is-math">
+      <span class="lg-badge">中高数学・思考力パズル</span>
+      <h3>LogiGrit Math</h3>
+      <p>論理的思考力と「やり抜く力（Grit）」を育む数学・思考力パズル、中高数学教材、無料ブラウザドリルを発信。</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-x" href="https://x.com/logigritmath_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+          <a class="lg-sns-chip is-instagram" href="https://www.instagram.com/logigritmath_jp/" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+          <a class="lg-sns-chip is-threads" href="https://www.threads.net/@logigritmath_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a>
+          <a class="lg-sns-chip is-bluesky" href="https://bsky.app/profile/logigritmath-jp.bsky.social" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span>Bluesky</span></a>
+          <a class="lg-sns-chip is-mastodon" href="https://mastodon.social/@logigritmath_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span>Mastodon</span></a>
+      </div>
+    </article>
+    <article class="lg-card is-art">
+      <span class="lg-badge">数理アート・植物画集</span>
+      <h3>LogiGrit Math Art</h3>
+      <p>数学の関数とコードだけで描く植物・幾何学アートと『数学で描く植物のアートブック』を発信。</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-x" href="https://x.com/logigritart_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a>
+          <a class="lg-sns-chip is-instagram" href="https://www.instagram.com/logigritart_jp/" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a>
+          <a class="lg-sns-chip is-threads" href="https://www.threads.net/@logigritart_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a>
+          <a class="lg-sns-chip is-bluesky" href="https://bsky.app/profile/logigritart-jp.bsky.social" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg><span>Bluesky</span></a>
+          <a class="lg-sns-chip is-mastodon" href="https://mastodon.social/@logigritart_jp" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg><span>Mastodon</span></a>
+      </div>
+    </article>
+    <article class="lg-card is-work">
+      <span class="lg-badge">仕事×論理思考・コラム</span>
+      <h3>LogiGrit Math Work</h3>
+      <p>実務の問題解決5ステップや対立意見の整理法、AI時代の仕事論など、社会人向けの思考記事をnoteで連載中。</p>
+      <div class="lg-sns-list">
+          <a class="lg-sns-chip is-note" href="https://note.com/logigrit_math" target="_blank" rel="noopener noreferrer"><svg class="lg-sns-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>note（@logigrit_math）</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+<!-- LOGIGRIT:SNS:END -->
+</main>
 
     <!-- ==================== FOOTER ==================== -->
     <footer class="site-footer">
         <div class="container">
             <h2 class="footer-links-title">LogiGrit Lab 公式リンク</h2>
             <div class="footer-link-row">
-                <a href="https://note.com/logigrit_math" class="sns-link" target="_blank" rel="noopener">note（@logigrit_math） ↗</a>
-                <a href="https://www.amazon.co.jp/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener">Amazon.co.jp 著者ページ ↗</a>
-                <a href="https://www.amazon.com/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener">Amazon.com Author Page ↗</a>
-                <a href="https://www.instagram.com/logigritart_en/" class="sns-link" target="_blank" rel="noopener">Instagram（@logigritart_en） ↗</a>
+                <a href="https://www.amazon.co.jp/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener noreferrer">Amazon.co.jp 著者ページ ↗</a>
+                <a href="https://www.amazon.com/stores/author/B0H7929DK7" class="sns-link" target="_blank" rel="noopener noreferrer">Amazon.com Author Page ↗</a>
+                <a href="https://note.com/logigrit_math" class="sns-link" target="_blank" rel="noopener noreferrer">note（@logigrit_math） ↗</a>
             </div>
 
             <div class="footer-bottom">
@@ -2021,5 +2130,117 @@
             });
         }
     </script>
+
+<!-- LOGIGRIT:PORTAL_JS:START -->
+<script>
+(function() {
+  document.querySelectorAll('.lang-switch a.active').forEach((a) => {
+    a.addEventListener('click', (e) => e.preventDefault());
+  });
+})();
+</script>
+<!-- LOGIGRIT:PORTAL_JS:END -->
+<!-- LGL:ENHANCE_JS:START -->
+<script>
+(function () {
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+
+  document.querySelectorAll('a[target="_blank"]').forEach((a) => {
+    const rel = new Set((a.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+    rel.add('noopener'); rel.add('noreferrer');
+    a.setAttribute('rel', Array.from(rel).join(' '));
+  });
+
+  const bar = document.createElement('div');
+  bar.id = 'lgl-scroll-progress';
+  document.body.appendChild(bar);
+
+  const topBtn = document.createElement('button');
+  topBtn.id = 'lgl-back-to-top';
+  topBtn.type = 'button';
+  topBtn.setAttribute('aria-label', isEn ? 'Back to top' : 'ページ上部へ戻る');
+  topBtn.textContent = '↑';
+  topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  document.body.appendChild(topBtn);
+
+  const navLinks = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
+  const sections = navLinks.map((a) => ({ link: a, el: document.querySelector(a.getAttribute('href')) })).filter((s) => s.el);
+
+  const onScroll = () => {
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (maxScroll > 0 ? Math.min(100, (window.scrollY / maxScroll) * 100) : 0) + '%';
+    topBtn.classList.toggle('is-visible', window.scrollY > 380);
+    let current = null;
+    const offset = window.scrollY + 130;
+    for (const s of sections) { if (s.el.offsetTop <= offset) current = s.link; }
+    navLinks.forEach((a) => a.classList.toggle('is-active', a === current));
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const header = document.querySelector('.site-header');
+  const headerInner = document.querySelector('.header-inner');
+  const mainNavList = document.querySelector('.main-nav');
+  if (header && headerInner && mainNavList) {
+    const langSwitch = headerInner.querySelector('.lang-switch');
+    const rightWrap = document.createElement('div');
+    rightWrap.className = 'header-right-group';
+    if (langSwitch) { langSwitch.parentNode.insertBefore(rightWrap, langSwitch); rightWrap.appendChild(langSwitch); }
+    else { headerInner.appendChild(rightWrap); }
+
+    const menuBtn = document.createElement('button');
+    menuBtn.type = 'button'; menuBtn.className = 'lgl-mobile-menu-btn';
+    menuBtn.setAttribute('aria-label', isEn ? 'Toggle menu' : 'メニューを開閉');
+    menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = '☰';
+    rightWrap.appendChild(menuBtn);
+
+    const drawer = document.createElement('div');
+    drawer.className = 'lgl-mobile-drawer';
+    drawer.innerHTML = '<ul>' + mainNavList.innerHTML + '</ul>';
+    header.appendChild(drawer);
+
+    const toggleDrawer = (forceClose = false) => {
+      const open = forceClose ? false : !drawer.classList.contains('is-open');
+      drawer.classList.toggle('is-open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '✕' : '☰';
+    };
+    menuBtn.addEventListener('click', () => toggleDrawer());
+    drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggleDrawer(true)));
+  }
+
+  const lb = document.createElement('div');
+  lb.id = 'lgl-lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
+  lb.innerHTML = `<div class="lgl-lb-dialog"><button type="button" class="lgl-lb-close" aria-label="${isEn ? 'Close' : '閉じる'}">&times;</button><img class="lgl-lb-img" src="" alt=""><p class="lgl-lb-caption"></p></div>`;
+  document.body.appendChild(lb);
+
+  const lbImg = lb.querySelector('.lgl-lb-img');
+  const lbCap = lb.querySelector('.lgl-lb-caption');
+  const closeLb = () => lb.classList.remove('is-open');
+  lb.querySelector('.lgl-lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+
+  document.querySelectorAll('.book-cover-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      lbImg.src = btn.getAttribute('data-zoom-src') || '';
+      lbImg.alt = btn.getAttribute('data-zoom-alt') || '';
+      lbCap.textContent = btn.getAttribute('data-zoom-alt') || '';
+      lb.classList.add('is-open');
+    });
+  });
+
+  if ('IntersectionObserver' in window) {
+    const targets = document.querySelectorAll('.division-card, .tool-card, .book-card, .note-card, .about-card, .lg-card');
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add('lgl-visible'); obs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    targets.forEach((el) => { el.classList.add('lgl-reveal'); io.observe(el); });
+  }
+})();
+</script>
+<!-- LGL:ENHANCE_JS:END -->
 </body>
 </html>
