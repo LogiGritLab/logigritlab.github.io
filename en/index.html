@@ -1217,7 +1217,7 @@
 
             <div class="lang-switch" role="navigation" aria-label="Language Switcher">
                 <a href="../?lang=ja" class="lang-link" hreflang="ja">日本語</a>
-                <a href="./" class="lang-link active" aria-current="page">English</a>
+                <a href="../?lang=ja" class="lang-link active" aria-current="page" title="Switch to Japanese">English</a>
             </div>
         </div>
     </header>
@@ -1890,8 +1890,14 @@
 <!-- LOGIGRIT:PORTAL_JS:START -->
 <script>
 (function() {
-  document.querySelectorAll('.lang-switch a.active').forEach((a) => {
-    a.addEventListener('click', (e) => e.preventDefault());
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+  const targetUrl = isEn ? '../?lang=ja' : 'en/';
+  document.querySelectorAll('.lang-switch').forEach((sw) => {
+    sw.style.cursor = 'pointer';
+    sw.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
+      window.location.href = targetUrl;
+    });
   });
 })();
 </script>
