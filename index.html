@@ -1828,20 +1828,76 @@
 
             <!-- Filter Tabs -->
             <div class="books-filter-bar" role="tablist">
-                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">すべて表示 (4シリーズ)</button>
-                <button type="button" class="b-filter-btn" id="tab-art" onclick="filterBooks('art', this)">数理アート (1冊)</button>
+                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">すべて表示 (6シリーズ)</button>
+                <button type="button" class="b-filter-btn" id="tab-art" onclick="filterBooks('art', this)">数理アート (2冊)</button>
                 <button type="button" class="b-filter-btn" id="tab-jp-drill" onclick="filterBooks('jp-drill', this)">たし算ドリル (統合版＋分冊)</button>
                 <button type="button" class="b-filter-btn" id="tab-puzzle" onclick="filterBooks('puzzle', this)">思考力・数字パズル (2冊)</button>
+                <button type="button" class="b-filter-btn" id="tab-highschool" onclick="filterBooks('highschool', this)">高校数学 (1冊)</button>
             </div>
 
             <!-- Books Grid -->
             <div class="books-grid">
 
+                <!-- LGL:BOOK:SCULPTURE_JP -->
                 <article class="book-card featured-art" data-category="art">
                     <div>
                         <div class="book-card-top">
-                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/03_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" data-zoom-alt="数学で描く植物のアートブック: MATHEMATICAL FLORA" aria-label="数学で描く植物のアートブック: MATHEMATICAL FLORA (クリックで拡大)">
-                                <img src="images/books/03_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" alt="数学で描く植物のアートブック: MATHEMATICAL FLORA" class="book-cover-img" loading="lazy" decoding="async">
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/11_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E7%AB%8B%E4%BD%93%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20%E6%95%B0%E5%BC%8F%E3%81%A8%E9%96%A2%E6%95%B0%E3%81%8C%E7%94%9F%E3%81%BF%E5%87%BA%E3%81%993D%E9%80%A0%E5%BD%A2%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%20%28LogiGrit%20Math%29.jpg" data-zoom-alt="数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション" aria-label="数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション (クリックで拡大)">
+                                <img src="images/books/11_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E7%AB%8B%E4%BD%93%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20%E6%95%B0%E5%BC%8F%E3%81%A8%E9%96%A2%E6%95%B0%E3%81%8C%E7%94%9F%E3%81%BF%E5%87%BA%E3%81%993D%E9%80%A0%E5%BD%A2%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%20%28LogiGrit%20Math%29.jpg" alt="数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
+                            <div class="book-info">
+                                <div class="book-tags">
+                                    <span class="tag-ku">Kindle+ 対象</span>
+                                    <span class="tag-art-badge">新刊・数理アート</span>
+                                    <span class="tag-age">全5章・50作品</span>
+                                </div>
+                                <h3 class="book-title">数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション</h3>
+                                <p class="book-subnote">物理ベース3Dレンダリング × 50の生成方程式</p>
+                            </div>
+                        </div>
+                        <p class="book-body-desc">三葉結び目、クラインの壺、極小曲面、ジャイロイド、リーマン面、カオス・アトラクタまで全50の立体造形を数式から生成。ガラスや金属の物理的な質感で表現した3D造形と生成方程式を収録したアートブックです。</p>
+                    </div>
+                    <div class="book-store-actions">
+                        <a href="https://www.amazon.co.jp/dp/B0HWXBD2ZR" class="btn-book-link btn-art" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HWXBD2ZR_Mathematical_Sculpture_JP'});">
+                            Amazonで見る↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- LGL:BOOK:RECURRENCE_JP -->
+                <article class="book-card featured-book" data-category="highschool">
+                    <div>
+                        <div class="book-card-top">
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/03_Image%20of%20%E5%88%A5%E8%A7%A3%E3%81%A7%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%20%E6%BC%B8%E5%8C%96%E5%BC%8F%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF_%20%E9%AB%98%E6%A0%A1%E6%95%B0%E5%AD%A6B%E3%83%BB%E6%95%B0%E5%88%97%20%E4%B8%80%E8%88%AC%E9%A0%85%E3%81%AE%E6%B1%82%E3%82%81%E6%96%B9%20%E5%85%A813%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E3%83%BB63%E5%95%8F%E3%83%BB%E5%85%A8%E5%95%8F%E6%A4%9C%E7%AE%97%E3%81%A4%E3%81%8D.jpg" data-zoom-alt="別解でつながる 漸化式ハンドブック: 高校数学B・数列 一般項の求め方" aria-label="別解でつながる 漸化式ハンドブック: 高校数学B・数列 一般項の求め方 (クリックで拡大)">
+                                <img src="images/books/03_Image%20of%20%E5%88%A5%E8%A7%A3%E3%81%A7%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%20%E6%BC%B8%E5%8C%96%E5%BC%8F%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF_%20%E9%AB%98%E6%A0%A1%E6%95%B0%E5%AD%A6B%E3%83%BB%E6%95%B0%E5%88%97%20%E4%B8%80%E8%88%AC%E9%A0%85%E3%81%AE%E6%B1%82%E3%82%81%E6%96%B9%20%E5%85%A813%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E3%83%BB63%E5%95%8F%E3%83%BB%E5%85%A8%E5%95%8F%E6%A4%9C%E7%AE%97%E3%81%A4%E3%81%8D.jpg" alt="別解でつながる 漸化式ハンドブック: 高校数学B・数列 一般項の求め方" class="book-cover-img" loading="lazy" decoding="async">
+                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
+                            </button>
+                            <div class="book-info">
+                                <div class="book-tags">
+                                    <span class="tag-ku">Kindle+ 対象</span>
+                                    <span class="tag-age">高校数学B・数列</span>
+                                    <span class="tag-age">全13パターン・63問</span>
+                                </div>
+                                <h3 class="book-title">別解でつながる 漸化式ハンドブック: 高校数学B・数列 一般項の求め方</h3>
+                                <p class="book-subnote">全問 a₁〜a₃ 検算表つき・別解＆補足収録</p>
+                            </div>
+                        </div>
+                        <p class="book-body-desc">等差・等比・階差の基本3型から、特性方程式、Sₙを含む漸化式、指数型、隣接3項間、連立、階比、対数、分数・1次分数型まで全13パターンを網羅。全63問に検算表と多彩な別解を収録し、数列の得点力を盤石にします。</p>
+                    </div>
+                    <div class="book-store-actions">
+                        <a href="https://www.amazon.co.jp/dp/B0HXT5K24V" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HXT5K24V_Recurrence_Handbook_JP'});">
+                            Amazonで見る↗
+                        </a>
+                    </div>
+                </article>
+
+
+                <article class="book-card featured-art" data-category="art">
+                    <div>
+                        <div class="book-card-top">
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/05_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" data-zoom-alt="数学で描く植物のアートブック: MATHEMATICAL FLORA" aria-label="数学で描く植物のアートブック: MATHEMATICAL FLORA (クリックで拡大)">
+                                <img src="images/books/05_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" alt="数学で描く植物のアートブック: MATHEMATICAL FLORA" class="book-cover-img" loading="lazy" decoding="async">
                                 <span class="book-zoom-badge" aria-hidden="true">🔍</span>
                             </button>
                             <div class="book-info">
@@ -1866,8 +1922,8 @@
                 <article class="book-card featured-book" data-category="jp-drill">
                     <div>
                         <div class="book-card-top">
-                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/12_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" data-zoom-alt="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる" aria-label="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる (クリックで拡大)">
-                                <img src="images/books/12_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" alt="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる" class="book-cover-img" loading="lazy" decoding="async">
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/15_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" data-zoom-alt="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる" aria-label="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる (クリックで拡大)">
+                                <img src="images/books/15_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" alt="1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる" class="book-cover-img" loading="lazy" decoding="async">
                                 <span class="book-zoom-badge" aria-hidden="true">🔍</span>
                             </button>
                             <div class="book-info">
@@ -1898,8 +1954,8 @@
 <article class="book-card" data-category="puzzle">
                     <div>
                         <div class="book-card-top">
-                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/16_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" data-zoom-alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" aria-label="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！ (クリックで拡大)">
-                                <img src="images/books/16_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" class="book-cover-img" loading="lazy" decoding="async">
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/19_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" data-zoom-alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" aria-label="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！ (クリックで拡大)">
+                                <img src="images/books/19_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" class="book-cover-img" loading="lazy" decoding="async">
                                 <span class="book-zoom-badge" aria-hidden="true">🔍</span>
                             </button>
                             <div class="book-info">
@@ -1927,8 +1983,8 @@
                 <article class="book-card" data-category="puzzle">
                     <div>
                         <div class="book-card-top">
-                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/10_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" data-zoom-alt="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル" aria-label="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル (クリックで拡大)">
-                                <img src="images/books/10_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" alt="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル" class="book-cover-img" loading="lazy" decoding="async">
+                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/13_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" data-zoom-alt="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル" aria-label="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル (クリックで拡大)">
+                                <img src="images/books/13_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" alt="隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル" class="book-cover-img" loading="lazy" decoding="async">
                                 <span class="book-zoom-badge" aria-hidden="true">🔍</span>
                             </button>
                             <div class="book-info">
