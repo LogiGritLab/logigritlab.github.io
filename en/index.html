@@ -1891,11 +1891,18 @@
 <script>
 (function() {
   const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
-  const targetUrl = isEn ? '../?lang=ja' : 'en/';
+  const isLocal = window.location.protocol === 'file:';
+  const targetUrl = isEn
+    ? (isLocal ? '../index.html?lang=ja' : '../?lang=ja')
+    : (isLocal ? 'en/index.html' : 'en/');
+
   document.querySelectorAll('.lang-switch').forEach((sw) => {
     sw.style.cursor = 'pointer';
+    sw.querySelectorAll('a').forEach((a) => {
+      a.setAttribute('href', targetUrl);
+    });
     sw.addEventListener('click', (e) => {
-      if (e.target.closest('a')) return;
+      e.preventDefault();
       window.location.href = targetUrl;
     });
   });
