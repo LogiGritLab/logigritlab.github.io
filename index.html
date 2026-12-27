@@ -1436,7 +1436,7 @@
             </nav>
 
             <div class="lang-switch" role="navigation" aria-label="言語切り替え">
-                <a href="./" class="lang-link active" aria-current="page">日本語</a>
+                <a href="en/" class="lang-link active" aria-current="page" title="Englishページへ切り替え">日本語</a>
                 <a href="en/" class="lang-link" hreflang="en">English</a>
             </div>
         </div>
@@ -1812,7 +1812,7 @@
             <div class="section-head">
                 <span class="section-eyebrow">Published Books — Math &amp; Math Art</span>
                 <h2>出版書籍・アートブック一覧（日本語版）</h2>
-                <p>Amazon Kindle（全タイトル Kindle+ 対象）で販売しています（一部タイトルは楽天Kobo・BOOK☆WALKERでも配信）。英語版ラインナップは <a href="en/#books" style="color:var(--primary); font-weight:700;">English Edition Page</a> をご覧ください。</p>
+                <p>Amazon Kindle（全タイトル Kindle+ 対象）で販売しています。英語版ラインナップは <a href="en/#books" style="color:var(--primary); font-weight:700;">English Edition Page</a> をご覧ください。</p>
             </div>
 
             <div class="guide-callout">
@@ -1973,10 +1973,6 @@
                         <a href="https://www.amazon.co.jp/dp/B0HBL5C61B" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HBL5C61B_Grit_Puzzles_50_JP'});">
                             Amazonで見る↗
                         </a>
-                        <div class="sub-store-row">
-                            <a href="https://books.rakuten.co.jp/rk/94499610b6ff3cccb0c38a840468fe10" class="btn-sub-store" target="_blank" rel="noopener noreferrer">楽天Kobo ↗</a>
-                            <a href="https://bookwalker.jp/de6d8dce96-7a04-4885-9653-c9ef3e6eca4e/" class="btn-sub-store" target="_blank" rel="noopener noreferrer">BOOK☆WALKER ↗</a>
-                        </div>
                     </div>
                 </article>
 
@@ -2237,8 +2233,14 @@
 <!-- LOGIGRIT:PORTAL_JS:START -->
 <script>
 (function() {
-  document.querySelectorAll('.lang-switch a.active').forEach((a) => {
-    a.addEventListener('click', (e) => e.preventDefault());
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+  const targetUrl = isEn ? '../?lang=ja' : 'en/';
+  document.querySelectorAll('.lang-switch').forEach((sw) => {
+    sw.style.cursor = 'pointer';
+    sw.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
+      window.location.href = targetUrl;
+    });
   });
 })();
 </script>
