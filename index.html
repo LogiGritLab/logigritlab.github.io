@@ -2378,7 +2378,7 @@
       const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
       const isLocal = window.location.protocol === 'file:';
 
-      // 1. 言語切替トグル
+      // 1. 言語切替トグル（現在の #books-art 等のハッシュを引き継ぐ）
       const targetLangUrl = isEn
         ? (isLocal ? '../index.html?lang=ja' : '../?lang=ja')
         : (isLocal ? 'en/index.html' : 'en/');
@@ -2387,7 +2387,8 @@
         sw.querySelectorAll('a').forEach((a) => a.setAttribute('href', targetLangUrl));
         sw.addEventListener('click', (e) => {
           e.preventDefault();
-          window.location.href = targetLangUrl;
+          const currentHash = window.location.hash || '';
+          window.location.href = targetLangUrl + currentHash;
         });
       });
 
@@ -2471,14 +2472,16 @@
         updateBookGroups();
         syncStudySubmenu(category);
 
-        if (shouldUpdateHash && history.replaceState && window.location.hash.startsWith('#books')) {
+        if (shouldUpdateHash && history.replaceState) {
           const slug = (category === 'jp-drill' || category === 'drill') ? 'kids' : category;
-          history.replaceState(null, '', '#books-' + slug);
+          try {
+            history.replaceState(null, '', '#books-' + slug);
+          } catch (e) {}
         }
       };
 
       window.jumpToBook = function (bookId, category) {
-        window.filterBooks(category || 'art', null, false);
+        window.filterBooks(category || 'art', null, true);
         const el = document.getElementById(bookId);
         if (!el) return;
         requestAnimationFrame(() => {
