@@ -1385,6 +1385,163 @@
 .sns-link.is-instagram .lg-sns-icon { color: #e1306c; }
 </style>
 <!-- LGL:SNS_ICONS_CSS:END -->
+
+<!-- LGL:BOOK_SAMPLE_CSS:START -->
+<style>
+.btn-sample-pages {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 9px 14px;
+  background: var(--bg-surface);
+  color: var(--brand-blue);
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: 1.5px solid var(--primary-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-sample-pages:hover {
+  background: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.featured-art .btn-sample-pages {
+  color: var(--art-color);
+  border-color: var(--art-border);
+}
+.featured-art .btn-sample-pages:hover {
+  background: var(--art-bg);
+  border-color: var(--art-color);
+}
+
+/* サンプルページ専用スライドモーダル */
+#lgl-sample-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10020;
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+#lgl-sample-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+.lgl-sm-dialog {
+  position: relative;
+  width: min(94vw, 760px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.lgl-sm-stage {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lgl-sm-img {
+  max-width: min(86vw, 640px);
+  max-height: 76vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+.lgl-sm-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.92);
+  color: #0f172a;
+  font-size: 1.5rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  transition: background 0.16s ease, transform 0.16s ease;
+}
+.lgl-sm-nav:hover {
+  background: #ffffff;
+  transform: translateY(-50%) scale(1.06);
+}
+.lgl-sm-prev { left: 4px; }
+.lgl-sm-next { right: 4px; }
+.lgl-sm-close {
+  position: absolute;
+  top: -12px;
+  right: -6px;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: none;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 1.3rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  z-index: 2;
+}
+.lgl-sm-close:hover { background: #e2e8f0; }
+.lgl-sm-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+.lgl-sm-caption {
+  color: #f8fafc;
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+.lgl-sm-counter {
+  color: #cbd5e1;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.lgl-sm-dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 2px;
+}
+.lgl-sm-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+}
+.lgl-sm-dot.is-active {
+  background: #ffffff;
+  transform: scale(1.2);
+}
+</style>
+<!-- LGL:BOOK_SAMPLE_CSS:END -->
 </head>
 <body>
 
@@ -1598,7 +1755,7 @@
                             
                         </div>
                         <div class="tool-crosslink">
-                            📚 1けたから4けたの筆算まで順番に学ぶなら → <a href="#books-kids" onclick="filterBooks('jp-drill', document.getElementById('tab-jp-drill'));">たし算ステップアップシリーズを見る</a>
+                            📚 1けたから4けたの筆算まで順番に学ぶなら → <a href="#books-kids" onclick="filterBooks('jp-drill', document.getElementById('tab-jp-drill'));">たし算ステップアップドリルを見る</a>
                         </div>
                     </div>
                 </article>
@@ -1784,7 +1941,7 @@
         </section>
 
         <!-- ==================== SECTION 3: PUBLISHED BOOKS ==================== -->
-        <section id="books" class="section-block">
+<section id="books" class="section-block">
             <div class="section-head">
                 <span class="section-eyebrow">Published Books — Math &amp; Math Art</span>
                 <h2>出版書籍・アートブック一覧（日本語版）</h2>
@@ -1804,10 +1961,10 @@
 
             <!-- Filter Tabs -->
             <div class="books-filter-bar" role="tablist">
-                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">すべて表示 (6シリーズ)</button>
+                <button type="button" class="b-filter-btn active" id="tab-all" onclick="filterBooks('all', this)">すべて表示 (5冊)</button>
                 <button type="button" class="b-filter-btn" id="tab-art" onclick="filterBooks('art', this)">数理アート (2冊)</button>
-                <button type="button" class="b-filter-btn" id="tab-jp-drill" onclick="filterBooks('jp-drill', this)">たし算ドリル (統合版＋分冊)</button>
-                <button type="button" class="b-filter-btn" id="tab-puzzle" onclick="filterBooks('puzzle', this)">思考力・数字パズル (2冊)</button>
+                <button type="button" class="b-filter-btn" id="tab-jp-drill" onclick="filterBooks('jp-drill', this)">たし算ドリル (1冊)</button>
+                <button type="button" class="b-filter-btn" id="tab-puzzle" onclick="filterBooks('puzzle', this)">思考力・数字パズル (1冊)</button>
                 <button type="button" class="b-filter-btn" id="tab-highschool" onclick="filterBooks('highschool', this)">高校数学 (1冊)</button>
             </div>
 
@@ -1838,6 +1995,7 @@
                         <a href="https://www.amazon.co.jp/dp/B0HWXBD2ZR" class="btn-book-link btn-art" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HWXBD2ZR_Mathematical_Sculpture_JP'});">
                             Amazonで見る↗
                         </a>
+                        <button type="button" class="btn-sample-pages" data-samples="[{&quot;src&quot;: &quot;images/previews/jp_sample_sculp_1.png&quot;, &quot;caption&quot;: &quot;Plate 001 — 三葉トーラス結び目&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_sculp_2.png&quot;, &quot;caption&quot;: &quot;Plate 013 — 対数螺旋の巻貝曲面&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_sculp_3.png&quot;, &quot;caption&quot;: &quot;Plate 042 — 相澤アトラクタ&quot;}]">📖 サンプルページを見る（3枚）</button>
                     </div>
                 </article>
 
@@ -1865,6 +2023,7 @@
                         <a href="https://www.amazon.co.jp/dp/B0HXT5K24V" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HXT5K24V_Recurrence_Handbook_JP'});">
                             Amazonで見る↗
                         </a>
+                        <button type="button" class="btn-sample-pages" data-samples="[{&quot;src&quot;: &quot;images/previews/jp_sample_zen_1.png&quot;, &quot;caption&quot;: &quot;目次（全13パターン・63問）&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_zen_2.png&quot;, &quot;caption&quot;: &quot;Chapter 04 特性方程式型（解答・解説＆検算表）&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_zen_3.png&quot;, &quot;caption&quot;: &quot;Chapter 08 隣接3項間型（概念・解法プロセス）&quot;}]">📖 サンプルページを見る（3枚）</button>
                     </div>
                 </article>
 
@@ -1892,6 +2051,7 @@
                         <a href="https://www.amazon.co.jp/dp/B0HS8VZXLS" class="btn-book-link btn-art" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HS8VZXLS_Botanical_Math_Art_JP'});">
                             Amazonで見る↗
                         </a>
+                        <button type="button" class="btn-sample-pages" data-samples="[{&quot;src&quot;: &quot;images/previews/jp_sample_flora_1.png&quot;, &quot;caption&quot;: &quot;Plate 001 — 桜（Prunus × yedoensis）&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_flora_2.png&quot;, &quot;caption&quot;: &quot;Plate 035 — 紫陽花（Hydrangea macrophylla）&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_flora_3.png&quot;, &quot;caption&quot;: &quot;Plate 017 — 薔薇（Rosa hybrida）&quot;}]">📖 サンプルページを見る（3枚）</button>
                     </div>
                 </article>
 
@@ -1917,40 +2077,10 @@
                         <a href="https://www.amazon.co.jp/dp/B0HPZMKXTN" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HPZMKXTN_Addition_All_JP'});">
                             Amazonで見る↗
                         </a>
-                        <div style="margin-top:8px; font-size:0.76rem; color:var(--text-muted); line-height:1.6;">
-                            単元別（分冊版）：
-                            <a href="https://www.amazon.co.jp/dp/B0HFC1FDK5" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ1</a> /
-                            <a href="https://www.amazon.co.jp/dp/B0HGYSMKD9" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ2</a> /
-                            <a href="https://www.amazon.co.jp/dp/B0HJBMK341" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ3</a> /
-                            <a href="https://www.amazon.co.jp/dp/B0HMQJRL6G" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;">ステップ4</a>
-                        </div>
+                        <button type="button" class="btn-sample-pages" data-samples="[{&quot;src&quot;: &quot;images/previews/jp_sample_kids_1.png&quot;, &quot;caption&quot;: &quot;ステップ2：10をこえるたし算（テンフレーム図解）&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_kids_2.png&quot;, &quot;caption&quot;: &quot;ステップ3：2けたの筆算（くりあがりあり）&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_kids_3.png&quot;, &quot;caption&quot;: &quot;さんこう：くりあがりのいちらん表&quot;}]">📖 サンプルページを見る（3枚）</button>
                     </div>
                 </article>
 
-<article class="book-card" data-category="puzzle">
-                    <div>
-                        <div class="book-card-top">
-                            <button type="button" class="book-cover-btn" data-zoom-src="images/books/19_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" data-zoom-alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" aria-label="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！ (クリックで拡大)">
-                                <img src="images/books/19_Image%20of%20%E3%82%84%E3%82%8A%E6%8A%9C%E3%81%8F%E5%8A%9B%EF%BC%88Grit%EF%BC%89%E3%81%8C%E8%82%B2%E3%81%A4%EF%BC%81%E7%AE%97%E6%95%B0%E3%83%BB%E6%95%B0%E5%AD%A6%20%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%91%E3%82%BA%E3%83%AB%2050%E5%95%8F_%20%E3%81%98%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%A8%E8%80%83%E3%81%88%E6%8A%9C%E3%81%8F%EF%BC%81.jpg" alt="やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！" class="book-cover-img" loading="lazy" decoding="async">
-                                <span class="book-zoom-badge" aria-hidden="true">🔍</span>
-                            </button>
-                            <div class="book-info">
-                                <div class="book-tags">
-                                    <span class="tag-ku">Kindle+ 対象</span>
-                                    <span class="tag-age">小学生・中高生〜大人</span>
-                                </div>
-                                <h3 class="book-title">やり抜く力（Grit）が育つ！算数・数学 思考力パズル 50問：じっくりと考え抜く！</h3>
-                                <p class="book-subnote">全108ページ（1ページ1問＋次ページ解説）</p>
-                            </div>
-                        </div>
-                        <p class="book-body-desc">初級から上級（受験でも問われる整数問題や論理パズル）まで段階的に挑戦できる全50問。スマホやタブレットでも見やすい構成で、スキマ時間の脳トレにも最適です。</p>
-                    </div>
-                    <div class="book-store-actions">
-                        <a href="https://www.amazon.co.jp/dp/B0HBL5C61B" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HBL5C61B_Grit_Puzzles_50_JP'});">
-                            Amazonで見る↗
-                        </a>
-                    </div>
-                </article>
 
                 <article class="book-card" data-category="puzzle">
                     <div>
@@ -1974,6 +2104,7 @@
                         <a href="https://www.amazon.co.jp/dp/B0HTK6135W" class="btn-book-link" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click_amazon', {book: 'B0HTK6135W_Number_Puzzles_60_JP'});">
                             Amazonで見る↗
                         </a>
+                        <button type="button" class="btn-sample-pages" data-samples="[{&quot;src&quot;: &quot;images/previews/jp_sample_puzzle60_1.png&quot;, &quot;caption&quot;: &quot;サンプル：立体（立方体）の数字パズル&quot;}, {&quot;src&quot;: &quot;images/previews/jp_sample_puzzle60_2.png&quot;, &quot;caption&quot;: &quot;サンプル：数列の規則性パズル&quot;}]">📖 サンプルページを見る（2枚）</button>
                     </div>
                 </article>
 
@@ -2428,5 +2559,109 @@ const topBtn = document.createElement('button');
 })();
 </script>
 <!-- LGL:BOOK_HASH_LINK:END -->
+
+<!-- LGL:BOOK_SAMPLE_JS:START -->
+<script>
+(function () {
+  const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+
+  const modal = document.createElement('div');
+  modal.id = 'lgl-sample-modal';
+  modal.setAttribute('role', 'dialog');
+  modal.setAttribute('aria-modal', 'true');
+  modal.innerHTML = `
+    <div class="lgl-sm-dialog">
+      <button type="button" class="lgl-sm-close" aria-label="${isEn ? 'Close' : '閉じる'}">&times;</button>
+      <div class="lgl-sm-stage">
+        <button type="button" class="lgl-sm-nav lgl-sm-prev" aria-label="${isEn ? 'Previous' : '前のページ'}">&#8249;</button>
+        <img class="lgl-sm-img" src="" alt="">
+        <button type="button" class="lgl-sm-nav lgl-sm-next" aria-label="${isEn ? 'Next' : '次のページ'}">&#8250;</button>
+      </div>
+      <div class="lgl-sm-meta">
+        <div class="lgl-sm-caption"></div>
+        <div class="lgl-sm-counter"></div>
+        <div class="lgl-sm-dots"></div>
+      </div>
+    </div>`;
+  document.body.appendChild(modal);
+
+  const imgEl = modal.querySelector('.lgl-sm-img');
+  const capEl = modal.querySelector('.lgl-sm-caption');
+  const cntEl = modal.querySelector('.lgl-sm-counter');
+  const dotsEl = modal.querySelector('.lgl-sm-dots');
+  const prevBtn = modal.querySelector('.lgl-sm-prev');
+  const nextBtn = modal.querySelector('.lgl-sm-next');
+  const closeBtn = modal.querySelector('.lgl-sm-close');
+
+  let currentSlides = [];
+  let currentIdx = 0;
+
+  function renderSlide() {
+    if (!currentSlides.length) return;
+    const s = currentSlides[currentIdx];
+    imgEl.src = s.src;
+    imgEl.alt = s.caption || '';
+    capEl.textContent = s.caption || '';
+    cntEl.textContent = `${currentIdx + 1} / ${currentSlides.length}`;
+    const multi = currentSlides.length > 1;
+    prevBtn.style.display = multi ? 'flex' : 'none';
+    nextBtn.style.display = multi ? 'flex' : 'none';
+
+    dotsEl.innerHTML = '';
+    if (multi) {
+      currentSlides.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'lgl-sm-dot' + (idx === currentIdx ? ' is-active' : '');
+        dot.setAttribute('aria-label', `${idx + 1}`);
+        dot.addEventListener('click', () => { currentIdx = idx; renderSlide(); });
+        dotsEl.appendChild(dot);
+      });
+    }
+  }
+
+  function openModal(slides) {
+    if (!slides || !slides.length) return;
+    currentSlides = slides;
+    currentIdx = 0;
+    renderSlide();
+    modal.classList.add('is-open');
+  }
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+  }
+
+  prevBtn.addEventListener('click', () => {
+    currentIdx = (currentIdx - 1 + currentSlides.length) % currentSlides.length;
+    renderSlide();
+  });
+  nextBtn.addEventListener('click', () => {
+    currentIdx = (currentIdx + 1) % currentSlides.length;
+    renderSlide();
+  });
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+  document.addEventListener('keydown', (e) => {
+    if (!modal.classList.contains('is-open')) return;
+    if (e.key === 'Escape') closeModal();
+    else if (e.key === 'ArrowLeft') prevBtn.click();
+    else if (e.key === 'ArrowRight') nextBtn.click();
+  });
+
+  document.querySelectorAll('.btn-sample-pages').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      try {
+        const slides = JSON.parse(btn.getAttribute('data-samples') || '[]');
+        openModal(slides);
+      } catch (err) {
+        console.error(err);
+      }
+    });
+  });
+})();
+</script>
+<!-- LGL:BOOK_SAMPLE_JS:END -->
 </body>
 </html>
