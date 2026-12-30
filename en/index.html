@@ -13,13 +13,13 @@
   <link rel="canonical" href="https://logigritlab.github.io/en/">
   <link rel="alternate" hreflang="ja" href="https://logigritlab.github.io/">
   <link rel="alternate" hreflang="en" href="https://logigritlab.github.io/en/">
-  <link rel="alternate" hreflang="x-default" href="https://logigritlab.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://logigritlab.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LogiGrit Lab">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="LogiGrit Lab | Math Tools, Study Books &amp; Mathematical Art">
-  <meta property="og:description" content="Through math and logic, build the power to think things through and gain new perspectives. Explore free interactive math web tools, visual arithmetic workbooks, number puzzles, and mathematical 3D &amp; botanical art books.">
+  <meta property="og:description" content="New perspectives and the power to think deeply, with math and logic. Explore free interactive math web tools, visual arithmetic workbooks, number puzzles, and mathematical 3D &amp; botanical art books.">
   <meta property="og:image" content="https://logigritlab.github.io/images/logo.png">
   <meta name="twitter:card" content="summary">
 
@@ -27,32 +27,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Google Analytics 4 (GA4) -->
-  <script>
-    const GA4_MEASUREMENT_ID = "";
-    if (GA4_MEASUREMENT_ID) {
-      const s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_MEASUREMENT_ID;
-      document.head.appendChild(s);
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      window.gtag = gtag;
-      gtag('js', new Date());
-      gtag('config', GA4_MEASUREMENT_ID);
-    }
-    function trackEvent(eventName, params) {
-      if (typeof window.gtag === 'function' && GA4_MEASUREMENT_ID) {
-        window.gtag('event', eventName, params);
-      }
-    }
-  </script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "LogiGrit Lab",
+    "url": "https://logigritlab.github.io/",
     "description": "An independent studio creating visual arithmetic workbooks, number puzzles, free interactive web learning tools, and mathematical 3D & botanical art books.",
     "logo": "https://logigritlab.github.io/images/logo.png",
     "subOrganization": [
@@ -1814,6 +1795,24 @@
     }
 
   </style>
+
+<!-- LGL:AUDIT_FIX_CSS:START -->
+<style>
+  .modal-img {
+    touch-action: pan-y;
+  }
+  @media (max-width: 640px) {
+    .modal-backdrop {
+      padding: 16px;
+    }
+    .modal-close {
+      top: 10px;
+      right: 10px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.35);
+    }
+  }
+</style>
+<!-- LGL:AUDIT_FIX_CSS:END -->
 </head>
 <body>
 
@@ -1859,7 +1858,7 @@
       <div class="hero-grid">
         <div>
           <p class="hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span>LOGIGRIT LAB — INDEPENDENT STUDIO FROM JAPAN</p>
-          <h1><span class="phrase">Through Math and Logic:</span><br><span class="phrase">The Power to Think Things Through</span><br><span class="phrase">and New Perspectives</span></h1>
+          <h1><span class="phrase">New Perspectives and</span><br><span class="phrase">the Power to Think Deeply,</span><br><span class="phrase">with Math and Logic</span></h1>
           <p class="hero-lead">Free browser-based math practice tools, visual study workbooks &amp; puzzles, and graphic art books built purely from mathematical equations.</p>
           <div class="hero-actions">
             <a href="#tools" class="btn-primary">Start Free Web Tools</a>
@@ -1902,7 +1901,7 @@
           <div class="qnav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/></svg></div>
           <div class="qnav-text">
             <div class="qnav-name">Math for Kids →</div>
-            <p class="qnav-sub">10-frame addition &amp; drills</p>
+            <p class="qnav-sub">10-frame addition workbook</p>
           </div>
         </a>
 
@@ -1910,7 +1909,7 @@
           <div class="qnav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="20" x2="21" y2="20"/><line x1="4" y1="20" x2="4" y2="4"/><path d="M6 17C9 17 10 7 14 7C17 7 18 12 20 12"/></svg></div>
           <div class="qnav-text">
             <div class="qnav-name">LogiGrit Math →</div>
-            <p class="qnav-sub">Puzzles &amp; interactive tools</p>
+            <p class="qnav-sub">Number pattern puzzles</p>
           </div>
         </a>
 
@@ -1960,7 +1959,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/arithmetic-drill_EN/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'arithmetic_EN'});">Launch Tool ↗</a>
+            <a href="https://logigritlab.github.io/arithmetic-drill_EN/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">Launch Tool ↗</a>
             <a href="#books-kids" class="tool-related">Related: Addition Drill →</a>
           </div>
         </article>
@@ -1982,7 +1981,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/algebra-calc-drill_EN/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'algebra_EN'});">Launch Tool ↗</a>
+            <a href="https://logigritlab.github.io/algebra-calc-drill_EN/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">Launch Tool ↗</a>
             <a href="#books-puzzle" class="tool-related">Related: 60 Number Puzzles →</a>
           </div>
         </article>
@@ -2004,7 +2003,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/graph-function-drill_EN/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'graph_EN'});">Launch Tool ↗</a>
+            <a href="https://logigritlab.github.io/graph-function-drill_EN/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">Launch Tool ↗</a>
           </div>
         </article>
       </div>
@@ -2018,10 +2017,10 @@
         <div class="section-header">
           <span class="section-eyebrow">Published Books</span>
           <h2>Published Books</h2>
-          <p>All titles are available on Amazon Kindle (enrolled in kindle+). Click any cover or &ldquo;Preview Sample Pages&rdquo; to look inside. Looking for Japanese editions? Visit our <a href="../?lang=ja#books" class="inline-link">Japanese Catalog (5 Books)</a>.</p>
+          <p>All titles are available on Amazon Kindle (enrolled in kindle+). Click any cover or &ldquo;Preview Sample Pages&rdquo; to look inside. Looking for Japanese editions? Visit our <a href="../?lang=ja#books" class="inline-link">Japanese Catalog</a>.</p>
         </div>
 
-        <div class="filter-tabs" role="tablist">
+        <div class="filter-tabs" role="group" aria-label="Book category filters">
           <div class="filter-primary-row">
             <button type="button" class="f-tab is-active" id="tab-all" data-cat="all" onclick="filterBooks('all', this)">All Books</button>
             <button type="button" class="f-tab" id="tab-study" data-cat="study" aria-expanded="false" aria-controls="study-subtabs" onclick="filterBooks('study', this)">Study Books<span class="f-tab-caret" aria-hidden="true">▾</span></button>
@@ -2044,7 +2043,7 @@
             <article id="book-addition" class="book-card book-item" data-category="study drill">
               <div>
                 <div class="book-cover-stage">
-                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '1-Digit to 4-Digit! Step-by-Step Addition Drill')" aria-label="Zoom cover">
+                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '1-Digit to 4-Digit! Step-by-Step Addition Drill')" aria-label="View cover and sample pages">
                     <img src="../images/books/08_Image%20of%201-Digit%20to%204-Digit%21%20Step-by-Step%20Addition%20Drill%20%28Lifelong%20Basic%20Math%20Skills%20Series%29%20%28Englis.jpg" alt="1-Digit to 4-Digit! Step-by-Step Addition Drill" loading="lazy" decoding="async">
                   </button>
                 </div>
@@ -2056,7 +2055,7 @@
                 <p class="book-summary">Combines all four steps of our visual addition series into one comprehensive workbook—from 10-frame single-digit addition and regrouping to multi-digit column addition up to 4 digits.</p>
               </div>
               <div class="book-actions">
-                <a href="https://www.amazon.com/dp/B0HQCBHB2Q" target="_blank" rel="noopener noreferrer" class="btn-amazon" onclick="trackEvent('click_amazon', {book: 'B0HQCBHB2Q_Addition_All_EN'});">View on Amazon ↗</a>
+                <a href="https://www.amazon.com/dp/B0HQCBHB2Q" target="_blank" rel="noopener noreferrer" class="btn-amazon">View on Amazon ↗</a>
                 <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_sample_kids_1.png","caption":"Step 2: Visual Regrouping Over 10 (10-Frames)"},{"src":"../images/previews/en_sample_kids_2.png","caption":"Step 3: 2-Digit Column Addition with Regrouping"},{"src":"../images/previews/en_sample_kids_3.png","caption":"Reference: Addition Fact Table"}]'>Preview Sample Pages (3)</button>
               </div>
             </article>
@@ -2064,7 +2063,7 @@
             <article id="book-puzzle60" class="book-card book-item" data-category="study puzzle">
               <div>
                 <div class="book-cover-stage">
-                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'Find the Hidden Rule 60 Aha! Number Puzzles')" aria-label="Zoom cover">
+                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'Find the Hidden Rule 60 Aha! Number Puzzles')" aria-label="View cover and sample pages">
                     <img src="../images/books/06_Image%20of%20Find%20the%20Hidden%20Rule%2060%20Aha%21%20Number%20Puzzles_%20Thinking%20Skills%20Puzzles%20for%20Kids%20and%20Adults%20%28E.jpg" alt="Find the Hidden Rule 60 Aha! Number Puzzles" loading="lazy" decoding="async">
                   </button>
                 </div>
@@ -2076,8 +2075,8 @@
                 <p class="book-summary">Discover hidden rules behind number arrangements and sequences across 60 progressive challenges (★1 to ★5), building foundational intuition for logical deduction.</p>
               </div>
               <div class="book-actions">
-                <a href="https://www.amazon.com/dp/B0HTVXK5NS" target="_blank" rel="noopener noreferrer" class="btn-amazon" onclick="trackEvent('click_amazon', {book: 'B0HTVXK5NS_Find_Hidden_Rule_60_EN'});">View on Amazon ↗</a>
-                <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_sample_puzzle60_1.png","caption":"Sample: 3D Cube Vertices Pattern Puzzle"},{"src":"../images/previews/en_sample_puzzle60_2.png","caption":"Sample: Number Sequence Puzzle"},{"src":"../images/previews/en_sample_puzzle60_3.png","caption":"Sample: Number Pyramid Puzzle"}]'>Preview Sample Pages (3)</button>
+                <a href="https://www.amazon.com/dp/B0HTVXK5NS" target="_blank" rel="noopener noreferrer" class="btn-amazon">View on Amazon ↗</a>
+                <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_sample_puzzle60_1.png","caption":"Sample Page 1"},{"src":"../images/previews/en_sample_puzzle60_2.png","caption":"Sample Page 2"},{"src":"../images/previews/en_sample_puzzle60_3.png","caption":"Sample Page 3"}]'>Preview Sample Pages (3)</button>
               </div>
             </article>
           </div>
@@ -2096,7 +2095,7 @@
         <div class="art-gallery-list">
           <article id="book-sculpture" class="art-book-card book-item is-sculp" data-category="art">
             <div class="book-cover-stage">
-              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'MATHEMATICAL SCULPTURE: 3D Art of Equations &amp; Functions')" aria-label="Zoom cover">
+              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'MATHEMATICAL SCULPTURE: 3D Art of Equations &amp; Functions')" aria-label="View cover and sample pages">
                 <img src="../images/books/04_Image%20of%20MATHEMATICAL%20SCULPTURE_%203D%20Art%20of%20Equations%20%26%20Functions%20%28English%20Edition%29.jpg" alt="MATHEMATICAL SCULPTURE" loading="lazy" decoding="async">
               </button>
             </div>
@@ -2108,7 +2107,7 @@
               <h4>MATHEMATICAL SCULPTURE: 3D Art of Equations &amp; Functions</h4>
               <p class="book-summary">Presents 50 physically based 3D metallic and glass sculptures—from torus knots, Borromean rings, and minimal surfaces to Riemann surfaces and chaotic attractors—each paired with its generating equations (botanical plates are published separately).</p>
               <div class="art-book-actions">
-                <a href="https://www.amazon.com/dp/B0HWXDTS2W" target="_blank" rel="noopener noreferrer" class="btn-art-amazon" onclick="trackEvent('click_amazon', {book: 'B0HWXDTS2W_MATHEMATICAL_SCULPTURE_EN'});">View 3D Art Book on Amazon ↗</a>
+                <a href="https://www.amazon.com/dp/B0HWXDTS2W" target="_blank" rel="noopener noreferrer" class="btn-art-amazon">View 3D Art Book on Amazon ↗</a>
                 <button type="button" class="btn-art-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_sample_sculp_1.png","caption":"Plate 001 — Torus Knot"},{"src":"../images/previews/en_sample_sculp_2.png","caption":"Plate 013 — Nautilus Spiral Shell"},{"src":"../images/previews/en_sample_sculp_3.png","caption":"Plate 042 — Aizawa Attractor"}]'>Preview 3D Samples (3)</button>
               </div>
             </div>
@@ -2116,7 +2115,7 @@
 
           <article id="book-flora" class="art-book-card book-item is-flora" data-category="art">
             <div class="book-cover-stage">
-              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions')" aria-label="Zoom cover">
+              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions')" aria-label="View cover and sample pages">
                 <img src="../images/books/01_Image%20of%20MATHEMATICAL%20FLORA_%20Botanical%20Illustrations%20Drawn%20with%20Mathematical%20Functions%20%28English%20Edit.jpg" alt="MATHEMATICAL FLORA" loading="lazy" decoding="async">
               </button>
             </div>
@@ -2128,7 +2127,7 @@
               <h4>MATHEMATICAL FLORA: Botanical Illustrations Drawn with Mathematical Functions</h4>
               <p class="book-summary">Features 80 2D floral and plant illustrations—from cherry blossoms and roses to hydrangeas and monstera—drawn purely with trigonometry, spirals, and Bézier curves, complete with a Python script (3D sculptures are published separately).</p>
               <div class="art-book-actions">
-                <a href="https://www.amazon.com/dp/B0HSRNDKKP" target="_blank" rel="noopener noreferrer" class="btn-art-amazon" onclick="trackEvent('click_amazon', {book: 'B0HSRNDKKP_MATHEMATICAL_FLORA_EN'});">View Botanical Art Book on Amazon ↗</a>
+                <a href="https://www.amazon.com/dp/B0HSRNDKKP" target="_blank" rel="noopener noreferrer" class="btn-art-amazon">View Botanical Art Book on Amazon ↗</a>
                 <button type="button" class="btn-art-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_sample_flora_1.png","caption":"Plate 001 — Cherry Blossom"},{"src":"../images/previews/en_sample_flora_2.png","caption":"Plate 035 — Hydrangea"},{"src":"../images/previews/en_sample_flora_3.png","caption":"Plate 017 — Rose"}]'>Preview Botanical Samples (3)</button>
               </div>
             </div>
@@ -2141,8 +2140,8 @@
       <div class="container">
         <div class="author-banner">
           <div>
-            <h3>Explore All 9 Titles on the Amazon Author Page</h3>
-            <p>View our complete catalog of 4 English and 5 Japanese editions on Amazon.com and Amazon.co.jp.</p>
+            <h3>Explore All Titles on the Amazon Author Page</h3>
+            <p>View our complete lineup of English and Japanese editions and our latest releases all in one place.</p>
           </div>
           <div class="author-links">
             <a href="https://www.amazon.com/stores/author/B0H7929DK7" target="_blank" rel="noopener noreferrer" class="btn-primary">Amazon.com Author Page ↗</a>
@@ -2245,7 +2244,7 @@
   </footer>
 
   <!-- MODAL -->
-  <div id="lgl-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div id="lgl-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lgl-modal-cap">
     <div class="modal-box">
       <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
       <img id="lgl-modal-img" class="modal-img" src="" alt="">
@@ -2265,23 +2264,47 @@
       const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
       const isLocal = window.location.protocol === 'file:';
 
-      // 1. 言語切替トグル（現在の #books-art 等のハッシュを引き継ぐ）
+      // 1. 言語切替トグル（現在のハッシュを引継ぎ）＋ローカル環境リンク補完
       const targetLangUrl = isEn
         ? (isLocal ? '../index.html?lang=ja' : '../?lang=ja')
         : (isLocal ? 'en/index.html' : 'en/');
 
+      function getTransferHash() {
+        const currentHash = window.location.hash || '';
+        // 英語版に存在しないセクション（#articles）は引き継がない
+        if (!isEn && currentHash.toLowerCase() === '#articles') return '';
+        return currentHash;
+      }
+
+      function syncLangSwitchHref() {
+        const nextUrl = targetLangUrl + getTransferHash();
+        document.querySelectorAll('.lang-switch a').forEach((a) => {
+          a.setAttribute('href', nextUrl);
+        });
+      }
+
+      syncLangSwitchHref();
       document.querySelectorAll('.lang-switch').forEach((sw) => {
-        sw.querySelectorAll('a').forEach((a) => a.setAttribute('href', targetLangUrl));
         sw.addEventListener('click', (e) => {
           e.preventDefault();
-          const currentHash = window.location.hash || '';
-          window.location.href = targetLangUrl + currentHash;
+          window.location.href = targetLangUrl + getTransferHash();
         });
       });
 
-      // 2. モバイルメニュー
+      if (isLocal) {
+        document.querySelectorAll('a[href]').forEach((a) => {
+          if (a.closest('.lang-switch')) return;
+          const href = a.getAttribute('href') || '';
+          if (href === 'en/') a.setAttribute('href', 'en/index.html');
+          else if (href.startsWith('en/#')) a.setAttribute('href', 'en/index.html' + href.slice(3));
+          else if (href.startsWith('../?lang=ja')) a.setAttribute('href', '../index.html' + href.slice(3));
+        });
+      }
+
+      // 2. モバイルメニュー（Escape・外部タップでも閉じる）
       const menuBtn = document.getElementById('mobile-menu-btn');
       const drawer = document.getElementById('mobile-drawer');
+      const siteHeader = document.querySelector('.site-header');
       if (menuBtn && drawer) {
         const toggleDrawer = (forceClose) => {
           const open = forceClose ? false : !drawer.classList.contains('is-open');
@@ -2291,6 +2314,17 @@
         };
         menuBtn.addEventListener('click', () => toggleDrawer(false));
         drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggleDrawer(true)));
+        document.addEventListener('click', (e) => {
+          if (drawer.classList.contains('is-open') && siteHeader && !siteHeader.contains(e.target)) {
+            toggleDrawer(true);
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+            toggleDrawer(true);
+            menuBtn.focus();
+          }
+        });
       }
 
       // 3. 書籍フィルタ＆学習書サブタブ展開・グループ表示制御
@@ -2331,6 +2365,15 @@
         }
       }
 
+      function replaceHashSafe(hashStr) {
+        if (history.replaceState && hashStr) {
+          try {
+            history.replaceState(null, '', hashStr);
+          } catch (e) {}
+        }
+        syncLangSwitchHref();
+      }
+
       window.filterBooks = function (category, btn, updateHash) {
         const shouldUpdateHash = updateHash !== false;
         document.querySelectorAll('.book-item.is-highlighted').forEach((el) => {
@@ -2339,8 +2382,17 @@
 
         const tabs = document.querySelectorAll('.f-tab');
         tabs.forEach((t) => {
-          const match = btn ? (t === btn) : (t.getAttribute('data-cat') === category);
+          const cat = t.getAttribute('data-cat');
+          let match = false;
+          if (btn) {
+            match = (t === btn);
+          } else if (category === 'math-all') {
+            match = (cat === 'highschool' || cat === 'puzzle');
+          } else {
+            match = (cat === category);
+          }
           t.classList.toggle('is-active', match);
+          t.setAttribute('aria-pressed', String(match));
         });
 
         document.querySelectorAll('.book-item').forEach((card) => {
@@ -2359,20 +2411,26 @@
         updateBookGroups();
         syncStudySubmenu(category);
 
-        if (shouldUpdateHash && history.replaceState) {
-          const slug = (category === 'jp-drill' || category === 'drill') ? 'kids' : category;
-          try {
-            history.replaceState(null, '', '#books-' + slug);
-          } catch (e) {}
+        if (shouldUpdateHash) {
+          const slug = (category === 'jp-drill' || category === 'drill')
+            ? 'kids'
+            : (category === 'math-all' ? 'math' : category);
+          replaceHashSafe('#books-' + slug);
         }
       };
 
-      window.jumpToBook = function (bookId, category) {
-        window.filterBooks(category || 'art', null, true);
+      window.jumpToBook = function (bookId, category, smooth) {
         const el = document.getElementById(bookId);
         if (!el) return;
+        let targetCat = category;
+        if (!targetCat) {
+          const cats = (el.getAttribute('data-category') || '').split(/\s+/);
+          targetCat = cats.includes('art') ? 'art' : 'all';
+        }
+        window.filterBooks(targetCat, null, false);
+        replaceHashSafe('#' + bookId);
         requestAnimationFrame(() => {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.scrollIntoView({ behavior: smooth === false ? 'auto' : 'smooth', block: 'center' });
           el.classList.add('is-highlighted');
           el.setAttribute('tabindex', '-1');
           el.focus({ preventScroll: true });
@@ -2382,21 +2440,19 @@
       document.querySelectorAll('.hero-visual a.art-plate[href^="#book-"]').forEach((link) => {
         link.addEventListener('click', (e) => {
           e.preventDefault();
-          window.jumpToBook(link.getAttribute('href').slice(1), 'art');
+          window.jumpToBook(link.getAttribute('href').slice(1), 'art', true);
         });
       });
 
-      // 4. ページ内書籍リンク＆URLハッシュ遷移
+      // 4. ページ内書籍リンク＆URLハッシュ遷移（タブが見えるよう常に #books へ移動）
       function scrollToBooksWithCategory(category, hashSlug) {
         window.filterBooks(category, null, false);
-        const targetSec = (category === 'art')
-          ? (document.getElementById('group-art') || document.getElementById('books'))
-          : document.getElementById('books');
-        if (targetSec) {
-          targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const booksSec = document.getElementById('books');
+        if (booksSec) {
+          booksSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-        if (history.replaceState && hashSlug) {
-          history.replaceState(null, '', '#' + hashSlug);
+        if (hashSlug) {
+          replaceHashSafe('#' + hashSlug);
         }
       }
 
@@ -2415,7 +2471,7 @@
         'books-drill':      [isEn ? 'drill' : 'jp-drill', 'books-kids'],
         'books-jp-drill':   [isEn ? 'drill' : 'jp-drill', 'books-kids'],
         'books-puzzle':     ['puzzle', 'books-puzzle'],
-        'books-highschool': [isEn ? 'all' : 'highschool', 'books-highschool'],
+        'books-highschool': [isEn ? 'all' : 'highschool', isEn ? 'books-all' : 'books-highschool'],
         'books-math':       [isEn ? 'puzzle' : 'math-all', 'books-math']
       };
 
@@ -2430,7 +2486,15 @@
       });
 
       function applyHashRoute() {
+        syncLangSwitchHref();
         const rawHash = (window.location.hash || '').replace(/^#/, '').toLowerCase();
+
+        // 個別書籍ハッシュ（例: #book-sculpture, #book-flora）に対応
+        if (rawHash.startsWith('book-') && document.getElementById(rawHash)) {
+          window.jumpToBook(rawHash, null, false);
+          return;
+        }
+
         let mapping = HASH_MAP[rawHash];
         if (!mapping) {
           const params = new URLSearchParams(window.location.search);
@@ -2442,6 +2506,9 @@
         if (!mapping) return;
 
         window.filterBooks(mapping[0], null, false);
+        if (mapping[1] && rawHash !== mapping[1]) {
+          replaceHashSafe('#' + mapping[1]);
+        }
         const booksSec = document.getElementById('books');
         if (booksSec) {
           requestAnimationFrame(() => booksSec.scrollIntoView({ behavior: 'auto', block: 'start' }));
@@ -2455,17 +2522,24 @@
       }
       window.addEventListener('hashchange', applyHashRoute);
 
-      // 5. 表紙拡大＆サンプルページモーダル
+      // 初期 aria-pressed 同期
+      document.querySelectorAll('.f-tab').forEach((t) => {
+        t.setAttribute('aria-pressed', String(t.classList.contains('is-active')));
+      });
+
+      // 5. 表紙クリック（表紙＋サンプル連続閲覧）＆サンプルページモーダル
       const modal = document.getElementById('lgl-modal');
       const modalImg = document.getElementById('lgl-modal-img');
       const modalCap = document.getElementById('lgl-modal-cap');
       const modalCtrl = document.getElementById('lgl-modal-controls');
       const modalCounter = document.getElementById('lgl-modal-counter');
+      const modalCloseBtn = modal ? modal.querySelector('.modal-close') : null;
       let slides = [];
       let slideIdx = 0;
+      let lastTriggerEl = null;
 
       function renderModal() {
-        if (!slides.length) return;
+        if (!modal || !slides.length) return;
         const s = slides[slideIdx];
         modalImg.src = s.src;
         modalImg.alt = s.caption || '';
@@ -2476,16 +2550,54 @@
         } else {
           modalCtrl.style.display = 'none';
         }
-        modal.classList.add('is-open');
+        if (!modal.classList.contains('is-open')) {
+          modal.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+          if (modalCloseBtn) modalCloseBtn.focus({ preventScroll: true });
+        }
+      }
+
+      function findBookCardFromCover(src) {
+        if (document.activeElement && document.activeElement.closest) {
+          const fromFocus = document.activeElement.closest('.book-item');
+          if (fromFocus) return fromFocus;
+        }
+        const imgs = document.querySelectorAll('.book-cover-trigger img');
+        for (const img of imgs) {
+          if (img.src === src) return img.closest('.book-item');
+        }
+        return null;
       }
 
       window.openSingleZoom = function (src, caption) {
-        slides = [{ src: src, caption: caption }];
+        lastTriggerEl = document.activeElement;
+        const card = findBookCardFromCover(src);
+        let sampleSlides = [];
+        if (card) {
+          const sampleBtn = card.querySelector('[data-samples]');
+          if (sampleBtn) {
+            try {
+              const parsed = JSON.parse(sampleBtn.getAttribute('data-samples') || '[]');
+              if (Array.isArray(parsed)) sampleSlides = parsed;
+            } catch (err) {
+              console.error(err);
+            }
+          }
+        }
+        if (sampleSlides.length > 0) {
+          const coverCap = isEn
+            ? `Cover — ${caption} (Click Next for sample pages)`
+            : `表紙 — ${caption}（次へでサンプルページを表示）`;
+          slides = [{ src: src, caption: coverCap }, ...sampleSlides];
+        } else {
+          slides = [{ src: src, caption: caption }];
+        }
         slideIdx = 0;
         renderModal();
       };
 
       window.openSampleModal = function (btn) {
+        lastTriggerEl = btn || document.activeElement;
         try {
           const parsed = JSON.parse(btn.getAttribute('data-samples') || '[]');
           if (!parsed.length) return;
@@ -2504,21 +2616,48 @@
       };
 
       window.closeModal = function () {
+        if (!modal) return;
         modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        modalImg.removeAttribute('src');
+        if (lastTriggerEl && typeof lastTriggerEl.focus === 'function') {
+          lastTriggerEl.focus({ preventScroll: true });
+        }
+        lastTriggerEl = null;
       };
 
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) window.closeModal();
-      });
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) window.closeModal();
+        });
+
+        let touchStartX = 0;
+        let touchStartY = 0;
+        modal.addEventListener('touchstart', (e) => {
+          if (e.touches.length === 1) {
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+
+        modal.addEventListener('touchend', (e) => {
+          if (slides.length < 2 || e.changedTouches.length !== 1) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+            window.stepModalSlide(dx < 0 ? 1 : -1);
+          }
+        }, { passive: true });
+      }
 
       document.addEventListener('keydown', (e) => {
-        if (!modal.classList.contains('is-open')) return;
+        if (!modal || !modal.classList.contains('is-open')) return;
         if (e.key === 'Escape') window.closeModal();
         else if (e.key === 'ArrowLeft') window.stepModalSlide(-1);
         else if (e.key === 'ArrowRight') window.stepModalSlide(1);
       });
 
-      // 6. 上へ戻るボタン & ナビアクティブ表示
+      // 6. 上へ戻るボタン & ナビアクティブ表示（最下部到達時も最終項目を点灯）
       const topBtn = document.getElementById('lgl-back-to-top');
       const navLinks = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
       const sections = navLinks
@@ -2531,6 +2670,10 @@
         let current = null;
         for (const s of sections) {
           if (s.el.offsetTop <= offset) current = s.link;
+        }
+        const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 8);
+        if (atBottom && sections.length > 0) {
+          current = sections[sections.length - 1].link;
         }
         navLinks.forEach((a) => a.classList.toggle('is-active', a === current));
       };
