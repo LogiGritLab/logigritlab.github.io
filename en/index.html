@@ -19,7 +19,7 @@
   <meta property="og:site_name" content="LogiGrit Lab">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="LogiGrit Lab | Math Tools, Study Books &amp; Mathematical Art">
-  <meta property="og:description" content="See the 'Why.' Explore free interactive math web tools, visual arithmetic workbooks, number puzzles, and mathematical 3D &amp; botanical art books.">
+  <meta property="og:description" content="Through math and logic, build the power to think things through and gain new perspectives. Explore free interactive math web tools, visual arithmetic workbooks, number puzzles, and mathematical 3D &amp; botanical art books.">
   <meta property="og:image" content="https://logigritlab.github.io/images/logo.png">
   <meta name="twitter:card" content="summary">
 
@@ -402,8 +402,9 @@
     }
 
     html[lang="en"] .hero h1 {
+      font-size: clamp(1.85rem, 2.85vw, 2.5rem);
       font-weight: 800;
-      line-height: 1.18;
+      line-height: 1.24;
     }
 
     .hero-lead {
@@ -1858,7 +1859,7 @@
       <div class="hero-grid">
         <div>
           <p class="hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span>LOGIGRIT LAB — INDEPENDENT STUDIO FROM JAPAN</p>
-          <h1><span class="phrase">See the &ldquo;Why.&rdquo;</span><br><span class="phrase">Explore Math, Logic</span> <span class="phrase">&amp; Math Art.</span></h1>
+          <h1><span class="phrase">Through Math and Logic:</span><br><span class="phrase">The Power to Think Things Through</span><br><span class="phrase">and New Perspectives</span></h1>
           <p class="hero-lead">Free browser-based math practice tools, visual study workbooks &amp; puzzles, and graphic art books built purely from mathematical equations.</p>
           <div class="hero-actions">
             <a href="#tools" class="btn-primary">Start Free Web Tools</a>
@@ -2264,7 +2265,7 @@
       const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
       const isLocal = window.location.protocol === 'file:';
 
-      // 1. 言語切替トグル
+      // 1. 言語切替トグル（現在の #books-art 等のハッシュを引き継ぐ）
       const targetLangUrl = isEn
         ? (isLocal ? '../index.html?lang=ja' : '../?lang=ja')
         : (isLocal ? 'en/index.html' : 'en/');
@@ -2273,7 +2274,8 @@
         sw.querySelectorAll('a').forEach((a) => a.setAttribute('href', targetLangUrl));
         sw.addEventListener('click', (e) => {
           e.preventDefault();
-          window.location.href = targetLangUrl;
+          const currentHash = window.location.hash || '';
+          window.location.href = targetLangUrl + currentHash;
         });
       });
 
@@ -2357,14 +2359,16 @@
         updateBookGroups();
         syncStudySubmenu(category);
 
-        if (shouldUpdateHash && history.replaceState && window.location.hash.startsWith('#books')) {
+        if (shouldUpdateHash && history.replaceState) {
           const slug = (category === 'jp-drill' || category === 'drill') ? 'kids' : category;
-          history.replaceState(null, '', '#books-' + slug);
+          try {
+            history.replaceState(null, '', '#books-' + slug);
+          } catch (e) {}
         }
       };
 
       window.jumpToBook = function (bookId, category) {
-        window.filterBooks(category || 'art', null, false);
+        window.filterBooks(category || 'art', null, true);
         const el = document.getElementById(bookId);
         if (!el) return;
         requestAnimationFrame(() => {
