@@ -47,32 +47,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
 
-  <!-- Google Analytics 4 (GA4) 設定枠 -->
-  <script>
-    const GA4_MEASUREMENT_ID = "";
-    if (GA4_MEASUREMENT_ID) {
-      const s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_MEASUREMENT_ID;
-      document.head.appendChild(s);
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      window.gtag = gtag;
-      gtag('js', new Date());
-      gtag('config', GA4_MEASUREMENT_ID);
-    }
-    function trackEvent(eventName, params) {
-      if (typeof window.gtag === 'function' && GA4_MEASUREMENT_ID) {
-        window.gtag('event', eventName, params);
-      }
-    }
-  </script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "LogiGrit Lab",
+    "url": "https://logigritlab.github.io/",
     "description": "数理と論理の視点から、小学生向け算数ドリル、中高数学・思考力パズル、無料Web学習ツール、数理アートブック（3D立体・2D植物画）、仕事の問題解決論を制作・公開する独立系ラボ。",
     "logo": "https://logigritlab.github.io/images/logo.png",
     "subOrganization": [
@@ -1833,6 +1814,24 @@
     }
 
   </style>
+
+<!-- LGL:AUDIT_FIX_CSS:START -->
+<style>
+  .modal-img {
+    touch-action: pan-y;
+  }
+  @media (max-width: 640px) {
+    .modal-backdrop {
+      padding: 16px;
+    }
+    .modal-close {
+      top: 10px;
+      right: 10px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.35);
+    }
+  }
+</style>
+<!-- LGL:AUDIT_FIX_CSS:END -->
 </head>
 <body>
 
@@ -1880,7 +1879,7 @@
       <div class="hero-grid">
         <div>
           <p class="hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span>LOGIGRIT LAB — INDEPENDENT MATH STUDIO</p>
-          <h1><span class="phrase">数学と論理で、</span><br><span class="phrase">考え抜く力と</span><span class="phrase">新しい視点を。</span></h1>
+          <h1><span class="phrase">数学と論理で、</span><br><span class="phrase">考え抜く力と</span><span class="phrase">新しい視点を</span></h1>
           <p class="hero-lead">小学生から社会人まで使える無料のブラウザ数学ツールと、視覚的理解を重視した学習書・数式アートブックを制作しています。</p>
           <div class="hero-actions">
             <a href="#tools" class="btn-primary">無料のWeb教材を使う</a>
@@ -1923,7 +1922,7 @@
           <div class="qnav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="9" y1="5" x2="9" y2="19"/><line x1="15" y1="5" x2="15" y2="19"/></svg></div>
           <div class="qnav-text">
             <div class="qnav-name">Math for Kids →</div>
-            <p class="qnav-sub">小学生向け算数ドリル・計算</p>
+            <p class="qnav-sub">小学生向け算数ドリル</p>
           </div>
         </a>
 
@@ -1931,7 +1930,7 @@
           <div class="qnav-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="20" x2="21" y2="20"/><line x1="4" y1="20" x2="4" y2="4"/><path d="M6 17C9 17 10 7 14 7C17 7 18 12 20 12"/></svg></div>
           <div class="qnav-text">
             <div class="qnav-name">LogiGrit Math →</div>
-            <p class="qnav-sub">中高数学・パズル・無料演習</p>
+            <p class="qnav-sub">中高数学・思考力パズル</p>
           </div>
         </a>
 
@@ -1981,7 +1980,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/arithmetic-drill_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'arithmetic_JP'});">ツールを開く ↗</a>
+            <a href="https://logigritlab.github.io/arithmetic-drill_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">ツールを開く ↗</a>
             <a href="#books-kids" class="tool-related">関連：たし算ステップアップドリル →</a>
           </div>
         </article>
@@ -2003,7 +2002,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/algebra-calc-drill_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'algebra_JP'});">ツールを開く ↗</a>
+            <a href="https://logigritlab.github.io/algebra-calc-drill_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">ツールを開く ↗</a>
             <a href="#books-puzzle" class="tool-related">関連：数字パズル ひらめきの60問 →</a>
           </div>
         </article>
@@ -2025,8 +2024,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/graph-function-drill_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'graph_JP'});">ツールを開く ↗</a>
-            <a href="https://note.com/logigrit_math/n/n04c519bcbb7d" target="_blank" rel="noopener noreferrer" class="tool-related">関連：高校数学6ステップ勉強法 ↗</a>
+            <a href="https://logigritlab.github.io/graph-function-drill_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">ツールを開く ↗</a>
           </div>
         </article>
 
@@ -2047,7 +2045,7 @@
             </ul>
           </div>
           <div class="tool-footer">
-            <a href="https://logigritlab.github.io/trigonometric_functions_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch" onclick="trackEvent('select_tool', {tool_name: 'trig_JP'});">ツールを開く ↗</a>
+            <a href="https://logigritlab.github.io/trigonometric_functions_JP/" target="_blank" rel="noopener noreferrer" class="btn-tool-launch">ツールを開く ↗</a>
           </div>
         </article>
       </div>
@@ -2064,7 +2062,7 @@
           <p>全タイトル Amazon Kindle（kindle+ 対象）で刊行しています。表紙または「サンプルページを見る」から中身を確認できます。英語版は <a href="en/#books" class="inline-link">English Edition</a> をご覧ください。</p>
         </div>
 
-        <div class="filter-tabs" role="tablist">
+        <div class="filter-tabs" role="group" aria-label="書籍カテゴリ絞り込み">
           <div class="filter-primary-row">
             <button type="button" class="f-tab is-active" id="tab-all" data-cat="all" onclick="filterBooks('all', this)">すべて表示</button>
             <button type="button" class="f-tab" id="tab-study" data-cat="study" aria-expanded="false" aria-controls="study-subtabs" onclick="filterBooks('study', this)">学習書<span class="f-tab-caret" aria-hidden="true">▾</span></button>
@@ -2088,7 +2086,7 @@
             <article id="book-recurrence" class="book-card book-item" data-category="study highschool">
               <div>
                 <div class="book-cover-stage">
-                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '別解でつながる 漸化式ハンドブック: 高校数学B・数列 一般項の求め方')" aria-label="表紙を拡大">
+                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '別解でつながる 漸化式ハンドブック: 高校数学B・数列 一般項の求め方')" aria-label="表紙とサンプルページを見る">
                     <img src="images/books/03_Image%20of%20%E5%88%A5%E8%A7%A3%E3%81%A7%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8B%20%E6%BC%B8%E5%8C%96%E5%BC%8F%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF_%20%E9%AB%98%E6%A0%A1%E6%95%B0%E5%AD%A6B%E3%83%BB%E6%95%B0%E5%88%97%20%E4%B8%80%E8%88%AC%E9%A0%85%E3%81%AE%E6%B1%82%E3%82%81%E6%96%B9%20%E5%85%A813%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E3%83%BB63%E5%95%8F%E3%83%BB%E5%85%A8%E5%95%8F%E6%A4%9C%E7%AE%97%E3%81%A4%E3%81%8D.jpg" alt="別解でつながる 漸化式ハンドブック" loading="lazy" decoding="async">
                   </button>
                 </div>
@@ -2100,7 +2098,7 @@
                 <p class="book-summary">基本3型から特性方程式・隣接3項間・1次分数型まで全13パターン・63問を網羅。全問に a₁〜a₃ 検算表と多彩な別解を収録しています。</p>
               </div>
               <div class="book-actions">
-                <a href="https://www.amazon.co.jp/dp/B0HXT5K24V" target="_blank" rel="noopener noreferrer" class="btn-amazon" onclick="trackEvent('click_amazon', {book: 'B0HXT5K24V_Recurrence_Handbook_JP'});">Amazonで見る ↗</a>
+                <a href="https://www.amazon.co.jp/dp/B0HXT5K24V" target="_blank" rel="noopener noreferrer" class="btn-amazon">Amazonで見る ↗</a>
                 <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"images/previews/jp_sample_zen_1.png","caption":"目次（全13パターン・63問）"},{"src":"images/previews/jp_sample_zen_2.png","caption":"Chapter 04 特性方程式型（解答・解説＆検算表）"},{"src":"images/previews/jp_sample_zen_3.png","caption":"Chapter 08 隣接3項間型（概念・解法プロセス）"}]'>サンプルページを見る（3枚）</button>
               </div>
             </article>
@@ -2108,7 +2106,7 @@
             <article id="book-puzzle60" class="book-card book-item" data-category="study puzzle">
               <div>
                 <div class="book-cover-stage">
-                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル')" aria-label="表紙を拡大">
+                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '隠されたルールを探そう！ 数字パズル ひらめきの60問：小学生から大人まで楽しむ思考力ドリル')" aria-label="表紙とサンプルページを見る">
                     <img src="images/books/13_Image%20of%20%E9%9A%A0%E3%81%95%E3%82%8C%E3%81%9F%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E6%8E%A2%E3%81%9D%E3%81%86%EF%BC%81%20%E6%95%B0%E5%AD%97%E3%83%91%E3%82%BA%E3%83%AB%20%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E3%81%AE60%E5%95%8F_%20%E5%B0%8F%E5%AD%A6%E7%94%9F%E3%81%8B%E3%82%89%E5%A4%A7%E4%BA%BA%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E6%80%9D%E8%80%83%E5%8A%9B%E3%83%89%E3%83%AA%E3%83%AB.jpg" alt="隠されたルールを探そう！ 数字パズル ひらめきの60問" loading="lazy" decoding="async">
                   </button>
                 </div>
@@ -2120,7 +2118,7 @@
                 <p class="book-summary">数字の並びや組み合わせに隠されたルールを探し出す全60問。数列・整数問題につながる規則発見力とひらめき力を段階的に鍛えます。</p>
               </div>
               <div class="book-actions">
-                <a href="https://www.amazon.co.jp/dp/B0HTK6135W" target="_blank" rel="noopener noreferrer" class="btn-amazon" onclick="trackEvent('click_amazon', {book: 'B0HTK6135W_Number_Puzzles_60_JP'});">Amazonで見る ↗</a>
+                <a href="https://www.amazon.co.jp/dp/B0HTK6135W" target="_blank" rel="noopener noreferrer" class="btn-amazon">Amazonで見る ↗</a>
                 <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"images/previews/jp_sample_puzzle60_1.png","caption":"サンプルページ 1"},{"src":"images/previews/jp_sample_puzzle60_2.png","caption":"サンプルページ 2"},{"src":"images/previews/jp_sample_puzzle60_3.png","caption":"サンプルページ 3"}]'>サンプルページを見る（3枚）</button>
               </div>
             </article>
@@ -2128,7 +2126,7 @@
             <article id="book-addition" class="book-card book-item" data-category="study jp-drill">
               <div>
                 <div class="book-cover-stage">
-                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる')" aria-label="表紙を拡大">
+                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '1けたから4けたまで！たし算ステップアップドリル：これ一冊で、たし算を学べる')" aria-label="表紙とサンプルページを見る">
                     <img src="images/books/15_Image%20of%201%E3%81%91%E3%81%9F%E3%81%8B%E3%82%894%E3%81%91%E3%81%9F%E3%81%BE%E3%81%A7%EF%BC%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E3%83%89%E3%83%AA%E3%83%AB_%20%E3%81%93%E3%82%8C%E4%B8%80%E5%86%8A%E3%81%A7%E3%80%81%E3%81%9F%E3%81%97%E7%AE%97%E3%82%92%E5%AD%A6%E3%81%B9%E3%82%8B%20%E4%B8%80%E7%94%9F%E3%83%A2%E3%83%8E%E3%81%AE%E7%AE%97%E6%95%B0%E5%9F%BA%E7%A4%8E%E5%8A%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA.jpg" alt="1けたから4けたまで！たし算ステップアップドリル" loading="lazy" decoding="async">
                   </button>
                 </div>
@@ -2140,7 +2138,7 @@
                 <p class="book-summary">10までのたし算から、テンフレームによる繰り上がり、2けた〜4けたの筆算まで全4ステップを1冊に統合。繰り返し復習できる設計です。</p>
               </div>
               <div class="book-actions">
-                <a href="https://www.amazon.co.jp/dp/B0HPZMKXTN" target="_blank" rel="noopener noreferrer" class="btn-amazon" onclick="trackEvent('click_amazon', {book: 'B0HPZMKXTN_Addition_All_JP'});">Amazonで見る ↗</a>
+                <a href="https://www.amazon.co.jp/dp/B0HPZMKXTN" target="_blank" rel="noopener noreferrer" class="btn-amazon">Amazonで見る ↗</a>
                 <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"images/previews/jp_sample_kids_1.png","caption":"ステップ2：10をこえるたし算（テンフレーム図解）"},{"src":"images/previews/jp_sample_kids_2.png","caption":"ステップ3：2けたの筆算（くりあがりあり）"},{"src":"images/previews/jp_sample_kids_3.png","caption":"さんこう：くりあがりのいちらん表"}]'>サンプルページを見る（3枚）</button>
               </div>
             </article>
@@ -2160,7 +2158,7 @@
         <div class="art-gallery-list">
           <article id="book-sculpture" class="art-book-card book-item is-sculp" data-category="art">
             <div class="book-cover-stage">
-              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション')" aria-label="表紙を拡大">
+              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション')" aria-label="表紙とサンプルページを見る">
                 <img src="images/books/11_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E7%AB%8B%E4%BD%93%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20%E6%95%B0%E5%BC%8F%E3%81%A8%E9%96%A2%E6%95%B0%E3%81%8C%E7%94%9F%E3%81%BF%E5%87%BA%E3%81%993D%E9%80%A0%E5%BD%A2%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%20%28LogiGrit%20Math%29.jpg" alt="数学で描く立体のアートブック" loading="lazy" decoding="async">
               </button>
             </div>
@@ -2172,7 +2170,7 @@
               <h4>数学で描く立体のアートブック: 数式と関数が生み出す3D造形コレクション</h4>
               <p class="book-summary">三葉結び目、ボロメオの環、クラインの壺、極小曲面、カオス・アトラクタまで、金属・ガラス質感の3D立体造形を全50作品収録。物理ベース3Dレンダリングと生成方程式を並べて楽しめます（※植物画は別巻に収録）。</p>
               <div class="art-book-actions">
-                <a href="https://www.amazon.co.jp/dp/B0HWXBD2ZR" target="_blank" rel="noopener noreferrer" class="btn-art-amazon" onclick="trackEvent('click_amazon', {book: 'B0HWXBD2ZR_Mathematical_Sculpture_JP'});">立体アートブックをAmazonで見る ↗</a>
+                <a href="https://www.amazon.co.jp/dp/B0HWXBD2ZR" target="_blank" rel="noopener noreferrer" class="btn-art-amazon">立体アートブックをAmazonで見る ↗</a>
                 <button type="button" class="btn-art-sample" onclick="openSampleModal(this)" data-samples='[{"src":"images/previews/jp_sample_sculp_1.png","caption":"Plate 001 — 三葉トーラス結び目"},{"src":"images/previews/jp_sample_sculp_2.png","caption":"Plate 013 — 対数螺旋の巻貝曲面"},{"src":"images/previews/jp_sample_sculp_3.png","caption":"Plate 042 — 相澤アトラクタ"}]'>3D立体のサンプルを見る（3枚）</button>
               </div>
             </div>
@@ -2180,7 +2178,7 @@
 
           <article id="book-flora" class="art-book-card book-item is-flora" data-category="art">
             <div class="book-cover-stage">
-              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '数学で描く植物のアートブック: MATHEMATICAL FLORA')" aria-label="表紙を拡大">
+              <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, '数学で描く植物のアートブック: MATHEMATICAL FLORA')" aria-label="表紙とサンプルページを見る">
                 <img src="images/books/05_Image%20of%20%E6%95%B0%E5%AD%A6%E3%81%A7%E6%8F%8F%E3%81%8F%E6%A4%8D%E7%89%A9%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%88%E3%83%96%E3%83%83%E3%82%AF_%20MATHEMATICAL%20FLORA.jpg" alt="数学で描く植物のアートブック" loading="lazy" decoding="async">
               </button>
             </div>
@@ -2192,7 +2190,7 @@
               <h4>数学で描く植物のアートブック: MATHEMATICAL FLORA</h4>
               <p class="book-summary">桜・薔薇・紫陽花・モンステラなど、花・葉・果実の2D植物イラストを全80図版すべて数式だけで描画。各作品の生成関数と、Python標準ライブラリだけで再現できるサンプルコードを収録しています（※3D立体は別巻に収録）。</p>
               <div class="art-book-actions">
-                <a href="https://www.amazon.co.jp/dp/B0HS8VZXLS" target="_blank" rel="noopener noreferrer" class="btn-art-amazon" onclick="trackEvent('click_amazon', {book: 'B0HS8VZXLS_Botanical_Math_Art_JP'});">植物アートブックをAmazonで見る ↗</a>
+                <a href="https://www.amazon.co.jp/dp/B0HS8VZXLS" target="_blank" rel="noopener noreferrer" class="btn-art-amazon">植物アートブックをAmazonで見る ↗</a>
                 <button type="button" class="btn-art-sample" onclick="openSampleModal(this)" data-samples='[{"src":"images/previews/jp_sample_flora_1.png","caption":"Plate 001 — 桜（Prunus × yedoensis）"},{"src":"images/previews/jp_sample_flora_2.png","caption":"Plate 035 — 紫陽花（Hydrangea macrophylla）"},{"src":"images/previews/jp_sample_flora_3.png","caption":"Plate 017 — 薔薇（Rosa hybrida）"}]'>植物画のサンプルを見る（3枚）</button>
               </div>
             </div>
@@ -2233,7 +2231,7 @@
             <h3>【コラム】AI時代に人間の仕事は何が残るのか？人間の『需要』から考える、これからの仕事の可能性</h3>
             <p>生物としての欲求から社会制度、AIの普及で拡大する需要までを分解し、これからの仕事を考える3ステップを提示します。</p>
           </div>
-          <span class="note-read-more">noteで読む →</span>
+          <span class="note-read-more">noteで読む ↗</span>
         </a>
 
         <a href="https://note.com/logigrit_math/n/n1cb9f9890554" target="_blank" rel="noopener noreferrer" class="note-card">
@@ -2242,7 +2240,7 @@
             <h3>【社会人向け】20年働いてわかった。数学は仕事の問題解決にどう役立つのか？</h3>
             <p>実社会での問題解決に使われる5つのステップと、数学を学ぶ中で身につく思考プロセスとの共通点を紐解きます。</p>
           </div>
-          <span class="note-read-more">noteで読む →</span>
+          <span class="note-read-more">noteで読む ↗</span>
         </a>
 
         <a href="https://note.com/logigrit_math/n/ne52ef5316f71" target="_blank" rel="noopener noreferrer" class="note-card">
@@ -2251,7 +2249,7 @@
             <h3>【社会人向け】板挟みになったとき、対立する意見をまとめる方法【数学的思考】</h3>
             <p>真っ向から対立する意見に直面した際、数学的な視点で前提や条件を整理し、両立・解決へと導くアプローチを紹介します。</p>
           </div>
-          <span class="note-read-more">noteで読む →</span>
+          <span class="note-read-more">noteで読む ↗</span>
         </a>
 
         <a href="https://note.com/logigrit_math/n/n2d43e14a6081" target="_blank" rel="noopener noreferrer" class="note-card">
@@ -2260,7 +2258,7 @@
             <h3>【コラム】AI時代にも必要な「粘り強く最後までやり抜く力（Grit）」を、算数・数学で育てる方法</h3>
             <p>自分の頭で試行錯誤して突破口を開く経験が、なぜ一生モノの自信につながるのかを考察しています。</p>
           </div>
-          <span class="note-read-more">noteで読む →</span>
+          <span class="note-read-more">noteで読む ↗</span>
         </a>
       </div>
     </div>
@@ -2358,7 +2356,7 @@
   </footer>
 
   <!-- MODAL -->
-  <div id="lgl-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div id="lgl-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lgl-modal-cap">
     <div class="modal-box">
       <button type="button" class="modal-close" onclick="closeModal()" aria-label="閉じる">&times;</button>
       <img id="lgl-modal-img" class="modal-img" src="" alt="">
@@ -2378,23 +2376,47 @@
       const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
       const isLocal = window.location.protocol === 'file:';
 
-      // 1. 言語切替トグル（現在の #books-art 等のハッシュを引き継ぐ）
+      // 1. 言語切替トグル（現在のハッシュを引継ぎ）＋ローカル環境リンク補完
       const targetLangUrl = isEn
         ? (isLocal ? '../index.html?lang=ja' : '../?lang=ja')
         : (isLocal ? 'en/index.html' : 'en/');
 
+      function getTransferHash() {
+        const currentHash = window.location.hash || '';
+        // 英語版に存在しないセクション（#articles）は引き継がない
+        if (!isEn && currentHash.toLowerCase() === '#articles') return '';
+        return currentHash;
+      }
+
+      function syncLangSwitchHref() {
+        const nextUrl = targetLangUrl + getTransferHash();
+        document.querySelectorAll('.lang-switch a').forEach((a) => {
+          a.setAttribute('href', nextUrl);
+        });
+      }
+
+      syncLangSwitchHref();
       document.querySelectorAll('.lang-switch').forEach((sw) => {
-        sw.querySelectorAll('a').forEach((a) => a.setAttribute('href', targetLangUrl));
         sw.addEventListener('click', (e) => {
           e.preventDefault();
-          const currentHash = window.location.hash || '';
-          window.location.href = targetLangUrl + currentHash;
+          window.location.href = targetLangUrl + getTransferHash();
         });
       });
 
-      // 2. モバイルメニュー
+      if (isLocal) {
+        document.querySelectorAll('a[href]').forEach((a) => {
+          if (a.closest('.lang-switch')) return;
+          const href = a.getAttribute('href') || '';
+          if (href === 'en/') a.setAttribute('href', 'en/index.html');
+          else if (href.startsWith('en/#')) a.setAttribute('href', 'en/index.html' + href.slice(3));
+          else if (href.startsWith('../?lang=ja')) a.setAttribute('href', '../index.html' + href.slice(3));
+        });
+      }
+
+      // 2. モバイルメニュー（Escape・外部タップでも閉じる）
       const menuBtn = document.getElementById('mobile-menu-btn');
       const drawer = document.getElementById('mobile-drawer');
+      const siteHeader = document.querySelector('.site-header');
       if (menuBtn && drawer) {
         const toggleDrawer = (forceClose) => {
           const open = forceClose ? false : !drawer.classList.contains('is-open');
@@ -2404,6 +2426,17 @@
         };
         menuBtn.addEventListener('click', () => toggleDrawer(false));
         drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggleDrawer(true)));
+        document.addEventListener('click', (e) => {
+          if (drawer.classList.contains('is-open') && siteHeader && !siteHeader.contains(e.target)) {
+            toggleDrawer(true);
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+            toggleDrawer(true);
+            menuBtn.focus();
+          }
+        });
       }
 
       // 3. 書籍フィルタ＆学習書サブタブ展開・グループ表示制御
@@ -2444,6 +2477,15 @@
         }
       }
 
+      function replaceHashSafe(hashStr) {
+        if (history.replaceState && hashStr) {
+          try {
+            history.replaceState(null, '', hashStr);
+          } catch (e) {}
+        }
+        syncLangSwitchHref();
+      }
+
       window.filterBooks = function (category, btn, updateHash) {
         const shouldUpdateHash = updateHash !== false;
         document.querySelectorAll('.book-item.is-highlighted').forEach((el) => {
@@ -2452,8 +2494,17 @@
 
         const tabs = document.querySelectorAll('.f-tab');
         tabs.forEach((t) => {
-          const match = btn ? (t === btn) : (t.getAttribute('data-cat') === category);
+          const cat = t.getAttribute('data-cat');
+          let match = false;
+          if (btn) {
+            match = (t === btn);
+          } else if (category === 'math-all') {
+            match = (cat === 'highschool' || cat === 'puzzle');
+          } else {
+            match = (cat === category);
+          }
           t.classList.toggle('is-active', match);
+          t.setAttribute('aria-pressed', String(match));
         });
 
         document.querySelectorAll('.book-item').forEach((card) => {
@@ -2472,20 +2523,26 @@
         updateBookGroups();
         syncStudySubmenu(category);
 
-        if (shouldUpdateHash && history.replaceState) {
-          const slug = (category === 'jp-drill' || category === 'drill') ? 'kids' : category;
-          try {
-            history.replaceState(null, '', '#books-' + slug);
-          } catch (e) {}
+        if (shouldUpdateHash) {
+          const slug = (category === 'jp-drill' || category === 'drill')
+            ? 'kids'
+            : (category === 'math-all' ? 'math' : category);
+          replaceHashSafe('#books-' + slug);
         }
       };
 
-      window.jumpToBook = function (bookId, category) {
-        window.filterBooks(category || 'art', null, true);
+      window.jumpToBook = function (bookId, category, smooth) {
         const el = document.getElementById(bookId);
         if (!el) return;
+        let targetCat = category;
+        if (!targetCat) {
+          const cats = (el.getAttribute('data-category') || '').split(/\s+/);
+          targetCat = cats.includes('art') ? 'art' : 'all';
+        }
+        window.filterBooks(targetCat, null, false);
+        replaceHashSafe('#' + bookId);
         requestAnimationFrame(() => {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.scrollIntoView({ behavior: smooth === false ? 'auto' : 'smooth', block: 'center' });
           el.classList.add('is-highlighted');
           el.setAttribute('tabindex', '-1');
           el.focus({ preventScroll: true });
@@ -2495,21 +2552,19 @@
       document.querySelectorAll('.hero-visual a.art-plate[href^="#book-"]').forEach((link) => {
         link.addEventListener('click', (e) => {
           e.preventDefault();
-          window.jumpToBook(link.getAttribute('href').slice(1), 'art');
+          window.jumpToBook(link.getAttribute('href').slice(1), 'art', true);
         });
       });
 
-      // 4. ページ内書籍リンク＆URLハッシュ遷移
+      // 4. ページ内書籍リンク＆URLハッシュ遷移（タブが見えるよう常に #books へ移動）
       function scrollToBooksWithCategory(category, hashSlug) {
         window.filterBooks(category, null, false);
-        const targetSec = (category === 'art')
-          ? (document.getElementById('group-art') || document.getElementById('books'))
-          : document.getElementById('books');
-        if (targetSec) {
-          targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const booksSec = document.getElementById('books');
+        if (booksSec) {
+          booksSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-        if (history.replaceState && hashSlug) {
-          history.replaceState(null, '', '#' + hashSlug);
+        if (hashSlug) {
+          replaceHashSafe('#' + hashSlug);
         }
       }
 
@@ -2528,7 +2583,7 @@
         'books-drill':      [isEn ? 'drill' : 'jp-drill', 'books-kids'],
         'books-jp-drill':   [isEn ? 'drill' : 'jp-drill', 'books-kids'],
         'books-puzzle':     ['puzzle', 'books-puzzle'],
-        'books-highschool': [isEn ? 'all' : 'highschool', 'books-highschool'],
+        'books-highschool': [isEn ? 'all' : 'highschool', isEn ? 'books-all' : 'books-highschool'],
         'books-math':       [isEn ? 'puzzle' : 'math-all', 'books-math']
       };
 
@@ -2543,7 +2598,15 @@
       });
 
       function applyHashRoute() {
+        syncLangSwitchHref();
         const rawHash = (window.location.hash || '').replace(/^#/, '').toLowerCase();
+
+        // 個別書籍ハッシュ（例: #book-sculpture, #book-flora）に対応
+        if (rawHash.startsWith('book-') && document.getElementById(rawHash)) {
+          window.jumpToBook(rawHash, null, false);
+          return;
+        }
+
         let mapping = HASH_MAP[rawHash];
         if (!mapping) {
           const params = new URLSearchParams(window.location.search);
@@ -2555,6 +2618,9 @@
         if (!mapping) return;
 
         window.filterBooks(mapping[0], null, false);
+        if (mapping[1] && rawHash !== mapping[1]) {
+          replaceHashSafe('#' + mapping[1]);
+        }
         const booksSec = document.getElementById('books');
         if (booksSec) {
           requestAnimationFrame(() => booksSec.scrollIntoView({ behavior: 'auto', block: 'start' }));
@@ -2568,17 +2634,24 @@
       }
       window.addEventListener('hashchange', applyHashRoute);
 
-      // 5. 表紙拡大＆サンプルページモーダル
+      // 初期 aria-pressed 同期
+      document.querySelectorAll('.f-tab').forEach((t) => {
+        t.setAttribute('aria-pressed', String(t.classList.contains('is-active')));
+      });
+
+      // 5. 表紙クリック（表紙＋サンプル連続閲覧）＆サンプルページモーダル
       const modal = document.getElementById('lgl-modal');
       const modalImg = document.getElementById('lgl-modal-img');
       const modalCap = document.getElementById('lgl-modal-cap');
       const modalCtrl = document.getElementById('lgl-modal-controls');
       const modalCounter = document.getElementById('lgl-modal-counter');
+      const modalCloseBtn = modal ? modal.querySelector('.modal-close') : null;
       let slides = [];
       let slideIdx = 0;
+      let lastTriggerEl = null;
 
       function renderModal() {
-        if (!slides.length) return;
+        if (!modal || !slides.length) return;
         const s = slides[slideIdx];
         modalImg.src = s.src;
         modalImg.alt = s.caption || '';
@@ -2589,16 +2662,54 @@
         } else {
           modalCtrl.style.display = 'none';
         }
-        modal.classList.add('is-open');
+        if (!modal.classList.contains('is-open')) {
+          modal.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+          if (modalCloseBtn) modalCloseBtn.focus({ preventScroll: true });
+        }
+      }
+
+      function findBookCardFromCover(src) {
+        if (document.activeElement && document.activeElement.closest) {
+          const fromFocus = document.activeElement.closest('.book-item');
+          if (fromFocus) return fromFocus;
+        }
+        const imgs = document.querySelectorAll('.book-cover-trigger img');
+        for (const img of imgs) {
+          if (img.src === src) return img.closest('.book-item');
+        }
+        return null;
       }
 
       window.openSingleZoom = function (src, caption) {
-        slides = [{ src: src, caption: caption }];
+        lastTriggerEl = document.activeElement;
+        const card = findBookCardFromCover(src);
+        let sampleSlides = [];
+        if (card) {
+          const sampleBtn = card.querySelector('[data-samples]');
+          if (sampleBtn) {
+            try {
+              const parsed = JSON.parse(sampleBtn.getAttribute('data-samples') || '[]');
+              if (Array.isArray(parsed)) sampleSlides = parsed;
+            } catch (err) {
+              console.error(err);
+            }
+          }
+        }
+        if (sampleSlides.length > 0) {
+          const coverCap = isEn
+            ? `Cover — ${caption} (Click Next for sample pages)`
+            : `表紙 — ${caption}（次へでサンプルページを表示）`;
+          slides = [{ src: src, caption: coverCap }, ...sampleSlides];
+        } else {
+          slides = [{ src: src, caption: caption }];
+        }
         slideIdx = 0;
         renderModal();
       };
 
       window.openSampleModal = function (btn) {
+        lastTriggerEl = btn || document.activeElement;
         try {
           const parsed = JSON.parse(btn.getAttribute('data-samples') || '[]');
           if (!parsed.length) return;
@@ -2617,21 +2728,48 @@
       };
 
       window.closeModal = function () {
+        if (!modal) return;
         modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        modalImg.removeAttribute('src');
+        if (lastTriggerEl && typeof lastTriggerEl.focus === 'function') {
+          lastTriggerEl.focus({ preventScroll: true });
+        }
+        lastTriggerEl = null;
       };
 
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) window.closeModal();
-      });
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) window.closeModal();
+        });
+
+        let touchStartX = 0;
+        let touchStartY = 0;
+        modal.addEventListener('touchstart', (e) => {
+          if (e.touches.length === 1) {
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+
+        modal.addEventListener('touchend', (e) => {
+          if (slides.length < 2 || e.changedTouches.length !== 1) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+            window.stepModalSlide(dx < 0 ? 1 : -1);
+          }
+        }, { passive: true });
+      }
 
       document.addEventListener('keydown', (e) => {
-        if (!modal.classList.contains('is-open')) return;
+        if (!modal || !modal.classList.contains('is-open')) return;
         if (e.key === 'Escape') window.closeModal();
         else if (e.key === 'ArrowLeft') window.stepModalSlide(-1);
         else if (e.key === 'ArrowRight') window.stepModalSlide(1);
       });
 
-      // 6. 上へ戻るボタン & ナビアクティブ表示
+      // 6. 上へ戻るボタン & ナビアクティブ表示（最下部到達時も最終項目を点灯）
       const topBtn = document.getElementById('lgl-back-to-top');
       const navLinks = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
       const sections = navLinks
@@ -2644,6 +2782,10 @@
         let current = null;
         for (const s of sections) {
           if (s.el.offsetTop <= offset) current = s.link;
+        }
+        const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 8);
+        if (atBottom && sections.length > 0) {
+          current = sections[sections.length - 1].link;
         }
         navLinks.forEach((a) => a.classList.toggle('is-active', a === current));
       };
