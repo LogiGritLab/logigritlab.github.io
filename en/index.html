@@ -2276,12 +2276,18 @@
       const isEn = (document.documentElement.lang || '').toLowerCase().startsWith('en');
       const isLocal = window.location.protocol === 'file:';
 
-      // ユーザー操作検知（初回ロード時のフォント・画像読込による位置再補正を操作後は止める）
+      /* LGL:ART_SCROLL_FIX:INTERACTION:START */
+      // ユーザー操作検知（初回ロード時の位置再補正を操作後は止める）
       let userInteracted = false;
       const markInteracted = () => { userInteracted = true; };
-      ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((ev) => {
+      ['wheel', 'touchmove', 'pointerdown'].forEach((ev) => {
         window.addEventListener(ev, markInteracted, { passive: true, once: true });
       });
+      // ハッシュ付きで開かれた場合、ブラウザの自動スクロール復元による上書きを防止
+      if ('scrollRestoration' in history && /^#books?(?:-|$)/i.test(window.location.hash || '')) {
+        try { history.scrollRestoration = 'manual'; } catch (e) {}
+      }
+      /* LGL:ART_SCROLL_FIX:INTERACTION:END */
 
       // 固定ヘッダー本体（.header-inner）の高さを基準に正確なスクロール位置を算出
       function getHeaderHeight() {
@@ -2291,6 +2297,7 @@
         return header ? Math.ceil(header.getBoundingClientRect().height) : 68;
       }
 
+      /* LGL:ART_SCROLL_FIX:SCROLL_TO_Y:START */
       function scrollToY(y, smooth) {
         const targetY = Math.max(0, Math.round(y));
         if (smooth) {
@@ -2300,9 +2307,14 @@
         const htmlEl = document.documentElement;
         const prevBehavior = htmlEl.style.scrollBehavior;
         htmlEl.style.scrollBehavior = 'auto';
-        window.scrollTo(0, targetY);
+        try {
+          window.scrollTo({ top: targetY, left: 0, behavior: 'instant' });
+        } catch (e) {
+          window.scrollTo(0, targetY);
+        }
         htmlEl.style.scrollBehavior = prevBehavior;
       }
+      /* LGL:ART_SCROLL_FIX:SCROLL_TO_Y:END */
 
       function scrollToElement(el, extraTopGap, smooth) {
         if (!el) return;
@@ -2442,15 +2454,17 @@
         navLinks.forEach((a) => a.classList.toggle('is-active', a === current));
       };
 
+      /* LGL:ART_SCROLL_FIX:TARGET:START */
       function getBooksScrollTarget(category) {
         if (category === 'art') {
           const artHead = document.querySelector('#group-art .book-group-head');
-          if (artHead) return { el: artHead, gap: 28 };
+          if (artHead) return { el: artHead, gap: 24 };
           const artGroup = document.getElementById('group-art');
           if (artGroup) return { el: artGroup, gap: 0 };
         }
         return { el: document.getElementById('books'), gap: 0 };
       }
+      /* LGL:ART_SCROLL_FIX:TARGET:END */
 
       window.filterBooks = function (category, btn, updateHash) {
         const shouldUpdateHash = updateHash !== false;
@@ -2568,6 +2582,30 @@
         });
       });
 
+      /* LGL:ART_SCROLL_FIX:HASH_ROUTE:START */
+      function scheduleInitialAlign(alignFn) {
+        const runIfUntouched = () => {
+          if (!userInteracted) alignFn();
+        };
+        alignFn();
+        requestAnimationFrame(() => {
+          runIfUntouched();
+          requestAnimationFrame(runIfUntouched);
+        });
+        setTimeout(runIfUntouched, 120);
+        setTimeout(runIfUntouched, 350);
+        window.addEventListener('load', () => {
+          runIfUntouched();
+          requestAnimationFrame(runIfUntouched);
+        }, { once: true });
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(() => {
+            runIfUntouched();
+            requestAnimationFrame(runIfUntouched);
+          });
+        }
+      }
+
       function applyHashRoute(isInitialLoad) {
         syncLangSwitchHref();
         const rawHash = (window.location.hash || '').replace(/^#/, '').toLowerCase();
@@ -2576,18 +2614,13 @@
         if (rawHash.startsWith('book-') && document.getElementById(rawHash)) {
           window.jumpToBook(rawHash, null, false);
           if (isInitialLoad) {
-            const realignBook = () => {
-              if (userInteracted) return;
+            scheduleInitialAlign(() => {
               const bookEl = document.getElementById(rawHash);
               if (bookEl) {
                 scrollToElement(bookEl, 24, false);
                 onScroll();
               }
-            };
-            window.addEventListener('load', realignBook, { once: true });
-            if (document.fonts && document.fonts.ready) {
-              document.fonts.ready.then(realignBook);
-            }
+            });
           }
           return;
         }
@@ -2616,16 +2649,11 @@
           }
         };
 
-        requestAnimationFrame(alignTarget);
-
         if (isInitialLoad) {
-          const realignIfUntouched = () => {
-            if (!userInteracted) alignTarget();
-          };
-          window.addEventListener('load', realignIfUntouched, { once: true });
-          if (document.fonts && document.fonts.ready) {
-            document.fonts.ready.then(realignIfUntouched);
-          }
+          scheduleInitialAlign(alignTarget);
+        } else {
+          alignTarget();
+          requestAnimationFrame(alignTarget);
         }
       }
 
@@ -2635,6 +2663,10 @@
         applyHashRoute(true);
       }
       window.addEventListener('hashchange', () => applyHashRoute(false));
+      window.addEventListener('pageshow', (e) => {
+        if (e.persisted) applyHashRoute(false);
+      });
+      /* LGL:ART_SCROLL_FIX:HASH_ROUTE:END */
 
       // 初期 aria-pressed 同期
       document.querySelectorAll('.f-tab').forEach((t) => {
