@@ -2040,7 +2040,7 @@
           </div>
           <div class="filter-study-subrow" id="study-subtabs" aria-label="Filter Study Books">
             <button type="button" class="f-tab is-sub" id="tab-drill" data-cat="drill" onclick="filterBooks('drill', this)">Addition Workbook</button>
-            <button type="button" class="f-tab is-sub" id="tab-puzzle" data-cat="puzzle" onclick="filterBooks('puzzle', this)">Number Puzzles</button>
+            <button type="button" class="f-tab is-sub" id="tab-puzzle" data-cat="puzzle" onclick="filterBooks('puzzle', this)">Math &amp; Logic Puzzles</button>
           </div>
         </div>
 
@@ -2048,10 +2048,10 @@
         <div class="book-group" id="group-study">
           <div class="book-group-head">
             <h3>Study Books</h3>
-            <p>Visual arithmetic workbook and progressive number pattern puzzles</p>
+            <p>Visual arithmetic workbook and progressive math &amp; logic puzzles</p>
           </div>
 
-          <div class="books-shelf is-2cols">
+          <div class="books-shelf">
             <article id="book-addition" class="book-card book-item" data-category="study drill">
               <div>
                 <div class="book-cover-stage">
@@ -2089,6 +2089,26 @@
               <div class="book-actions">
                 <a href="https://www.amazon.com/dp/B0HTVXK5NS" target="_blank" rel="noopener noreferrer" class="btn-amazon">View on Amazon ↗</a>
                 <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_sample_puzzle60_1.png","caption":"Sample Page 1"},{"src":"../images/previews/en_sample_puzzle60_2.png","caption":"Sample Page 2"},{"src":"../images/previews/en_sample_puzzle60_3.png","caption":"Sample Page 3"}]'>Preview Sample Pages (3)</button>
+              </div>
+            </article>
+
+            <article id="book-puzzle50" class="book-card book-item" data-category="study puzzle">
+              <div>
+                <div class="book-cover-stage">
+                  <button type="button" class="book-cover-trigger" onclick="openSingleZoom(this.querySelector('img').src, 'Challenging Math & Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI')" aria-label="View cover and sample pages">
+                    <img src="../images/books/en_grit_puzzle50.jpg" alt="Challenging Math &amp; Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI" loading="lazy" decoding="async">
+                  </button>
+                </div>
+                <div class="book-meta-row">
+                  <span class="book-tag c-teal">Ages 11+ &amp; Adults · 50 Puzzles</span>
+                  <span class="book-ku">kindle+</span>
+                </div>
+                <h4>Challenging Math &amp; Logic Puzzles: Build Grit, Critical Thinking, and Problem-Solving Skills in the Age of AI</h4>
+                <p class="book-summary">50 carefully crafted math &amp; logic puzzles built on basic calculation skills across 3 progressive levels (Beginner to Advanced), covering sequences, deduction, cryptarithms, and magic squares with clear visual solutions.</p>
+              </div>
+              <div class="book-actions">
+                <a href="https://www.amazon.com/dp/B0HC3V6169" target="_blank" rel="noopener noreferrer" class="btn-amazon">View on Amazon ↗</a>
+                <button type="button" class="btn-sample" onclick="openSampleModal(this)" data-samples='[{"src":"../images/previews/en_math_p50_threads_001_q04_table.png","caption":"Beginner · Puzzle 4: Input → Output Pattern Table"},{"src":"../images/previews/en_math_p50_ig_001_a25_square.png","caption":"Intermediate · Answer 25: Visual Square Area Explanation"},{"src":"../images/previews/en_math_p50_ig_003_q42_fraction.png","caption":"Advanced · Puzzle 42: Fraction Sum Challenge"}]'>Preview Sample Pages (3)</button>
               </div>
             </article>
           </div>
